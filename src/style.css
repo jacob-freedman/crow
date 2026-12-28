@@ -1,0 +1,170 @@
+/* Plain on purpose. The real look waits for the artwork check. */
+:root {
+  --ink: #22313a;
+  --paper: #f6f1e4;
+  --card: #fffdf7;
+  --line: #cfc6b0;
+  --sky: #cfe3e8;
+  --go: #1f5f7a;
+  --you: #b3311f;
+  --visible: 100vh;
+  color: var(--ink);
+  background: var(--paper);
+  font: 17px/1.4 ui-rounded, 'SF Pro Rounded', 'Nunito', system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+#app { max-width: 640px; margin: 0 auto; padding: 0 16px 24px; }
+h1, h2, p, figure { margin: 0; }
+header { display: flex; align-items: center; gap: 12px; height: 48px; }
+header h1 { font-size: 22px; flex: 1; }
+/* Equal sides keep the squares in the middle of the page. */
+header:has(.tracker) { display: grid; grid-template-columns: 1fr auto 1fr; }
+header:has(.tracker) #help { justify-self: end; }
+.tracker { display: flex; gap: 5px; }
+.slot {
+  width: 34px; height: 34px; display: grid; place-items: center; border-radius: 9px;
+  background: var(--card); border: 1.5px solid var(--line);
+}
+/* Matches the squares, with a larger area that still responds to a fingertip. */
+#help { position: relative; width: 34px; height: 34px; min-width: 0; min-height: 0; padding: 0; border: 1.5px solid var(--line); border-radius: 9px; }
+#help::after { content: ''; position: absolute; inset: -7px; }
+.slot.current { border: 2px solid var(--ink); }
+.slot.earned { border: 2px solid var(--bird); transition: border-color 0.4s; }
+.slot.filled .bird-icon { animation: land 0.6s both cubic-bezier(0.3, 1.5, 0.5, 1); }
+main { display: grid; gap: 12px; }
+
+button, .button {
+  font: inherit; font-weight: 700; color: #fff; background: var(--go); border: 0; border-radius: 12px;
+  min-height: 48px; padding: 0 20px; cursor: pointer; text-decoration: none; display: grid; place-items: center;
+}
+button:disabled { background: #6d7a80; cursor: default; }
+.quiet { color: var(--ink); background: var(--card); border: 1px solid var(--line); min-width: 44px; min-height: 44px; padding: 0 14px; }
+
+:focus-visible { outline: 3px solid var(--go); outline-offset: 2px; }
+h2:focus { outline: none; }
+
+main > * { animation: rise 0.45s both cubic-bezier(0.2, 0.8, 0.3, 1); }
+main > :nth-child(2) { animation-delay: 0.05s; }
+main > :nth-child(3) { animation-delay: 0.1s; }
+main > :nth-child(4) { animation-delay: 0.15s; }
+@keyframes rise { from { opacity: 0; transform: translateY(12px); } }
+button, .button { transition: transform 0.12s, background 0.2s; }
+button:not(:disabled):hover, .button:hover { transform: translateY(-1px); }
+button:not(:disabled):active, .button:active { transform: scale(0.96); }
+
+/* Room under the squares, given up when a phone keyboard leaves little space. */
+.guess { gap: 8px; padding-top: clamp(0px, calc((var(--visible) - 420px) / 4), 18px); }
+.intro strong { white-space: nowrap; }
+@keyframes hop { 40% { transform: translateY(-12px) rotate(-7deg); } 75% { transform: scale(1.05, 0.93); } }
+
+/* Time left: a line that shortens under a bird walking back along it. */
+.clock { --left: 1; position: relative; height: 5px; margin: 10px 0 -6px; z-index: 1; border-radius: 9px; background: rgb(34 49 58 / 0.1); }
+.time {
+  position: absolute; inset: 0 auto 0 0; width: calc(var(--left) * 100%); border-radius: 9px;
+  background: var(--ink); transition: width 0.1s linear, background 0.6s;
+}
+.clock svg {
+  position: absolute; bottom: 2px; left: calc(var(--left) * (100% - 30px)); transform: scaleX(-1); transition: left 0.1s linear;
+}
+.clock.hurry .time { background: var(--you); }
+.clock.hurry svg { animation: hurry 0.5s infinite; }
+@keyframes hurry { from, to { transform: scaleX(-1); } 50% { transform: scaleX(-1) translateY(-4px); } }
+
+.below { position: relative; min-height: 140px; }
+.below .status, #options { position: absolute; inset: 0 0 auto; z-index: 1; }
+.below .status { padding: 10px 14px; border-radius: 12px; background: var(--card); }
+#options:not(:empty) { box-shadow: 0 8px 24px rgb(20 35 50 / 0.3); }
+/* The map gives up height first, so everything stays above the phone keyboard. */
+.scene {
+  display: block; width: 100%; height: clamp(73px, calc(var(--visible) - 365px), min(72vw, 420px)); cursor: pointer;
+  transition: height 0.3s;
+}
+/* Once the bird has landed, the map can be dragged. */
+.scene.open { cursor: grab; touch-action: none; }
+.scene.open:active { cursor: grabbing; }
+.scene.steady { animation: none; }
+.guess form { display: flex; gap: 8px; }
+input { flex: 1; min-width: 0; font: inherit; min-height: 48px; padding: 0 14px; border: 2px solid var(--ink); border-radius: 12px; background: var(--card); color: inherit; }
+#options { list-style: none; margin: 0; padding: 0; max-height: 138px; overflow-y: auto; border-radius: 12px; background: var(--card); }
+#options li { min-height: 46px; padding: 11px 14px; border-bottom: 1px solid var(--line); cursor: pointer; }
+#options li:hover, #options li[aria-selected='true'] { background: var(--sky); }
+#options li[aria-disabled='true'] { color: #6b6b62; text-decoration: line-through; }
+.status:empty { display: none; }
+
+.score { font-size: 24px; }
+.score strong { font-size: 44px; line-height: 1; }
+.bird { white-space: nowrap; }
+.bird { vertical-align: middle; display: inline-flex; align-items: center; gap: 4px; }
+.bird-icon { display: block; flex: none; }
+.outcome { display: flex; align-items: center; gap: 14px; }
+/* The day's result, as wide as the map below it. */
+.total { justify-content: center; margin-top: 8px; padding: 12px 16px; border: 2px solid var(--bird); border-radius: 16px; background: var(--card); }
+/* Holds its final width while counting up, so nothing beside it shifts. */
+#total { display: inline-block; text-align: right; font-variant-numeric: tabular-nums; }
+.big-bird { cursor: pointer; animation: land 0.6s both cubic-bezier(0.3, 1.5, 0.5, 1); }
+/* A soft glow from behind the bird as the score appears, stronger for better guesses. */
+.big-bird { position: relative; }
+.landed .big-bird::before {
+  content: ''; position: absolute; inset: -14px; z-index: -1; border-radius: 50%; opacity: 0;
+  background: radial-gradient(var(--bird), transparent 68%); animation: glow 1s 0.1s ease-out;
+}
+/* Poor guesses: the bird drops, flops, and stays slumped. */
+.big-bird.glum { --slump: 11deg; animation: slump 1.1s both; transform-origin: 50% 90%; }
+.big-bird.mild { --slump: 5deg; }
+.slot.quiet-fill .bird-icon { animation: settle 0.9s both; }
+@keyframes slump {
+  0% { opacity: 0; transform: translateY(-26px); animation-timing-function: ease-in; }
+  35% { opacity: 1; transform: none; }
+  48% { transform: scale(1.12, 0.78); }
+  62% { transform: none; }
+  100% { transform: translateY(3px) rotate(var(--slump)); }
+}
+@keyframes settle { from { opacity: 0; } }
+.landed .outcome { position: relative; z-index: 0; }
+@keyframes glow { from { opacity: calc(var(--cheer) * 0.6); transform: scale(0.4); } to { opacity: 0; transform: scale(1.5); } }
+.big-bird.again { animation: hop 0.45s ease-out; }
+@keyframes land { from { opacity: 0; transform: translateY(-36px) rotate(-14deg) scale(0.6); } }
+.landed { display: grid; gap: 12px; }
+.flying .landed { visibility: hidden; }
+.flying .landed *, .flying .landed .big-bird::before { animation: none; }
+
+table { border-collapse: collapse; table-layout: fixed; width: 100%; font-size: 14px; line-height: 1.3; }
+/* Equal widths, so the centers of the columns are evenly spaced. */
+th, td { width: 25%; text-align: center; vertical-align: middle; padding: 10px 4px; overflow-wrap: break-word; }
+thead th { vertical-align: bottom; font-size: 13px; }
+tbody th { font-size: 13px; }
+.up-down { display: block; margin: 3px auto; opacity: 0.6; }
+.got .bird-icon { margin: 0 auto; }
+td strong { display: block; font-size: 19px; }
+tbody tr { border-top: 1px solid var(--line); cursor: pointer; animation: rise 0.5s both; animation-delay: calc(0.4s + var(--i) * 0.22s); }
+tbody tr:hover { background: var(--card); }
+tbody tr.won { background: #fff3c4; }
+tbody tr:hover .bird-icon { animation: hop 0.45s ease-out; }
+
+/* A small town that scored well. */
+.rare-tag {
+  display: inline-flex; align-items: center; gap: 4px; padding: 3px 9px; border-radius: 99px; white-space: nowrap;
+  font-size: 13px; font-weight: 700; color: #4a3300;
+  background: linear-gradient(110deg, #ffd34d 40%, #fff6cf 50%, #ffd34d 60%) 0 0 / 250% 100%; animation: shimmer 2.8s linear infinite;
+}
+.star { width: 13px; height: 13px; }
+.rare-banner { padding: 10px 12px; border-radius: 14px; background: #fff3c4; box-shadow: inset 0 0 0 2px #e3b02c; line-height: 1.7; }
+.rare-banner .rare-tag { font-size: 16px; margin-right: 4px; }
+tbody tr.rare { background: #ffeeb0; box-shadow: inset 0 0 0 2px #e3b02c; }
+td .rare-tag { font-size: 11px; padding: 2px 6px; margin: 2px 0; }
+@keyframes shimmer { from { background-position: 125% 0; } to { background-position: -125% 0; } }
+.replay { font-size: inherit; display: inline-block; background: none; color: inherit; min-height: 0; padding: 4px 0; border-radius: 4px; text-align: center; }
+.sr { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; white-space: nowrap; }
+tbody.won { background: #fff3c4; }
+em { display: block; font-weight: 400; font-size: 12px; }
+
+dialog { max-width: 420px; border: 0; border-radius: 16px; background: var(--card); color: inherit; }
+dialog::backdrop { background: rgb(0 0 0 / 0.4); }
+dialog p, dialog ul { margin: 10px 0; }
+dialog ul { padding: 0; list-style: none; }
+dialog li { display: flex; align-items: center; gap: 6px; margin: 6px 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

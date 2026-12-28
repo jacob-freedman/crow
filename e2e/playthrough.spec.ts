@@ -1,0 +1,237 @@
+import { readFileSync, readdirSync } from 'node:fs';
+import { expect, test, type Page } from '@playwright/test';
+import { birdColors, birdSvg } from '../src/birds.ts';
+import { bestScore, isRareFind, levelFor, scoreRound } from '../src/scoring.ts';
+import { cityFromRow, type CityRow, type Puzzle, type PuzzleCity } from '../src/types.ts';
+
+const firstFile = readdirSync('public/puzzles').sort()[0]!;
+const { rounds } = JSON.parse(readFileSync(`public/puzzles/${firstFile}`, 'utf8')) as Puzzle;
+
+/** Towns small enough and close enough to count as rare finds in round 1. */
+const rareTown = (JSON.parse(readFileSync('public/data/cities.json', 'utf8')) as CityRow[])
+  .map(cityFromRow)
+  .find((city) => isRareFind({ city, score: scoreRound(rounds[0]!, city).score }))!;
+
+const hexToRgb = (hex: string) => `rgb(${[1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16)).join(', ')})`;
+
+const go = (page: Page) => page.getByRole('button', { name: 'Go' });
+
+async function guess(page: Page, city: PuzzleCity) {
+  await page.getByRole('combobox').fill(`${city.name} ${city.state}`);
+  await page.getByRole('option').first().click();
+  await go(page).click();
+}
+
+let errors: string[];
+test.beforeEach(async ({ page }) => {
+  errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.goto('/?day=1');
+});
+test.afterEach(() => expect(errors).toEqual([]));
+
+test('plays five rounds, keeps progress, and shows results', async ({ page }, info) => {
+  let total = 0;
+  let last = 0;
+  for (const [i, { best, topTown }] of rounds.entries()) {
+    const answer = i === 0 ? rareTown : i % 2 ? best : topTown;
+    const { score } = scoreRound(rounds[i]!, answer);
+    total += score;
+    await expect(page.getByText(`Round ${i + 1} of 5`)).toBeVisible();
+    await expect(page.locator('.slot svg')).toHaveCount(i);
+    // The last bird earned walks along the timer, starting with a pigeon.
+    const drawing = (svg: string) => [...svg.matchAll(/ d="([^"]+)"/g)].map((m) => m[1]);
+    expect(drawing(await page.locator('.clock svg').evaluate((el) => el.outerHTML))).toEqual(drawing(birdSvg(levelFor(last).id)));
+    last = score;
+    await guess(page, answer);
+    // A tap skips the flight.
+    await page.waitForTimeout(250);
+    await page.locator('canvas').click();
+    await expect(page.locator('.flying')).toHaveCount(0, { timeout: 1000 });
+    await expect(page.locator('.score strong')).toHaveText(String(score));
+    await expect(page.locator('.slot svg')).toHaveCount(i + 1);
+    await expect(page.locator('.slot').nth(i)).toHaveCSS('border-top-color', hexToRgb(birdColors[levelFor(score).id]));
+    await expect(page.locator('.rare-banner')).toHaveCount(i === 0 ? 1 : 0);
+    if (i === 0) {
+      await page.waitForTimeout(500);
+      await page.screenshot({ path: info.outputPath('rare.png'), fullPage: true });
+    }
+    if (i === 1) await page.reload();
+    else await page.locator('#next').click();
+  }
+
+  await expect(page.locator('tbody tr')).toHaveCount(5);
+  await expect(page.locator('h2').last()).toHaveText(`${total} / 750`);
+  await expect(page.locator('#app')).not.toContainText(/🩶|🤎|❤️|💙|💛/u);
+  await expect(page.locator('tr.rare')).toHaveCount(1);
+  // The day's result sits in a box as wide as the map, with its contents in the middle.
+  const box = (await page.locator('.total').boundingBox())!;
+  const map = (await page.locator('canvas').boundingBox())!;
+  expect(Math.abs(box.x - map.x)).toBeLessThan(1);
+  expect(Math.abs(box.width - map.width)).toBeLessThan(1);
+  // The bird tilts while it lands, so give it a moment.
+  await expect.poll(() => page.locator('.total').evaluate((el) => {
+    const outer = el.getBoundingClientRect();
+    return Math.abs(el.firstElementChild!.getBoundingClientRect().left - outer.left - (outer.right - el.lastElementChild!.getBoundingClientRect().right));
+  })).toBeLessThan(1.5);
+  // Columns are evenly spaced, and nothing spills out of its cell.
+  const cells = await page.locator('tbody tr').first().locator('th, td').evaluateAll((all) =>
+    all.map((el) => ({ width: el.getBoundingClientRect().width, spill: el.scrollWidth - el.clientWidth })));
+  for (const { width, spill } of cells) {
+    expect(Math.abs(width - cells[0]!.width)).toBeLessThan(1);
+    expect(spill).toBeLessThanOrEqual(0);
+  }
+  await page.waitForTimeout(1800);
+  await page.screenshot({ path: info.outputPath('final.png'), fullPage: true });
+  await page.evaluate(() => {
+    navigator.clipboard.writeText = async (text) => void (document.body.dataset.copied = text);
+  });
+  await page.getByRole('button', { name: 'Copy' }).click();
+  await expect(page.getByText('Copied.')).toBeVisible();
+  expect(await page.evaluate(() => document.body.dataset.copied)).toContain(`${total}/750`);
+  // Round 1 was an eagle, which is copied as a gold heart.
+  expect(await page.evaluate(() => document.body.dataset.copied)).toMatch(/\n💛/u);
+  await page.locator('.replay').nth(1).click();
+  await page.reload();
+  await expect(page.locator('tbody tr')).toHaveCount(5);
+  await page.getByRole('link', { name: 'Play five more' }).click();
+  await expect(page.getByText('Round 1 of 5')).toBeVisible();
+});
+
+test('plays the whole flight before showing the score', async ({ page }, info) => {
+  const shot = (name: string) => page.screenshot({ path: info.outputPath(`${name}.png`), fullPage: true });
+  await page.waitForTimeout(900);
+  await shot('0-guess');
+  // The five squares sit in the middle of the page.
+  const squares = (await page.locator('.tracker').boundingBox())!;
+  expect(Math.abs(squares.x + squares.width / 2 - page.viewportSize()!.width / 2)).toBeLessThan(1);
+  const map = await page.locator('canvas').elementHandle();
+  const before = await map!.boundingBox();
+  await guess(page, rounds[0]!.best);
+  // The reveal plays on the very same map, which stays where it was.
+  expect(await page.locator('canvas').evaluate((el, old) => el === old, map)).toBe(true);
+  expect(await map!.boundingBox()).toEqual(before);
+  // The square must not give the bird away before it lands.
+  await expect(page.locator('.slot svg')).toHaveCount(0);
+  await expect(page.locator('.landed')).toBeHidden();
+  await page.waitForTimeout(2000);
+  await shot('1-flight');
+  await expect(page.locator('.landed')).toBeHidden();
+  await expect(page.locator('.flying')).toHaveCount(0);
+  await page.waitForTimeout(60);
+  await shot('1-landing');
+  await expect(page.locator('.score strong')).toHaveText(String(bestScore(rounds[0]!)));
+  await expect(page.getByText('was waiting')).toHaveCount(0);
+  await page.waitForTimeout(500);
+  await shot('2-close');
+  // Pulls back to the whole route without being asked.
+  await page.waitForTimeout(2600);
+  await shot('3-whole');
+});
+
+test('refuses the two cities and works by keyboard', async ({ page }) => {
+  const input = page.getByRole('combobox');
+  await input.fill(`${rounds[0]!.a.name} ${rounds[0]!.a.state}`);
+  await page.getByRole('option').first().click({ force: true });
+  await expect(page.getByRole('status')).toContainText("can't use");
+  await expect(go(page)).toBeDisabled();
+  await input.fill('wichita');
+  await input.press('Enter');
+  await expect(go(page)).toBeEnabled();
+  await input.press('Enter');
+  await page.waitForTimeout(250);
+  await page.keyboard.press('Enter');
+  // That press only skips the flight. The next one goes on to round 2.
+  await expect(page.getByRole('heading', { name: 'Wichita, KS' })).toBeVisible();
+  await page.waitForTimeout(300);
+  await expect(page.getByText('Round 1 of 5')).toBeAttached();
+  await page.keyboard.press('Enter');
+  await expect(page.getByText('Round 2 of 5')).toBeAttached();
+
+  // It works the same after watching the whole flight, and after opening the rules with the mouse.
+  await input.fill('denver');
+  await input.press('Enter');
+  await input.press('Enter');
+  await expect(page.locator('#next')).toBeVisible({ timeout: 8000 });
+  await page.getByRole('button', { name: 'Rules' }).click();
+  await page.getByRole('button', { name: 'Got it' }).click();
+  await page.keyboard.press('Enter');
+  await expect(page.getByText('Round 3 of 5')).toBeAttached();
+});
+
+test('shows the finished map at once with reduced motion', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.reload();
+  await guess(page, rounds[0]!.best);
+  await expect(page.locator('.flying')).toHaveCount(0, { timeout: 500 });
+});
+
+test('guess screen fits above a phone keyboard', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 410 });
+  await page.getByRole('combobox').fill('spring');
+  await expect(page.getByRole('option').first()).toBeVisible();
+  // The page slides up into place first.
+  await expect
+    .poll(() => page.locator('#options').evaluate((el) => el.getBoundingClientRect().bottom))
+    .toBeLessThanOrEqual(410);
+});
+
+test('shows the rules, with each score level with its bird', async ({ page }, info) => {
+  await page.getByRole('button', { name: 'Rules' }).click();
+  await expect(page.getByRole('heading', { name: 'Rules' })).toBeVisible();
+  const rows = page.locator('dialog li');
+  await expect(rows).toHaveCount(5);
+  const offsets = await rows.evaluateAll((all) => all.map((row) => {
+    const baseline = (node: Node) => {
+      const range = document.createRange();
+      range.selectNodeContents(node);
+      return range.getBoundingClientRect().bottom;
+    };
+    const name = row.querySelector('.bird')!.lastChild!;
+    return Math.abs(baseline(name) - baseline(row.lastElementChild!.firstChild!));
+  }));
+  for (const offset of offsets) expect(offset).toBeLessThan(1);
+  await page.screenshot({ path: info.outputPath('rules.png') });
+  await page.getByRole('button', { name: 'Got it' }).click();
+  await expect(page.locator('dialog')).toBeHidden();
+});
+
+test('ends the round when time runs out', async ({ page }, info) => {
+  await page.clock.install();
+  await page.reload();
+  const input = page.getByRole('combobox');
+  const width = () => page.locator('.time').evaluate((el) => el.getBoundingClientRect().width);
+  await input.fill('spr');
+  await expect(page.getByRole('option').first()).toBeVisible();
+  const full = await width();
+  // No digits: only the bar shows the time.
+  await expect(page.locator('.clock')).not.toContainText(/\d/);
+  await page.clock.fastForward(13_000);
+  await expect.poll(async () => (await width()) / full).toBeLessThan(0.7);
+
+  // Reading the rules stops the clock.
+  await page.getByRole('button', { name: 'Rules' }).click();
+  await page.clock.fastForward(60_000);
+  await page.getByRole('button', { name: 'Got it' }).click();
+  await expect(input).toBeVisible();
+
+  await page.clock.fastForward(12_500);
+  await expect(page.locator('.clock.hurry')).toBeVisible();
+  await expect.poll(async () => (await width()) / full).toBeLessThan(0.23);
+  await page.waitForTimeout(700);
+  await expect(page.locator('.time')).toHaveCSS('background-color', hexToRgb('#b3311f'));
+  await page.screenshot({ path: info.outputPath('hurry.png') });
+  await page.clock.fastForward(12_000);
+  await expect(page.getByRole('heading', { name: "Time's up" })).toBeVisible({ timeout: 8000 });
+  await expect(page.locator('.score strong')).toHaveText('0');
+  await page.waitForTimeout(2500);
+  await page.screenshot({ path: info.outputPath('timeout.png') });
+  await page.reload();
+  await expect(page.getByText('Round 2 of 5')).toBeVisible();
+
+  // A city typed out in full still counts.
+  await input.fill('Denver');
+  await expect(page.getByRole('option').first()).toBeVisible();
+  await page.clock.fastForward(50_000);
+  await expect(page.getByRole('heading', { name: 'Denver, CO' })).toBeVisible({ timeout: 8000 });
+});

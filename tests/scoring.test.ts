@@ -1,0 +1,94 @@
+import { describe, expect, it } from 'vitest';
+import { dayLevel, distanceMiles, gradeFor, levelFor, makeRoute, midpoint, rarity, scoreGuess } from '../src/scoring.ts';
+
+const at = (lat: number, lon: number) => ({ lat, lon });
+const seattle = at(47.60621, -122.33207);
+const miami = at(25.77427, -80.19366);
+const chicago = at(41.85003, -87.65005);
+const newYork = at(40.71427, -74.00597);
+const sanFrancisco = at(37.77493, -122.41942);
+const dallas = at(32.78306, -96.80667);
+
+// Distances are the plan's. Scores differ from it because the radii grow with the route and bad misses cost less.
+describe('plan test cases', () => {
+  it.each([
+    ['Ellsworth', seattle, miami, 38.73056, -98.22811, 3057, 5.3, 12.5, 150, 'Eagle'],
+    ['Wichita', seattle, miami, 37.69224, -97.33754, 396119, 25.4, 68.4, 105, 'Blue jay'],
+    ['Topeka', seattle, miami, 39.04833, -95.67804, 125963, 103.2, 86.0, 94, 'Blue jay'],
+    ['Kansas City', seattle, miami, 39.09973, -94.57857, 475378, 141.5, 131.0, 70, 'Cardinal'],
+    ['Denver', seattle, miami, 39.73915, -104.9847, 729019, 132.1, 354.1, 50, 'Cardinal'],
+    ['Cleveland', chicago, newYork, 41.4995, -81.69541, 365379, 4.0, 47.8, 104, 'Blue jay'],
+    ['Flagstaff', sanFrancisco, dallas, 35.19807, -111.65127, 70320, 82.1, 121.8, 89, 'Blue jay'],
+  ] as const)('%s', (_name, a, b, lat, lon, population, perp, par, score, bird) => {
+    // The result must not depend on which endpoint comes first.
+    for (const route of [makeRoute(a, b), makeRoute(b, a)]) {
+      const guess = scoreGuess(route, { lat, lon, population });
+      expect(Math.abs(guess.perp - perp)).toBeLessThanOrEqual(0.5);
+      expect(Math.abs(guess.par - par)).toBeLessThanOrEqual(0.5);
+      expect(guess.score).toBe(score);
+      expect(levelFor(guess.score).name).toBe(bird);
+    }
+  });
+
+  it('finds the Seattle to Miami midpoint and distance', () => {
+    const m = midpoint(seattle, miami);
+    expect(m.lat).toBeCloseTo(38.564, 3);
+    expect(m.lon).toBeCloseTo(-98.094, 3);
+    expect(Math.abs(distanceMiles(seattle, miami) - 2730.9)).toBeLessThanOrEqual(0.5);
+  });
+});
+
+describe('radii', () => {
+  it('forgives the same miss more on a longer route', () => {
+    const widths = [[dallas, at(32.4, -93.7)], [chicago, newYork], [sanFrancisco, dallas], [seattle, miami]] as const;
+    const routes = widths.map(([a, b]) => makeRoute(a, b));
+    for (let i = 1; i < routes.length; i++) {
+      expect(routes[i]!.perpWidth).toBeGreaterThan(routes[i - 1]!.perpWidth);
+      expect(routes[i]!.parWidth).toBeGreaterThan(routes[i - 1]!.parWidth);
+    }
+  });
+});
+
+describe('limits', () => {
+  it('scores a perfect small town 150', () => {
+    const m = midpoint(seattle, miami);
+    expect(scoreGuess(makeRoute(seattle, miami), { ...m, population: 5000 }).score).toBe(150);
+    expect(scoreGuess(makeRoute(seattle, miami), { ...m, population: 2_000_000 }).score).toBe(100);
+  });
+
+  it('clamps rarity', () => {
+    expect(rarity(8_000_000)).toBe(0);
+    expect(rarity(1_000_000)).toBe(0);
+    expect(rarity(5000)).toBeCloseTo(1, 10);
+    expect(rarity(1000)).toBe(1);
+  });
+
+  it('puts level boundaries where the plan does', () => {
+    const names = [0, 19, 20, 49, 50, 84, 85, 119, 120, 150].map((s) => levelFor(s).id);
+    expect(names).toEqual([
+      'pigeon', 'pigeon', 'turkey', 'turkey', 'cardinal', 'cardinal', 'bluejay', 'bluejay', 'eagle', 'eagle',
+    ]);
+  });
+
+  it('uses the rounded average for the day', () => {
+    expect(dayLevel([96, 105, 30, 61, 130]).id).toBe('cardinal'); // 84.4
+    expect(dayLevel([96, 105, 30, 61, 131]).id).toBe('bluejay'); // 84.6
+  });
+});
+
+describe('allowing for hard pairs', () => {
+  it.each([50, 69, 104, 110, 121])('with a best city worth %i', (best) => {
+    const grades = Array.from({ length: 151 }, (_, raw) => gradeFor(best, raw));
+    expect(grades[0]).toBe(0);
+    expect(grades[best]).toBe(Math.max(best, 110));
+    expect(grades[150]).toBe(150);
+    grades.forEach((grade, raw) => {
+      expect(grade).toBeGreaterThanOrEqual(raw);
+      if (raw) expect(grade).toBeGreaterThanOrEqual(grades[raw - 1]!);
+      if (raw > best) {
+        expect(levelFor(grade).name).toBe('Eagle');
+        expect(grade).toBeGreaterThan(grades[best]!);
+      }
+    });
+  });
+});
