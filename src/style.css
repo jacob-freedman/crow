@@ -8,13 +8,15 @@
   --go: #1f5f7a;
   --you: #b3311f;
   --visible: 100vh;
+  --keyboard: 0px;
+  --pan: 0px;
   color: var(--ink);
   background: var(--paper);
   font: 17px/1.4 ui-rounded, 'SF Pro Rounded', 'Nunito', system-ui, sans-serif;
 }
 * { box-sizing: border-box; }
 body { margin: 0; }
-#app { max-width: 640px; margin: 0 auto; padding: 0 16px 24px; }
+#app { max-width: 640px; margin: 0 auto; padding: 0 16px calc(24px + var(--keyboard)); }
 h1, h2, p, figure { margin: 0; }
 header { display: flex; align-items: center; gap: 12px; height: 48px; }
 header h1 { font-size: 22px; flex: 1; }
@@ -53,13 +55,12 @@ button, .button { transition: transform 0.12s, background 0.2s; }
 button:not(:disabled):hover, .button:hover { transform: translateY(-1px); }
 button:not(:disabled):active, .button:active { transform: scale(0.96); }
 
-/* Room under the squares, given up when a phone keyboard leaves little space. */
-.guess { gap: 8px; padding-top: clamp(0px, calc((var(--visible) - 420px) / 4), 18px); }
+.guess { gap: 8px; padding-top: 18px; }
 .intro strong { white-space: nowrap; }
 @keyframes hop { 40% { transform: translateY(-12px) rotate(-7deg); } 75% { transform: scale(1.05, 0.93); } }
 
 /* Time left: a line that shortens under a bird walking back along it. */
-.clock { --left: 1; position: relative; height: 5px; margin: 10px 0 -6px; z-index: 1; border-radius: 9px; background: rgb(34 49 58 / 0.1); }
+.clock { --left: 1; position: sticky; top: calc(24px + var(--pan)); height: 5px; margin: 10px 0 -6px; z-index: 1; border-radius: 9px; background: rgb(34 49 58 / 0.1); }
 .time {
   position: absolute; inset: 0 auto 0 0; width: calc(var(--left) * 100%); border-radius: 9px;
   background: var(--ink); transition: width 0.1s linear, background 0.6s;
@@ -75,18 +76,17 @@ button:not(:disabled):active, .button:active { transform: scale(0.96); }
 .below .status, #options { position: absolute; inset: 0 0 auto; z-index: 1; }
 .below .status { padding: 10px 14px; border-radius: 12px; background: var(--card); }
 #options:not(:empty) { box-shadow: 0 8px 24px rgb(20 35 50 / 0.3); }
-/* The map gives up height first, so everything stays above the phone keyboard. */
 .scene {
-  display: block; width: 100%; height: clamp(73px, calc(var(--visible) - 365px), min(72vw, 420px)); cursor: pointer;
-  transition: height 0.3s;
+  display: block; width: 100%; height: clamp(220px, calc(100svh - 330px), min(72vw, 420px)); cursor: pointer;
 }
 /* Once the bird has landed, the map can be dragged. */
 .scene.open { cursor: grab; touch-action: none; }
 .scene.open:active { cursor: grabbing; }
 .scene.steady { animation: none; }
 .guess form { display: flex; gap: 8px; }
-input { flex: 1; min-width: 0; font: inherit; min-height: 48px; padding: 0 14px; border: 2px solid var(--ink); border-radius: 12px; background: var(--card); color: inherit; }
-#options { list-style: none; margin: 0; padding: 0; max-height: 138px; overflow-y: auto; border-radius: 12px; background: var(--card); }
+input::-webkit-search-cancel-button, input::-webkit-search-decoration { display: none; }
+input { appearance: none; -webkit-appearance: none; flex: 1; min-width: 0; font: inherit; min-height: 48px; padding: 0 14px; border: 2px solid var(--ink); border-radius: 12px; background: var(--card); color: inherit; }
+#options { list-style: none; margin: 0; padding: 0; max-height: clamp(92px, calc(var(--visible) - 290px), 138px); overflow-y: auto; border-radius: 12px; background: var(--card); }
 #options li { min-height: 46px; padding: 11px 14px; border-bottom: 1px solid var(--line); cursor: pointer; }
 #options li:hover, #options li[aria-selected='true'] { background: var(--sky); }
 #options li[aria-disabled='true'] { color: #6b6b62; text-decoration: line-through; }

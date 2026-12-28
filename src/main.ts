@@ -99,9 +99,10 @@ function guessScreen() {
       <p class="intro">Name a city halfway between <strong>${full(round.a)}</strong> and <strong>${full(round.b)}</strong>, as the crow flies.</p>
       <div class="clock" role="timer" aria-label="Time left to guess"><span class="time"></span>${birdSvg(walker, 30)}<span class="sr" aria-live="assertive"></span></div>
       <canvas class="scene ${left ? 'steady' : ''}" role="img" aria-label="Map marking ${full(round.a)} and ${full(round.b)}"></canvas>
-      <form>
-        <input type="text" role="combobox" aria-label="Your city" aria-expanded="false" aria-controls="options"
-          aria-autocomplete="list" placeholder="Type a US city" autocomplete="off" autocapitalize="words"
+      <!-- Safari offers the player's own address wherever it reads the word "city", so the field avoids it. -->
+      <form autocomplete="off">
+        <input type="search" name="guess-search" role="combobox" aria-label="Your guess" aria-expanded="false" aria-controls="options"
+          aria-autocomplete="list" placeholder="Type your guess" autocomplete="off" autocapitalize="words"
           autocorrect="off" spellcheck="false" enterkeyhint="go" />
         <button disabled>Go</button>
       </form>
@@ -412,10 +413,36 @@ function finalScreen() {
 
 // ---------- Start ----------
 
-/** The space above the phone keyboard, so the guess screen can fit inside it. */
+/**
+ * A phone keyboard covers the bottom of the page. The map keeps its size, and the page scrolls just enough to
+ * bring the text box and its suggestions above the keyboard.
+ */
 const viewport = window.visualViewport;
-const fit = () => document.documentElement.style.setProperty('--visible', `${viewport?.height ?? innerHeight}px`);
+let keyboard = 0;
+function fit() {
+  if (!viewport || viewport.scale > 1.01) return;
+  const covered = innerHeight - viewport.height;
+  const before = keyboard;
+  keyboard = covered > 120 ? covered : 0;
+  const { style } = document.documentElement;
+  style.setProperty('--visible', `${viewport.height}px`);
+  style.setProperty('--keyboard', `${keyboard}px`);
+  if (keyboard) {
+    clearView();
+    // Safari does some scrolling of its own as the keyboard rises.
+    for (const wait of [150, 400]) setTimeout(clearView, wait);
+  } else if (before) scrollTo(0, 0);
+}
+function clearView() {
+  const input = document.querySelector<HTMLInputElement>('main input');
+  if (!viewport || !keyboard || !input || document.activeElement !== input) return;
+  const list = parseFloat(getComputedStyle($('#options')).maxHeight);
+  const bottom = input.getBoundingClientRect().bottom + scrollY + list + 16;
+  scrollBy(0, Math.max(0, bottom - viewport.height) - viewport.pageTop);
+}
+const pan = () => document.documentElement.style.setProperty('--pan', `${viewport?.offsetTop ?? 0}px`);
 viewport?.addEventListener('resize', fit);
+viewport?.addEventListener('scroll', pan);
 fit();
 
 try {

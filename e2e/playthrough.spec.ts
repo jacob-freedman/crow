@@ -168,14 +168,36 @@ test('shows the finished map at once with reduced motion', async ({ page }) => {
   await expect(page.locator('.flying')).toHaveCount(0, { timeout: 500 });
 });
 
-test('guess screen fits above a phone keyboard', async ({ page }) => {
-  await page.setViewportSize({ width: 390, height: 410 });
-  await page.getByRole('combobox').fill('spring');
+test('typing on a phone keeps the map full size, with everything needed above the keyboard', async ({ page, isMobile }, info) => {
+  test.skip(!isMobile);
+  const input = page.getByRole('combobox');
+  // Words like "city" make Safari offer the player's address.
+  for (const name of ['placeholder', 'aria-label', 'name']) expect(await input.getAttribute(name)).not.toMatch(/city|address/i);
+  const map = page.locator('canvas');
+  await page.waitForTimeout(600);
+  const { width, height } = (await map.boundingBox())!;
+  const visible = 420;
+  const keyboard = (tall: number) => page.evaluate((h) => {
+    Object.defineProperty(visualViewport, 'height', { configurable: true, get: () => h });
+    visualViewport!.dispatchEvent(new Event('resize'));
+  }, tall);
+  await input.tap();
+  await keyboard(visible);
+  await input.fill('spring');
   await expect(page.getByRole('option').first()).toBeVisible();
-  // The page slides up into place first.
-  await expect
-    .poll(() => page.locator('#options').evaluate((el) => el.getBoundingClientRect().bottom))
-    .toBeLessThanOrEqual(410);
+  await page.waitForTimeout(600);
+  const after = (await map.boundingBox())!;
+  expect([after.width, after.height]).toEqual([width, height]);
+  const edges = (selector: string) => page.locator(selector).evaluate((el) => [el.getBoundingClientRect().top, el.getBoundingClientRect().bottom]);
+  expect((await edges('#options'))[1]).toBeLessThanOrEqual(visible);
+  expect((await edges('.clock'))[0]).toBeGreaterThanOrEqual(20);
+  await page.screenshot({ path: info.outputPath('keyboard.png') });
+
+  // Closing it puts the page back.
+  await page.getByRole('option').first().tap();
+  await page.getByRole('button', { name: 'Go' }).tap();
+  await keyboard(844);
+  await expect.poll(() => page.evaluate(() => scrollY)).toBe(0);
 });
 
 test('shows the rules, with each score level with its bird', async ({ page }, info) => {
