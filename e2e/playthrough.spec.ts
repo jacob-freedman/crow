@@ -16,6 +16,8 @@ const hexToRgb = (hex: string) => `rgb(${[1, 3, 5].map((i) => parseInt(hex.slice
 
 const go = (page: Page) => page.getByRole('button', { name: 'Go' });
 
+const begin = (page: Page) => page.locator('#start').click();
+
 async function guess(page: Page, city: PuzzleCity) {
   await page.getByRole('combobox').fill(`${city.name} ${city.state}`);
   await page.getByRole('option').first().click();
@@ -27,6 +29,7 @@ test.beforeEach(async ({ page }) => {
   errors = [];
   page.on('pageerror', (e) => errors.push(e.message));
   await page.goto('/?day=1');
+  await begin(page);
 });
 test.afterEach(() => expect(errors).toEqual([]));
 
@@ -59,8 +62,11 @@ test('plays five rounds, keeps progress, and shows results', async ({ page }, in
       await page.waitForTimeout(500);
       await page.screenshot({ path: info.outputPath('rare.png'), fullPage: true });
     }
-    if (i === 1) await page.reload();
-    else await page.locator('#next').click();
+    if (i === 1) {
+      await page.reload();
+      await expect(page.locator('#start')).toHaveText('Continue');
+      await begin(page);
+    } else await page.locator('#next').click();
   }
 
   await expect(page.locator('tbody tr')).toHaveCount(5);
@@ -150,7 +156,7 @@ test('refuses the two cities and works by keyboard', async ({ page }) => {
   await page.waitForTimeout(300);
   await expect(page.getByText('Round 1 of 5')).toBeAttached();
   await page.keyboard.press('Enter');
-  await expect(page.getByText('Round 2 of 5')).toBeAttached();
+  await expect(page.getByText('Round 2 of 5', { exact: true })).toBeAttached();
 
   // It works the same after watching the whole flight, and after opening the rules with the mouse.
   await input.fill('denver');
@@ -166,6 +172,7 @@ test('refuses the two cities and works by keyboard', async ({ page }) => {
 test('shows the finished map at once with reduced motion', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.reload();
+  await begin(page);
   await guess(page, rounds[0]!.best);
   await expect(page.locator('.flying')).toHaveCount(0, { timeout: 500 });
 });
@@ -237,6 +244,9 @@ test('shows the rules, with each score level with its bird', async ({ page }, in
 test('ends the round when time runs out', async ({ page }, info) => {
   await page.clock.install();
   await page.reload();
+  // Time spent on the start screen doesn't count.
+  await page.clock.fastForward(60_000);
+  await begin(page);
   const input = page.getByRole('combobox');
   const width = () => page.locator('.time').evaluate((el) => el.getBoundingClientRect().width);
   await input.fill('spr');
@@ -265,7 +275,8 @@ test('ends the round when time runs out', async ({ page }, info) => {
   await page.waitForTimeout(2500);
   await page.screenshot({ path: info.outputPath('timeout.png') });
   await page.reload();
-  await expect(page.getByText('Round 2 of 5')).toBeVisible();
+  await expect(page.getByText('Round 2 of 5', { exact: true })).toBeVisible();
+  await begin(page);
 
   // A city typed out in full still counts.
   await input.fill('Denver');
@@ -281,7 +292,7 @@ test('carries over rounds saved before scoring changed, but not for days that we
     localStorage.setItem('avio', JSON.stringify({ version: 3, days }));
   }, { city, perp: 1, par: 1, score: 3 });
   await page.reload();
-  await expect(page.getByText('Round 2 of 5')).toBeAttached();
+  await expect(page.getByText('Round 2 of 5', { exact: true })).toBeAttached();
   await expect(page.locator('.slot').first()).toHaveCSS('border-top-color', hexToRgb(birdColors.bluejay));
   await page.goto('/?day=7');
   await expect(page.getByText('Round 1 of 5')).toBeAttached();
@@ -346,4 +357,27 @@ test('the bird flies in one smooth curve and stops exactly on its square', async
     if (i) expect(Math.hypot(step[0] - steps[i - 1]![0], step[1] - steps[i - 1]![1]), `jerk at step ${i}`).toBeLessThan(length * 0.015);
   }
   expect(Math.hypot(path.at(-1)![0] - end[0], path.at(-1)![1] - end[1])).toBeLessThan(0.5);
+});
+
+test('waits for the start button before showing the cities or starting the clock', async ({ page, isMobile }, info) => {
+  await page.evaluate(() => localStorage.clear());
+  await page.reload();
+  const start = page.getByRole('button', { name: 'Start' });
+  // Enter starts the game on a computer. A phone has no use for the focus ring.
+  if (!isMobile) await expect(start).toBeFocused();
+  await page.waitForTimeout(1500);
+  await page.screenshot({ path: info.outputPath('start.png') });
+  const { a, b } = rounds[0]!;
+  await expect(page.locator('#app')).not.toContainText(a.name);
+  await expect(page.locator('#app')).not.toContainText(b.name);
+  await expect(page.getByRole('combobox')).toHaveCount(0);
+  await expect(page.locator('.time')).toHaveCount(0);
+  const map = (await page.locator('canvas').boundingBox())!;
+  if (isMobile) await start.tap();
+  else await page.keyboard.press('Enter');
+  await expect(page.locator('.intro')).toContainText(a.name);
+  // The map carries on from where it was.
+  const after = (await page.locator('canvas').boundingBox())!;
+  expect(Math.abs(after.y - map.y)).toBeLessThan(1);
+  await expect(page.getByRole('combobox')).toBeVisible();
 });

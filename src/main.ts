@@ -89,6 +89,27 @@ function show(html: string, where: string) {
   scrollTo(0, 0);
 }
 
+/** Shown whenever the page opens with rounds left to play, so the clock never starts before the player is ready. */
+function startScreen() {
+  const done = guesses.length;
+  const total = puzzle.rounds.length;
+  show(`
+    <main class="guess start">
+      <p class="intro">${done
+        ? `Welcome back. Round ${done + 1} of ${total} is next, and you'll have ${config.timer.seconds} seconds to guess.`
+        : `Name a city halfway between two others. There are ${total} rounds, with ${config.timer.seconds} seconds for each.`}</p>
+      <div class="clock" style="visibility:hidden"></div>
+      <canvas class="scene" role="img" aria-label="Map of the United States with two crows flying around"></canvas>
+      <button type="button" id="start">${done ? 'Continue' : 'Start'}</button>
+    </main>`, tracker(done));
+  const globe = new Globe($<HTMLCanvasElement>('canvas'));
+  $('#start').onclick = () => {
+    left = globe.left;
+    guessScreen();
+  };
+  if (matchMedia('(pointer: fine)').matches) $('#start').focus({ preventScroll: true });
+}
+
 function guessScreen() {
   const index = guesses.length;
   // The last bird earned walks along the timer, starting with a pigeon.
@@ -509,7 +530,7 @@ try {
   puzzle = await getJson<Puzzle>(`puzzles/${date}.json`);
   // Scores follow from the city, so rounds saved under older scoring are brought up to date.
   guesses = guesses.map(({ city }, i) => ({ city, ...scoreRound(puzzle.rounds[i]!, city) }));
-  if (guesses.length < puzzle.rounds.length) guessScreen();
+  if (guesses.length < puzzle.rounds.length) startScreen();
   else finalScreen();
 } catch {
   app.innerHTML = "<main><p>Today's puzzle did not load. Check your connection and reload.</p></main>";

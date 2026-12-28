@@ -55,6 +55,8 @@ button:not(:disabled):hover, .button:hover { transform: translateY(-1px); }
 button:not(:disabled):active, .button:active { transform: scale(0.96); }
 
 .guess { gap: 8px; padding-top: 18px; }
+/* As tall as the question usually is, so the map stays put when the round starts. */
+.start .intro { min-height: 2.8em; }
 .intro strong { white-space: nowrap; }
 @keyframes hop { 40% { transform: translateY(-12px) rotate(-7deg); } 75% { transform: scale(1.05, 0.93); } }
 

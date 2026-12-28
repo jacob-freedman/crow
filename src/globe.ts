@@ -556,6 +556,7 @@ export class Globe {
     this.drawSoftMap();
     if (this.mode === 'scene') {
       if (this.ends) this.drawArrivals(this.ends, now);
+      else this.drawCircling(now);
     } else {
       if (this.mode === 'overview') this.plays.forEach((p, i) => this.drawSummary(p, now - this.startedAt - 400 - i * 220));
       else this.drawPlay(now);
@@ -667,6 +668,18 @@ export class Globe {
       this.aim(camera);
       ctx.clearRect(0, 0, width, height);
       ctx.drawImage(this.backdrop.canvas, 0, 0, width, height);
+    }
+  }
+
+  /** Before the first round, the two crows drift around the country on opposite sides of one wide loop. */
+  private drawCircling(now: number) {
+    for (const i of [0, 1] as const) {
+      const turn = (still.matches ? 0.4 : now / 14_000) * TAU + i * Math.PI;
+      const loop = (t: number): XY => {
+        const angle = turn + (t - 0.5) * 0.5;
+        return [-97 - 15 * Math.cos(angle), 39.5 + 6 * Math.sin(angle)];
+      };
+      this.flight(loop, 0.5, 30 / this.camera.radius, 17, now, '#17212b', crowColors[i]);
     }
   }
 
