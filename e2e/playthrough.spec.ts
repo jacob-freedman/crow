@@ -95,8 +95,12 @@ test('plays five rounds, keeps progress, and shows results', async ({ page }, in
   await page.evaluate(() => {
     navigator.clipboard.writeText = async (text) => void (document.body.dataset.copied = text);
   });
-  await page.getByRole('button', { name: 'Copy' }).click();
-  await expect(page.getByText('Copied.')).toBeVisible();
+  await page.getByRole('button', { name: 'Share' }).click();
+  const share = page.locator('#share');
+  await expect(share).toHaveText('✓ Copied to clipboard');
+  await expect(share).toHaveCSS('background-color', 'rgb(29, 122, 73)');
+  await page.screenshot({ path: info.outputPath('copied.png') });
+  await expect(share).toHaveText('Share', { timeout: 4000 });
   // The day's score and heart, then one heart per round.
   expect(await page.evaluate(() => document.body.dataset.copied)).toBe(
     `Avio #1\n\n${total} ${levelFor(Math.round(total / 5)).symbol}\n\n${hearts}`,
@@ -378,6 +382,15 @@ test('waits for the start button before showing the cities or starting the clock
   // The birds, lowest first, with ranges that meet and end at the highest possible score. The rules say the same.
   const ranges = ['0 – 19', '20 – 49', '50 – 79', '80 – 119', '120 – 200'];
   await expect(page.locator('.ranking small')).toHaveText(ranges);
+  const title = await page.getByRole('heading', { name: 'Scoring' }).evaluate((el) => {
+    const range = document.createRange();
+    range.selectNodeContents(el);
+    const box = range.getBoundingClientRect();
+    return { middle: box.left + box.width / 2, bottom: box.bottom };
+  });
+  const birds = (await page.locator('.ranking').boundingBox())!;
+  expect(Math.abs(title.middle - page.viewportSize()!.width / 2)).toBeLessThan(1);
+  expect(title.bottom).toBeLessThanOrEqual(birds.y);
   await expect(page.locator('dialog li > :last-child')).toHaveText(ranges);
   expect((await page.locator('.ranking').boundingBox())!.width).toBeLessThanOrEqual((await page.locator('canvas').boundingBox())!.width);
   const { a, b } = rounds[0]!;

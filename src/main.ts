@@ -107,6 +107,7 @@ function startScreen() {
       <div class="clock" style="visibility:hidden"></div>
       <canvas class="scene" role="img" aria-label="Map of the United States with two crows flying around"></canvas>
       <button type="button" id="start">${done ? 'Continue' : 'Start'}</button>
+      <h2 class="ranking-title">Scoring</h2>
       <ol class="ranking" aria-label="Birds you can earn, from lowest to highest score">${config.levels.map((l) =>
         `<li><span class="slot earned" style="--bird:${birdColors[l.id]}">${birdSvg(l.id, 42)}</span>${l.name}<small>${range(l)}</small></li>`).join('')}</ol>
     </main>`, tracker(done));
@@ -459,7 +460,7 @@ function finalScreen() {
           </tr>`;
         }).join('')}</tbody>
       </table>
-      <button type="button" id="copy">Copy</button>
+      <button type="button" id="share">Share</button>
       ${number < config.puzzles.days ? `<a class="button" href="?day=${number + 1}">Play five more</a>` : ''}
       <p class="status" role="status"></p>
     </main>`, `<span>#${number}</span>`);
@@ -476,12 +477,25 @@ function finalScreen() {
     void globe.play({ round: puzzle.rounds[index]!, guess: guesses[index]! });
   };
 
-  $('#copy').onclick = async () => {
+  let reset = 0;
+  $('#share').onclick = async () => {
+    const button = $('#share');
     const birds = scores.map((s) => levelFor(s).symbol).join('');
     const text = `${config.gameName} #${number}\n\n${total} ${dayLevel(scores).symbol}\n\n${birds}`;
     try {
       await navigator.clipboard.writeText(text);
-      $('.status').textContent = 'Copied.';
+      // The button itself says so, because that is where the player is looking.
+      clearTimeout(reset);
+      button.textContent = '✓ Copied to clipboard';
+      button.classList.remove('copied');
+      void button.offsetWidth;
+      button.classList.add('copied');
+      $('.status').innerHTML = '<span class="sr">Copied to clipboard</span>';
+      reset = window.setTimeout(() => {
+        button.textContent = 'Share';
+        button.classList.remove('copied');
+        $('.status').textContent = '';
+      }, 2500);
     } catch {
       $('.status').textContent = 'Copying is blocked in this browser.';
     }
