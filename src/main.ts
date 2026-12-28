@@ -414,8 +414,8 @@ function finalScreen() {
 // ---------- Start ----------
 
 /**
- * A phone keyboard covers the bottom of the page. The map keeps its size, and the page scrolls just enough to
- * bring the text box and its suggestions above the keyboard.
+ * A phone keyboard covers the bottom of the page. The map keeps its size, and the page scrolls only until the text
+ * box sits just above the keyboard, which leaves the timer and the whole map in view. Suggestions open upward.
  */
 const viewport = window.visualViewport;
 let keyboard = 0;
@@ -425,7 +425,7 @@ function fit() {
   const before = keyboard;
   keyboard = covered > 120 ? covered : 0;
   const { style } = document.documentElement;
-  style.setProperty('--visible', `${viewport.height}px`);
+  document.documentElement.classList.toggle('keyboard', keyboard > 0);
   style.setProperty('--keyboard', `${keyboard}px`);
   if (keyboard) {
     clearView();
@@ -436,8 +436,7 @@ function fit() {
 function clearView() {
   const input = document.querySelector<HTMLInputElement>('main input');
   if (!viewport || !keyboard || !input || document.activeElement !== input) return;
-  const list = parseFloat(getComputedStyle($('#options')).maxHeight);
-  const bottom = input.getBoundingClientRect().bottom + scrollY + list + 16;
+  const bottom = input.getBoundingClientRect().bottom + scrollY + 10;
   scrollBy(0, Math.max(0, bottom - viewport.height) - viewport.pageTop);
 }
 const pan = () => document.documentElement.style.setProperty('--pan', `${viewport?.offsetTop ?? 0}px`);

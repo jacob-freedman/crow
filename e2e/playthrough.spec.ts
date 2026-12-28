@@ -176,21 +176,32 @@ test('typing on a phone keeps the map full size, with everything needed above th
   const map = page.locator('canvas');
   await page.waitForTimeout(600);
   const { width, height } = (await map.boundingBox())!;
-  const visible = 420;
   const keyboard = (tall: number) => page.evaluate((h) => {
     Object.defineProperty(visualViewport, 'height', { configurable: true, get: () => h });
     visualViewport!.dispatchEvent(new Event('resize'));
   }, tall);
   await input.tap();
-  await keyboard(visible);
+  await keyboard(420);
   await input.fill('spring');
   await expect(page.getByRole('option').first()).toBeVisible();
   await page.waitForTimeout(600);
   const after = (await map.boundingBox())!;
   expect([after.width, after.height]).toEqual([width, height]);
-  const edges = (selector: string) => page.locator(selector).evaluate((el) => [el.getBoundingClientRect().top, el.getBoundingClientRect().bottom]);
-  expect((await edges('#options'))[1]).toBeLessThanOrEqual(visible);
-  expect((await edges('.clock'))[0]).toBeGreaterThanOrEqual(20);
+  const edges = (selector: string) => page.locator(selector).evaluate((el) => [el.getBoundingClientRect().top, el.getBoundingClientRect().bottom] as const);
+  // A roomy keyboard, then one about as tall as an iPhone's with its extra bar.
+  for (const visible of [420, 385]) {
+    await keyboard(visible);
+    await page.waitForTimeout(500);
+    const [inputTop, inputBottom] = await edges('main input');
+    expect(inputBottom).toBeLessThanOrEqual(visible);
+    expect((await edges('canvas'))[0]).toBeGreaterThanOrEqual(30);
+    expect((await edges('.clock'))[0]).toBeGreaterThanOrEqual(22);
+    expect((await edges('.clock'))[1]).toBeLessThanOrEqual((await edges('canvas'))[0] + 8);
+    const [listTop, listBottom] = await edges('#options');
+    expect(listBottom).toBeLessThanOrEqual(inputTop);
+    expect(listTop).toBeGreaterThan((await edges('canvas'))[0] + 150);
+    expect(inputTop).toBeGreaterThanOrEqual((await edges('canvas'))[1]);
+  }
   await page.screenshot({ path: info.outputPath('keyboard.png') });
 
   // Closing it puts the page back.
