@@ -58,6 +58,10 @@ test('plays five rounds, keeps progress, and shows results', async ({ page }, in
     await expect(page.locator('.tracker .slot svg')).toHaveCount(i === 4 ? 5 : i);
     await expect(page.locator('.tracker .slot').nth(i)).toHaveCSS('border-top-color', hexToRgb(birdColors[levelFor(score).id]));
     await expect(page.locator('.rare-banner')).toHaveCount(i === 0 ? 1 : 0);
+    // How many people live there is shown once: in the banner for a rare find, otherwise beside the distances.
+    await expect(page.locator('.landed').getByText(answer.population.toLocaleString('en-US'))).toHaveCount(1);
+    await expect(page.locator('.facts')).toContainText('off the line');
+    if (i === 1) await page.screenshot({ path: info.outputPath('facts.png') });
     if (i === 0) {
       await page.waitForTimeout(500);
       await page.screenshot({ path: info.outputPath('rare.png'), fullPage: true });

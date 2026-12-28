@@ -98,6 +98,13 @@ describe('allowing for hard pairs', () => {
     }
   });
 
+  it('gives Tulsa a blue jay between San Antonio and Omaha, where Norman is worth 138', () => {
+    const round = { a: at(29.42412, -98.49363), b: at(41.25626, -95.94043), best: { score: 138 } };
+    const { score } = scoreRound(round, { ...at(36.154, -95.9928), population: 413066 });
+    expect(score).toBe(86);
+    expect(levelFor(score).name).toBe('Blue jay');
+  });
+
   it('gives Louisville a blue jay between Oklahoma City and Baltimore, where Evansville is worth 139', () => {
     const round = { a: at(35.46756, -97.51643), b: at(39.29038, -76.61219), best: { score: 139 } };
     const { score } = scoreRound(round, { ...at(38.2542, -85.7594), population: 624444 });

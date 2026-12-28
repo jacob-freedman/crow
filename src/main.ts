@@ -344,7 +344,7 @@ function reveal(index: number, globe: Globe) {
             <p class="score"><strong>${guess.score}</strong> ${level.name}</p>
           </div>
         </div>
-        ${city ? `<p>${miles(guess.perp)} off the line, ${miles(guess.par)} from halfway</p>` : ''}
+        ${city ? `<p class="facts">${isRareFind(guess) ? '' : `Population ${city.population.toLocaleString('en-US')}<br>`}${miles(guess.perp)} off the line, ${miles(guess.par)} from halfway</p>` : ''}
         <p>${isBest ? 'You found the best city over 100,000 people.' : `Best city over 100,000 people: <strong>${full(round.best)}</strong> (${bestScore(round)})`}</p>
         <button type="button" id="next">${last ? 'See results' : 'Next round'}</button>
       </div>`);
