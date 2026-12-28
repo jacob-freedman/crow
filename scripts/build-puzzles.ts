@@ -2,6 +2,7 @@
  * Writes one puzzle file per day and a readable summary.
  *
  *   npm run puzzles                                 rebuild every day
+ *   npm run puzzles -- --keep 6                     rebuild, but leave the first 6 days' pairs as they are
  *   npm run puzzles -- --replace 2027-01-14/3 [...] draw a new route for round 3 of that day only
  *   npm run puzzles -- --replace 2027-01-14 [...]   draw five new routes for that day
  */
@@ -9,7 +10,7 @@ import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'nod
 import { config } from '../src/config.ts';
 import { cityFromRow, type CityRow, type Puzzle, type PuzzleCity, type PuzzleRound } from '../src/types.ts';
 import { paths } from './paths.ts';
-import { findRoutes, routeKey } from './routes.ts';
+import { buildRoute, findRoutes, routeKey } from './routes.ts';
 
 const rules = config.puzzles;
 const ATTEMPTS_PER_DAY = 20_000;
@@ -163,14 +164,22 @@ if (flag === '--replace' && targets.length) {
     }
     days[index] = rounds;
   }
-} else if (flag) {
-  throw new Error('Usage: npm run puzzles [-- --replace YYYY-MM-DD[/ROUND] ...]');
+} else if (flag && flag !== '--keep') {
+  throw new Error('Usage: npm run puzzles [-- --replace YYYY-MM-DD[/ROUND] ... | --keep DAYS]');
 } else {
+  // Pairs stay, but their best answers are worked out again in case scoring has changed.
+  const byId = new Map(cities.map((c) => [c.id, c]));
+  const kept = Array.from({ length: flag ? Number(targets[0]) : 0 }, (_, i) =>
+    (JSON.parse(readFileSync(file(dateOf(i)), 'utf8')) as Puzzle).rounds.map((r) => {
+      const route = buildRoute(byId.get(r.a.id)!, byId.get(r.b.id)!, cities);
+      if (!route) throw new Error(`${dateOf(i)}: ${r.a.name} to ${r.b.name} is no longer usable`);
+      return route;
+    }));
   // The rules leave little slack over a full year, so a run can dead-end. If so, start over.
   for (let run = 0; days.length < rules.days; run++) {
     if (run === MAX_RUNS) throw new Error(`No full schedule found in ${MAX_RUNS} runs. Try fewer days.`);
     const random = seededRandom(rules.seed + run);
-    days.length = 0;
+    days.splice(0, Infinity, ...kept);
     while (days.length < rules.days) {
       const rounds = drawDay(days.length, days, routes, random);
       if (!rounds) break;

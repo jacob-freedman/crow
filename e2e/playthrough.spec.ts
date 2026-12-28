@@ -32,11 +32,13 @@ test.afterEach(() => expect(errors).toEqual([]));
 
 test('plays five rounds, keeps progress, and shows results', async ({ page }, info) => {
   let total = 0;
+  let hearts = '';
   let last = 0;
   for (const [i, { best, topTown }] of rounds.entries()) {
     const answer = i === 0 ? rareTown : i % 2 ? best : topTown;
     const { score } = scoreRound(rounds[i]!, answer);
     total += score;
+    hearts += levelFor(score).symbol;
     await expect(page.getByText(`Round ${i + 1} of 5`)).toBeVisible();
     await expect(page.locator('.slot svg')).toHaveCount(i);
     // The last bird earned walks along the timer, starting with a pigeon.
@@ -61,7 +63,7 @@ test('plays five rounds, keeps progress, and shows results', async ({ page }, in
   }
 
   await expect(page.locator('tbody tr')).toHaveCount(5);
-  await expect(page.locator('h2').last()).toHaveText(`${total} / 750`);
+  await expect(page.locator('h2').last()).toHaveText(`${total} / 1000`);
   await expect(page.locator('#app')).not.toContainText(/🩶|🤎|❤️|💙|💛/u);
   await expect(page.locator('tr.rare')).toHaveCount(1);
   // The day's result sits in a box as wide as the map, with its contents in the middle.
@@ -88,9 +90,9 @@ test('plays five rounds, keeps progress, and shows results', async ({ page }, in
   });
   await page.getByRole('button', { name: 'Copy' }).click();
   await expect(page.getByText('Copied.')).toBeVisible();
-  expect(await page.evaluate(() => document.body.dataset.copied)).toContain(`${total}/750`);
-  // Round 1 was an eagle, which is copied as a gold heart.
-  expect(await page.evaluate(() => document.body.dataset.copied)).toMatch(/\n💛/u);
+  expect(await page.evaluate(() => document.body.dataset.copied)).toContain(`${total}/1000`);
+  // One heart per round, in the color of its bird.
+  expect(await page.evaluate(() => document.body.dataset.copied)).toContain(`\n${hearts} `);
   await page.locator('.replay').nth(1).click();
   await page.reload();
   await expect(page.locator('tbody tr')).toHaveCount(5);
@@ -234,4 +236,17 @@ test('ends the round when time runs out', async ({ page }, info) => {
   await expect(page.getByRole('option').first()).toBeVisible();
   await page.clock.fastForward(50_000);
   await expect(page.getByRole('heading', { name: 'Denver, CO' })).toBeVisible({ timeout: 8000 });
+});
+
+test('carries over rounds saved before scoring changed, but not for days that were redrawn', async ({ page }) => {
+  const city = { ...rounds[0]!.best };
+  await page.evaluate((guess) => {
+    const days = { '2026-12-28': [guess], '2027-01-03': [guess] };
+    localStorage.setItem('avio', JSON.stringify({ version: 3, days }));
+  }, { city, perp: 1, par: 1, score: 3 });
+  await page.reload();
+  await expect(page.getByText('Round 2 of 5')).toBeAttached();
+  await expect(page.locator('.slot').first()).toHaveCSS('border-top-color', hexToRgb(birdColors.bluejay));
+  await page.goto('/?day=7');
+  await expect(page.getByText('Round 1 of 5')).toBeAttached();
 });

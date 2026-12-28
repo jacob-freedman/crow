@@ -1,3808 +1,3808 @@
 # Puzzle summary
 
-380 days, from 2026-12-28 to 2028-01-11, drawn from 3,368 usable pairs.
+380 days, from 2026-12-28 to 2028-01-11, drawn from 3,412 usable pairs.
 
 To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. Leave off `/3` to redraw the whole day, which often has no valid alternative.
 
-- **Most frequent endpoints:** Orlando, FL (55), Tallahassee, FL (55), Laredo, TX (54), Jacksonville, FL (54), Madison, WI (52), Cape Coral, FL (52), Minneapolis, MN (51), Omaha, NE (50), Port St. Lucie, FL (50), Lincoln, NE (50), Milwaukee, WI (50), Sioux Falls, SD (50), Wichita, KS (50), Houston, TX (49), Portland, OR (49)
-- **Most frequent best cities:** Pueblo, CO (26), Rio Rancho, NM (26), Topeka, KS (26), Columbia, MO (25), St. George, UT (25), Norman, OK (25), Evansville, IN (25), Little Rock, AR (25), Lexington, KY (25), Provo, UT (25), Sioux Falls, SD (25), Greeley, CO (25), Broken Arrow, OK (25), Amarillo, TX (25), Clarksville, TN (25)
+- **Most frequent endpoints:** New Orleans, LA (58), Port St. Lucie, FL (55), Columbus, GA (54), Madison, WI (53), Tampa, FL (53), Sioux Falls, SD (53), Omaha, NE (52), Baton Rouge, LA (52), Miami, FL (52), Wichita, KS (51), El Paso, TX (50), Minneapolis, MN (49), Cape Coral, FL (49), Milwaukee, WI (49), Tallahassee, FL (49)
+- **Most frequent best cities:** Pueblo, CO (26), Rio Rancho, NM (26), Topeka, KS (26), Greeley, CO (26), Norman, OK (25), Evansville, IN (25), Little Rock, AR (25), Lexington, KY (25), Sioux Falls, SD (25), Knoxville, TN (25), Broken Arrow, OK (25), Amarillo, TX (25), Las Cruces, NM (25), Clarksville, TN (25), Tuscaloosa, AL (25)
 
 ## #1: 2026-12-28
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Memphis, TN to Des Moines, IA | 486 | Columbia, MO (109) | Jefferson City, MO (124) |
-| 2 | Boise, ID to New Orleans, LA | 1,715 | Pueblo, CO (98) | Liberal, KS (132) |
-| 3 | Toledo, OH to Oklahoma City, OK | 866 | St. Louis, MO (106) | O'Fallon, MO (122) |
-| 4 | Colorado Springs, CO to Stockton, CA | 893 | St. George, UT (69) | Richfield, UT (139) |
-| 5 | Modesto, CA to Austin, TX | 1,422 | Rio Rancho, NM (83) | Show Low, AZ (129) |
+| 1 | Memphis, TN to Des Moines, IA | 486 | Columbia, MO (127) | Jefferson City, MO (153) |
+| 2 | Boise, ID to New Orleans, LA | 1,715 | Pueblo, CO (115) | Security-Widefield, CO (131) |
+| 3 | Toledo, OH to Oklahoma City, OK | 866 | St. Louis, MO (118) | O'Fallon, MO (144) |
+| 4 | Colorado Springs, CO to Stockton, CA | 893 | St. George, UT (80) | Eagle Mountain, UT (83) |
+| 5 | Modesto, CA to Austin, TX | 1,422 | Rio Rancho, NM (97) | Flagstaff, AZ (115) |
 
 ## #2: 2026-12-29
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | San Antonio, TX to Omaha, NE | 830 | Norman, OK (119) | Edmond, OK (121) |
-| 2 | Baltimore, MD to Oklahoma City, OK | 1,175 | Evansville, IN (119) | Owensboro, KY (126) |
-| 3 | Port St. Lucie, FL to Minneapolis, MN | 1,415 | Murfreesboro, TN (112) | Bowling Green, KY (121) |
-| 4 | Nashville, TN to Orlando, FL | 614 | Macon, GA (106) | Perry, GA (132) |
-| 5 | San Francisco, CA to Madison, WI | 1,763 | Fort Collins, CO (92) | Laramie, WY (126) |
+| 1 | San Antonio, TX to Omaha, NE | 830 | Norman, OK (138) | Edmond, OK (143) |
+| 2 | Baltimore, MD to Oklahoma City, OK | 1,175 | Evansville, IN (139) | Owensboro, KY (153) |
+| 3 | Port St. Lucie, FL to Minneapolis, MN | 1,415 | Murfreesboro, TN (128) | Franklin, TN (131) |
+| 4 | Nashville, TN to Orlando, FL | 614 | Macon, GA (121) | Warner Robins, GA (138) |
+| 5 | San Francisco, CA to Madison, WI | 1,763 | Fort Collins, CO (105) | Loveland, CO (110) |
 
 ## #3: 2026-12-30
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Nashville, TN to Dallas, TX | 617 | Little Rock, AR (110) | North Little Rock, AR (120) |
-| 2 | San Diego, CA to Philadelphia, PA | 2,368 | Topeka, KS (110) | Salina, KS (122) |
-| 3 | Richmond, VA to St. Louis, MO | 696 | Lexington, KY (103) | Georgetown, KY (125) |
-| 4 | Buffalo, NY to Cape Coral, FL | 1,141 | Concord, NC (117) | Rock Hill, SC (120) |
-| 5 | Salt Lake City, UT to Colorado Springs, CO | 398 | Provo, UT (53) | Rifle, CO (135) |
+| 1 | Nashville, TN to Dallas, TX | 617 | Little Rock, AR (125) | North Little Rock, AR (145) |
+| 2 | San Diego, CA to Philadelphia, PA | 2,368 | Topeka, KS (128) | Lawrence, KS (132) |
+| 3 | Richmond, VA to St. Louis, MO | 696 | Lexington, KY (114) | Jeffersonville, IN (125) |
+| 4 | Buffalo, NY to Cape Coral, FL | 1,141 | Concord, NC (137) | Rock Hill, SC (144) |
+| 5 | Salt Lake City, UT to Colorado Springs, CO | 398 | Provo, UT (62) | Orem, UT (63) |
 
 ## #4: 2026-12-31
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Reno, NV to New York City, NY | 2,394 | Sioux Falls, SD (101) | Sioux City, IA (122) |
-| 2 | Memphis, TN to Virginia Beach, VA | 795 | Knoxville, TN (110) | Johnson City, TN (121) |
-| 3 | Lincoln, NE to Baltimore, MD | 1,064 | Carmel, IN (114) | Lafayette, IN (124) |
-| 4 | Albuquerque, NM to San Jose, CA | 863 | Sunrise Manor, NV (107) | Winchester, NV (121) |
-| 5 | Los Angeles, CA to Laredo, TX | 1,198 | Tucson, AZ (80) | Douglas, AZ (132) |
+| 1 | Reno, NV to New York City, NY | 2,394 | Sioux Falls, SD (114) | Sioux City, IA (146) |
+| 2 | Memphis, TN to Virginia Beach, VA | 795 | Knoxville, TN (125) | Johnson City, TN (145) |
+| 3 | Lincoln, NE to Baltimore, MD | 1,064 | Carmel, IN (134) | Noblesville, IN (141) |
+| 4 | Albuquerque, NM to San Jose, CA | 863 | Sunrise Manor, NV (122) | Whitney, NV (146) |
+| 5 | Los Angeles, CA to Laredo, TX | 1,198 | Tucson, AZ (84) | Casa Grande, AZ (90) |
 
 ## #5: 2027-01-01
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Madison, WI to Las Vegas, NV | 1,443 | Greeley, CO (107) | Evans, CO (121) |
-| 2 | St. Louis, MO to Milwaukee, WI | 328 | Peoria, IL (110) | Normal, IL (122) |
-| 3 | El Paso, TX to Columbus, OH | 1,427 | Broken Arrow, OK (118) | Joplin, MO (121) |
-| 4 | Tallahassee, FL to Reno, NV | 2,092 | Amarillo, TX (96) | Liberal, KS (127) |
-| 5 | Rochester, NY to Fayetteville, NC | 564 | Arlington, VA (80) | Winchester, VA (133) |
+| 1 | Madison, WI to Las Vegas, NV | 1,443 | Greeley, CO (125) | Broomfield, CO (129) |
+| 2 | St. Louis, MO to Milwaukee, WI | 328 | Peoria, IL (129) | Bloomington, IL (141) |
+| 3 | El Paso, TX to Columbus, OH | 1,427 | Broken Arrow, OK (137) | Bentonville, AR (143) |
+| 4 | Tallahassee, FL to Reno, NV | 2,092 | Amarillo, TX (108) | Edmond, OK (112) |
+| 5 | Rochester, NY to Fayetteville, NC | 564 | Arlington, VA (90) | Frederick, MD (120) |
 
 ## #6: 2027-01-02
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Riverside, CA to Houston, TX | 1,322 | Las Cruces, NM (118) | Alamogordo, NM (124) |
-| 2 | Little Rock, AR to Lexington, KY | 489 | Clarksville, TN (100) | Murray, KY (136) |
-| 3 | Chicago, IL to Fayetteville, NC | 667 | Dayton, OH (94) | Huntington, WV (123) |
-| 4 | Boise, ID to Bakersfield, CA | 589 | Sparks, NV (56) | Battle Mountain, NV (123) |
-| 5 | Portland, OR to St. Louis, MO | 1,719 | Billings, MT (64) | Casper, WY (120) |
+| 1 | Riverside, CA to Houston, TX | 1,322 | Las Cruces, NM (138) | Socorro, TX (146) |
+| 2 | Little Rock, AR to Lexington, KY | 489 | Clarksville, TN (114) | Jackson, TN (120) |
+| 3 | Chicago, IL to Fayetteville, NC | 667 | Dayton, OH (109) | Hamilton, OH (124) |
+| 4 | Boise, ID to Bakersfield, CA | 589 | Sparks, NV (66) | Carson City, NV (74) |
+| 5 | Portland, OR to St. Louis, MO | 1,719 | Billings, MT (75) | Rapid City, SD (111) |
 
 ## #7: 2027-01-03
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Sioux Falls, SD to Virginia Beach, VA | 1,185 | Fishers, IN (109) | Muncie, IN (121) |
-| 2 | Huntsville, AL to Detroit, MI | 559 | Cincinnati, OH (105) | Covington, KY (124) |
-| 3 | New York City, NY to Laredo, TX | 1,711 | Huntsville, AL (106) | Decatur, AL (122) |
-| 4 | Fort Worth, TX to Tallahassee, FL | 783 | Jackson, MS (102) | Vicksburg, MS (122) |
-| 5 | San Francisco, CA to Phoenix, AZ | 653 | Visalia, CA (85) | Ridgecrest, CA (127) |
+| 1 | Tulsa, OK to Port St. Lucie, FL | 1,102 | Tuscaloosa, AL (105) | Dothan, AL (111) |
+| 2 | Corpus Christi, TX to Omaha, NE | 933 | Allen, TX (122) | Flower Mound, TX (125) |
+| 3 | Milwaukee, WI to Baltimore, MD | 641 | Akron, OH (127) | Parma, OH (144) |
+| 4 | Baton Rouge, LA to Lubbock, TX | 661 | Tyler, TX (120) | Mansfield, TX (137) |
+| 5 | Fresno, CA to Winston-Salem, NC | 2,182 | Wichita, KS (102) | Manhattan, KS (111) |
 
 ## #8: 2027-01-04
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Louisville, KY to Worcester, MA | 785 | Pittsburgh, PA (104) | Altoona, PA (126) |
-| 2 | Milwaukee, WI to Atlanta, GA | 669 | Louisville, KY (103) | Jeffersonville, IN (125) |
-| 3 | El Paso, TX to Augusta, GA | 1,428 | Tyler, TX (105) | Texarkana, TX (130) |
-| 4 | Phoenix, AZ to Cincinnati, OH | 1,578 | Wichita, KS (100) | Derby, KS (125) |
-| 5 | Nashville, TN to Washington, DC | 566 | Roanoke, VA (75) | Beckley, WV (131) |
+| 1 | Tampa, FL to Fort Worth, TX | 945 | Metairie, LA (121) | Gulfport, MS (146) |
+| 2 | Baltimore, MD to New Orleans, LA | 999 | Sandy Springs, GA (130) | Roswell, GA (134) |
+| 3 | Bakersfield, CA to Detroit, MI | 1,979 | Centennial, CO (119) | Castle Rock, CO (121) |
+| 4 | Seattle, WA to Modesto, CA | 692 | Bend, OR (114) | Redmond, OR (120) |
+| 5 | Raleigh, NC to Indianapolis, IN | 495 | Roanoke, VA (85) | Huntington, WV (139) |
 
 ## #9: 2027-01-05
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Miami, FL to Oxnard, CA | 2,389 | Killeen, TX (114) | Copperas Cove, TX (128) |
-| 2 | Kansas City, MO to Minneapolis, MN | 412 | Des Moines, IA (104) | Ames, IA (121) |
-| 3 | Wichita, KS to Laredo, TX | 715 | Wichita Falls, TX (102) | Stephenville, TX (130) |
-| 4 | Baton Rouge, LA to Austin, TX | 391 | Beaumont, TX (111) | Orange, TX (120) |
-| 5 | Albuquerque, NM to Santa Clarita, CA | 677 | Surprise, AZ (70) | Prescott Valley, AZ (123) |
+| 1 | Lexington, KY to Jacksonville, FL | 553 | Athens, GA (130) | Gainesville, GA (131) |
+| 2 | Worcester, MA to Raleigh, NC | 579 | Edison, NJ (105) | Trenton, NJ (118) |
+| 3 | Boston, MA to Kansas City, MO | 1,248 | Toledo, OH (120) | Parma, OH (139) |
+| 4 | Louisville, KY to Columbus, GA | 403 | Chattanooga, TN (130) | Cleveland, TN (142) |
+| 5 | Pittsburgh, PA to Reno, NV | 2,091 | Lincoln, NE (92) | Sioux City, IA (112) |
 
 ## #10: 2027-01-06
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Boston, MA to Riverside, CA | 2,551 | Lincoln, NE (108) | Bellevue, NE (120) |
-| 2 | Baton Rouge, LA to Jacksonville, FL | 568 | Mobile, AL (92) | Pensacola, FL (120) |
-| 3 | Tampa, FL to Columbus, OH | 831 | Athens, GA (108) | Anderson, SC (129) |
-| 4 | New Orleans, LA to Huntsville, AL | 388 | Tuscaloosa, AL (99) | Meridian, MS (126) |
-| 5 | Houston, TX to Lexington, KY | 843 | Memphis, TN (83) | Greenville, MS (125) |
+| 1 | Boston, MA to Fresno, CA | 2,588 | Des Moines, IA (108) | Sioux City, IA (146) |
+| 2 | Wichita, KS to Atlanta, GA | 775 | Memphis, TN (95) | Jonesboro, AR (147) |
+| 3 | Sioux Falls, SD to Milwaukee, WI | 445 | Rochester, MN (111) | La Crosse, WI (126) |
+| 4 | Cleveland, OH to Lubbock, TX | 1,229 | Springfield, MO (123) | O'Fallon, MO (127) |
+| 5 | Denver, CO to Dallas, TX | 662 | Wichita Falls, TX (72) | Lawton, OK (85) |
 
 ## #11: 2027-01-07
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Denver, CO to Jacksonville, FL | 1,465 | Fayetteville, AR (112) | Conway, AR (122) |
-| 2 | Dallas, TX to El Paso, TX | 570 | Midland, TX (111) | Big Spring, TX (134) |
-| 3 | Cincinnati, OH to Fresno, CA | 1,916 | Centennial, CO (104) | Cimarron Hills, CO (124) |
-| 4 | Las Vegas, NV to Spokane, WA | 802 | Nampa, ID (97) | Elko, NV (122) |
-| 5 | Tulsa, OK to New Orleans, LA | 548 | Shreveport, LA (83) | Ruston, LA (128) |
+| 1 | Charlotte, NC to Denver, CO | 1,355 | Lee's Summit, MO (121) | Shawnee, KS (122) |
+| 2 | Tallahassee, FL to Tulsa, OK | 782 | Jackson, MS (95) | North Little Rock, AR (101) |
+| 3 | Cape Coral, FL to Oxnard, CA | 2,268 | Abilene, TX (131) | San Angelo, TX (140) |
+| 4 | Greensboro, NC to Jacksonville, FL | 411 | Columbia, SC (113) | Goose Creek, SC (122) |
+| 5 | Virginia Beach, VA to Toledo, OH | 524 | Pittsburgh, PA (90) | Canton, OH (96) |
 
 ## #12: 2027-01-08
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | New Orleans, LA to Winston-Salem, NC | 710 | South Fulton, GA (115) | Newnan, GA (126) |
-| 2 | Indianapolis, IN to Lubbock, TX | 968 | Springfield, MO (110) | Joplin, MO (126) |
-| 3 | Cincinnati, OH to Kansas City, MO | 539 | Springfield, IL (103) | Alton, IL (123) |
-| 4 | Minneapolis, MN to Stockton, CA | 1,521 | West Jordan, UT (77) | Rock Springs, WY (125) |
-| 5 | Boston, MA to Pittsburgh, PA | 482 | Allentown, PA (84) | Scranton, PA (124) |
+| 1 | Portland, OR to Boston, MA | 2,533 | Fargo, ND (137) | Grand Forks, ND (139) |
+| 2 | El Paso, TX to Santa Clarita, CA | 721 | Buckeye, AZ (140) | Avondale, AZ (141) |
+| 3 | Toledo, OH to Wichita, KS | 782 | Springfield, IL (130) | Normal, IL (131) |
+| 4 | Nashville, TN to Cleveland, OH | 459 | Cincinnati, OH (117) | Hamilton, OH (133) |
+| 5 | Los Angeles, CA to Sioux Falls, SD | 1,326 | Boulder, CO (107) | Loveland, CO (108) |
 
 ## #13: 2027-01-09
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Austin, TX to Oklahoma City, OK | 360 | Denton, TX (101) | Keller, TX (120) |
-| 2 | San Jose, CA to Cape Coral, FL | 2,437 | Lubbock, TX (109) | Plainview, TX (131) |
-| 3 | Laredo, TX to Albuquerque, NM | 672 | Odessa, TX (101) | Fort Stockton, TX (139) |
-| 4 | Fort Wayne, IN to Omaha, NE | 562 | Davenport, IA (119) | Moline, IL (128) |
-| 5 | Santa Clarita, CA to Sioux Falls, SD | 1,326 | Boulder, CO (88) | Grand Junction, CO (122) |
+| 1 | Baton Rouge, LA to Oklahoma City, OK | 505 | Shreveport, LA (125) | Bossier City, LA (142) |
+| 2 | Greensboro, NC to Minneapolis, MN | 936 | Fishers, IN (129) | Hammond, IN (130) |
+| 3 | Milwaukee, WI to Kansas City, MO | 441 | Davenport, IA (133) | Moline, IL (147) |
+| 4 | Washington, DC to Tucson, AZ | 1,948 | Fayetteville, AR (131) | Springdale, AR (136) |
+| 5 | Miami, FL to Virginia Beach, VA | 805 | Wilmington, NC (76) | Myrtle Beach, SC (84) |
 
 ## #14: 2027-01-10
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Fayetteville, NC to Orlando, FL | 473 | Charleston, SC (102) | James Island, SC (124) |
-| 2 | Greensboro, NC to Tampa, FL | 583 | Savannah, GA (118) | Hilton Head Island, SC (123) |
-| 3 | Corpus Christi, TX to Jacksonville, FL | 966 | Metairie, LA (101) | Terrytown, LA (120) |
-| 4 | Bakersfield, CA to Des Moines, IA | 1,434 | Arvada, CO (108) | Dakota Ridge, CO (120) |
-| 5 | Seattle, WA to Washington, DC | 2,322 | Fargo, ND (93) | Aberdeen, SD (133) |
+| 1 | New York City, NY to Lincoln, NE | 1,183 | South Bend, IN (135) | Elkhart, IN (149) |
+| 2 | Laredo, TX to Atlanta, GA | 996 | Lafayette, LA (126) | Lake Charles, LA (137) |
+| 3 | Albuquerque, NM to Riverside, CA | 616 | Surprise, AZ (93) | Flagstaff, AZ (130) |
+| 4 | San Jose, CA to Las Vegas, NV | 383 | Clovis, CA (117) | Reedley, CA (142) |
+| 5 | Richmond, VA to Salt Lake City, UT | 1,846 | Independence, MO (110) | St. Joseph, MO (137) |
 
 ## #15: 2027-01-11
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Oxnard, CA to Cape Coral, FL | 2,268 | Abilene, TX (113) | Big Spring, TX (127) |
-| 2 | Virginia Beach, VA to Orlando, FL | 654 | Wilmington, NC (93) | Oak Island, NC (122) |
-| 3 | Tampa, FL to Baltimore, MD | 852 | North Charleston, SC (113) | Goose Creek, SC (123) |
-| 4 | Charlotte, NC to Boston, MA | 720 | Alexandria, VA (108) | Bowie, MD (121) |
-| 5 | Toledo, OH to Madison, WI | 314 | South Bend, IN (87) | Benton Harbor, MI (135) |
+| 1 | Fort Worth, TX to Corpus Christi, TX | 340 | Georgetown, TX (131) | Pflugerville, TX (144) |
+| 2 | Salt Lake City, UT to Philadelphia, PA | 1,920 | Cedar Rapids, IA (129) | Ankeny, IA (148) |
+| 3 | Baltimore, MD to Tampa, FL | 852 | North Charleston, SC (131) | Mount Pleasant, SC (134) |
+| 4 | Orlando, FL to Huntsville, AL | 526 | Columbus, GA (105) | Warner Robins, GA (109) |
+| 5 | Tucson, AZ to Sacramento, CA | 739 | Spring Valley, NV (105) | Lake Havasu City, AZ (120) |
 
 ## #16: 2027-01-12
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Denver, CO to Charlotte, NC | 1,355 | Columbia, MO (103) | Jefferson City, MO (123) |
-| 2 | Tulsa, OK to Oxnard, CA | 1,313 | Rio Rancho, NM (109) | Gallup, NM (131) |
-| 3 | Fayetteville, NC to Philadelphia, PA | 395 | Richmond, VA (108) | Mechanicsville, VA (126) |
-| 4 | Milwaukee, WI to San Diego, CA | 1,736 | Pueblo, CO (116) | Security-Widefield, CO (127) |
-| 5 | Louisville, KY to Atlanta, GA | 321 | Chattanooga, TN (87) | Athens, TN (124) |
+| 1 | Cincinnati, OH to New Orleans, LA | 708 | Huntsville, AL (113) | Franklin, TN (120) |
+| 2 | Little Rock, AR to Santa Clarita, CA | 1,490 | Rio Rancho, NM (135) | Santa Fe, NM (140) |
+| 3 | Augusta, GA to San Francisco, CA | 2,273 | Pueblo, CO (116) | Enid, OK (118) |
+| 4 | Los Angeles, CA to Boise, ID | 670 | Visalia, CA (58) | Tulare, CA (61) |
+| 5 | Detroit, MI to Worcester, MA | 574 | Amherst, NY (110) | Cheektowaga, NY (122) |
 
 ## #17: 2027-01-13
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Richmond, VA to Wichita, KS | 1,086 | Evansville, IN (120) | Evansville, IN (120) |
-| 2 | Tallahassee, FL to Chicago, IL | 810 | Murfreesboro, TN (107) | Lebanon, TN (123) |
-| 3 | Atlanta, GA to Des Moines, IA | 740 | St. Louis, MO (93) | Paducah, KY (124) |
-| 4 | Augusta, GA to Las Vegas, NV | 1,881 | Norman, OK (110) | Edmond, OK (120) |
-| 5 | San Diego, CA to Tucson, AZ | 365 | Buckeye, AZ (61) | San Luis, AZ (121) |
+| 1 | St. Louis, MO to Augusta, GA | 581 | Murfreesboro, TN (123) | Bowling Green, KY (125) |
+| 2 | Cincinnati, OH to Minneapolis, MN | 604 | Elgin, IL (139) | Schaumburg, IL (143) |
+| 3 | Huntsville, AL to Madison, WI | 596 | Evansville, IN (126) | Terre Haute, IN (133) |
+| 4 | Tampa, FL to Phoenix, AZ | 1,794 | Waco, TX (136) | Temple, TX (137) |
+| 5 | Baton Rouge, LA to Orlando, FL | 604 | Mobile, AL (81) | Gulfport, MS (83) |
 
 ## #18: 2027-01-14
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Jacksonville, FL to Little Rock, AR | 690 | Montgomery, AL (112) | Prattville, AL (129) |
-| 2 | Tampa, FL to Spokane, WA | 2,314 | Topeka, KS (106) | Manhattan, KS (122) |
-| 3 | Lubbock, TX to Modesto, CA | 1,109 | St. George, UT (88) | Tuba City, AZ (144) |
-| 4 | Pittsburgh, PA to Orlando, FL | 826 | Columbia, SC (114) | Rock Hill, SC (120) |
-| 5 | Denver, CO to Sacramento, CA | 887 | Provo, UT (94) | Nephi, UT (132) |
+| 1 | Phoenix, AZ to Cleveland, OH | 1,746 | Topeka, KS (125) | Manhattan, KS (144) |
+| 2 | Cape Coral, FL to Rochester, NY | 1,172 | High Point, NC (131) | Burlington, NC (138) |
+| 3 | Sioux Falls, SD to Laredo, TX | 1,119 | Norman, OK (123) | Lawton, OK (137) |
+| 4 | Charlotte, NC to Columbus, OH | 348 | Concord, NC (64) | Gastonia, NC (67) |
+| 5 | Indianapolis, IN to Buffalo, NY | 435 | Cleveland, OH (108) | Parma, OH (132) |
 
 ## #19: 2027-01-15
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Cleveland, OH to St. Louis, MO | 491 | Carmel, IN (120) | Carmel, IN (120) |
-| 2 | Fort Wayne, IN to Boise, ID | 1,586 | Sioux Falls, SD (86) | Mitchell, SD (120) |
-| 3 | Chicago, IL to Philadelphia, PA | 665 | Akron, OH (115) | Canton, OH (121) |
-| 4 | Columbus, GA to Port St. Lucie, FL | 452 | Gainesville, FL (116) | On Top of the World, FL (124) |
-| 5 | Fort Worth, TX to Cincinnati, OH | 841 | Little Rock, AR (87) | Paragould, AR (127) |
+| 1 | Lexington, KY to Dallas, TX | 781 | Little Rock, AR (110) | Jonesboro, AR (144) |
+| 2 | Tampa, FL to Virginia Beach, VA | 722 | Charleston, SC (120) | Mount Pleasant, SC (130) |
+| 3 | Worcester, MA to Stockton, CA | 2,595 | Sioux Falls, SD (123) | Sioux City, IA (142) |
+| 4 | Pittsburgh, PA to Huntsville, AL | 534 | Lexington, KY (87) | Huntington, WV (136) |
+| 5 | San Antonio, TX to El Paso, TX | 502 | Odessa, TX (81) | Del Rio, TX (94) |
 
 ## #20: 2027-01-16
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Columbus, OH to Port St. Lucie, FL | 888 | Augusta, GA (111) | Martinez, GA (124) |
-| 2 | Memphis, TN to Philadelphia, PA | 879 | Lexington, KY (89) | Ashland, KY (122) |
-| 3 | Des Moines, IA to Tulsa, OK | 398 | Olathe, KS (118) | Shawnee, KS (125) |
-| 4 | Detroit, MI to Sacramento, CA | 2,021 | Greeley, CO (88) | Scottsbluff, NE (137) |
-| 5 | Chicago, IL to Kansas City, MO | 411 | Peoria, IL (90) | Galesburg, IL (121) |
+| 1 | Omaha, NE to Salt Lake City, UT | 831 | Greeley, CO (112) | Loveland, CO (114) |
+| 2 | Rochester, NY to Wichita, KS | 1,101 | Peoria, IL (125) | Champaign, IL (133) |
+| 3 | Winston-Salem, NC to Nashville, TN | 365 | Knoxville, TN (124) | Johnson City, TN (126) |
+| 4 | San Diego, CA to Columbus, GA | 1,866 | Lubbock, TX (124) | Clovis, NM (133) |
+| 5 | Baton Rouge, LA to Corpus Christi, TX | 417 | League City, TX (110) | Texas City, TX (135) |
 
 ## #21: 2027-01-17
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Raleigh, NC to Phoenix, AZ | 1,899 | Broken Arrow, OK (118) | Owasso, OK (125) |
-| 2 | Washington, DC to Tallahassee, FL | 714 | Concord, NC (113) | Rock Hill, SC (122) |
-| 3 | Augusta, GA to Indianapolis, IN | 493 | Knoxville, TN (105) | Morristown, TN (120) |
-| 4 | Corpus Christi, TX to Los Angeles, CA | 1,306 | Las Cruces, NM (95) | Sunland Park, NM (124) |
-| 5 | Spokane, WA to Minneapolis, MN | 1,163 | Billings, MT (66) | Miles City, MT (131) |
+| 1 | Raleigh, NC to Wichita, KS | 1,042 | Clarksville, TN (121) | Bowling Green, KY (136) |
+| 2 | Fort Wayne, IN to Charlotte, NC | 470 | Dayton, OH (91) | Hamilton, OH (96) |
+| 3 | Minneapolis, MN to San Antonio, TX | 1,112 | Broken Arrow, OK (121) | Stillwater, OK (137) |
+| 4 | Albuquerque, NM to Reno, NV | 785 | St. George, UT (129) | Cedar City, UT (159) |
+| 5 | Columbus, GA to San Francisco, CA | 2,133 | Amarillo, TX (106) | Santa Fe, NM (107) |
 
 ## #22: 2027-01-18
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Kansas City, MO to Corpus Christi, TX | 797 | Allen, TX (112) | Wylie, TX (120) |
-| 2 | Worcester, MA to Washington, DC | 360 | Edison, NJ (120) | Edison, NJ (120) |
-| 3 | Columbus, OH to Minneapolis, MN | 627 | Elgin, IL (104) | Kenosha, WI (122) |
-| 4 | Memphis, TN to Baton Rouge, LA | 332 | Jackson, MS (96) | Vicksburg, MS (129) |
-| 5 | Columbus, GA to Stockton, CA | 2,071 | Amarillo, TX (94) | Liberal, KS (123) |
+| 1 | Riverside, CA to San Jose, CA | 344 | Bakersfield, CA (109) | Tulare, CA (121) |
+| 2 | Des Moines, IA to Huntsville, AL | 609 | St. Louis, MO (121) | O'Fallon, MO (133) |
+| 3 | Sioux Falls, SD to Memphis, TN | 680 | Columbia, MO (126) | Jefferson City, MO (139) |
+| 4 | Indianapolis, IN to Portland, OR | 1,881 | Billings, MT (85) | Rapid City, SD (149) |
+| 5 | Las Vegas, NV to Austin, TX | 1,083 | Las Cruces, NM (97) | Roswell, NM (137) |
 
 ## #23: 2027-01-19
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Richmond, VA to Tulsa, OK | 1,028 | Clarksville, TN (103) | Bowling Green, KY (121) |
-| 2 | Sioux Falls, SD to Chicago, IL | 475 | Cedar Rapids, IA (92) | Cedar Falls, IA (123) |
-| 3 | Des Moines, IA to Modesto, CA | 1,477 | Fort Collins, CO (98) | Steamboat Springs, CO (138) |
-| 4 | Bakersfield, CA to Charlotte, NC | 2,139 | Wichita, KS (88) | Dodge City, KS (121) |
-| 5 | Stockton, CA to Boise, ID | 473 | Sparks, NV (91) | Lovelock, NV (122) |
+| 1 | New Orleans, LA to Boston, MA | 1,358 | Roanoke, VA (131) | Asheville, NC (132) |
+| 2 | San Diego, CA to Baltimore, MD | 2,292 | Wichita, KS (117) | Lawrence, KS (118) |
+| 3 | Tulsa, OK to Rochester, NY | 1,088 | Carmel, IN (132) | Champaign, IL (137) |
+| 4 | New York City, NY to Winston-Salem, NC | 464 | Alexandria, VA (130) | Silver Spring, MD (138) |
+| 5 | Spokane, WA to Modesto, CA | 716 | Sparks, NV (70) | Redmond, OR (73) |
 
 ## #24: 2027-01-20
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Miami, FL to San Francisco, CA | 2,591 | Wichita Falls, TX (113) | Benbrook, TX (120) |
-| 2 | Colorado Springs, CO to Cleveland, OH | 1,231 | Des Moines, IA (98) | Ottumwa, IA (129) |
-| 3 | Madison, WI to Winston-Salem, NC | 685 | Dayton, OH (115) | Hamilton, OH (124) |
-| 4 | Charlotte, NC to Toledo, OH | 468 | Columbus, OH (71) | Huntington, WV (124) |
-| 5 | Buffalo, NY to Fayetteville, NC | 541 | Roanoke, VA (70) | Harrisonburg, VA (124) |
+| 1 | Charlotte, NC to Boise, ID | 1,958 | Lincoln, NE (121) | St. Joseph, MO (125) |
+| 2 | Indianapolis, IN to Columbus, GA | 509 | Chattanooga, TN (114) | Gallatin, TN (122) |
+| 3 | Corpus Christi, TX to Tallahassee, FL | 812 | Metairie, LA (119) | Kenner, LA (131) |
+| 4 | Augusta, GA to Worcester, MA | 822 | Richmond, VA (125) | Silver Spring, MD (127) |
+| 5 | San Jose, CA to Kansas City, MO | 1,482 | Centennial, CO (102) | Highlands Ranch, CO (106) |
 
 ## #25: 2027-01-21
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Richmond, VA to Corpus Christi, TX | 1,337 | Tuscaloosa, AL (120) | Tuscaloosa, AL (120) |
-| 2 | Buffalo, NY to Santa Clarita, CA | 2,198 | Lincoln, NE (92) | Grand Island, NE (121) |
-| 3 | Port St. Lucie, FL to Fort Worth, TX | 1,081 | Mobile, AL (107) | Gulfport, MS (123) |
-| 4 | Milwaukee, WI to Columbus, GA | 748 | Louisville, KY (93) | Elizabethtown, KY (125) |
-| 5 | Wichita, KS to Chicago, IL | 589 | Independence, MO (93) | Kirksville, MO (133) |
+| 1 | Miami, FL to Lincoln, NE | 1,403 | Tuscaloosa, AL (140) | Prattville, AL (144) |
+| 2 | Houston, TX to Madison, WI | 977 | Springfield, MO (113) | Conway, AR (125) |
+| 3 | Phoenix, AZ to Jacksonville, FL | 1,791 | Richardson, TX (141) | Mansfield, TX (144) |
+| 4 | Baton Rouge, LA to Milwaukee, WI | 889 | Memphis, TN (90) | Jonesboro, AR (122) |
+| 5 | Spokane, WA to Stockton, CA | 698 | Bend, OR (68) | Redmond, OR (78) |
 
 ## #26: 2027-01-22
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Las Vegas, NV to San Jose, CA | 383 | Clovis, CA (100) | Orange Cove, CA (126) |
-| 2 | Richmond, VA to Sioux Falls, SD | 1,090 | Joliet, IL (108) | Kokomo, IN (122) |
-| 3 | Fort Worth, TX to Raleigh, NC | 1,086 | Huntsville, AL (103) | Florence, AL (128) |
-| 4 | Laredo, TX to Buffalo, NY | 1,569 | Memphis, TN (101) | Bartlett, TN (122) |
-| 5 | New York City, NY to Louisville, KY | 649 | Pittsburgh, PA (88) | Morgantown, WV (133) |
+| 1 | New York City, NY to Cincinnati, OH | 567 | Pittsburgh, PA (107) | Harrisburg, PA (109) |
+| 2 | Augusta, GA to Miami, FL | 542 | Palm Coast, FL (141) | Daytona Beach, FL (143) |
+| 3 | Santa Clarita, CA to Tampa, FL | 2,167 | Abilene, TX (139) | Weatherford, TX (141) |
+| 4 | Little Rock, AR to Lubbock, TX | 553 | Wichita Falls, TX (120) | Sherman, TX (126) |
+| 5 | Baton Rouge, LA to Nashville, TN | 470 | Jackson, MS (103) | Florence, AL (105) |
 
 ## #27: 2027-01-23
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Albuquerque, NM to Seattle, WA | 1,183 | West Jordan, UT (102) | Grantsville, UT (125) |
-| 2 | Portland, OR to New Orleans, LA | 2,060 | Centennial, CO (116) | Castle Rock, CO (121) |
-| 3 | Columbus, GA to Greensboro, NC | 388 | Athens, GA (103) | Anderson, SC (126) |
-| 4 | Baltimore, MD to St. Louis, MO | 731 | Cincinnati, OH (104) | Covington, KY (122) |
-| 5 | Spokane, WA to Stockton, CA | 698 | Bend, OR (58) | Burns, OR (140) |
+| 1 | Omaha, NE to Detroit, MI | 668 | Rockford, IL (131) | Schaumburg, IL (132) |
+| 2 | Orlando, FL to Louisville, KY | 717 | Athens, GA (133) | Stonecrest, GA (140) |
+| 3 | Reno, NV to Des Moines, IA | 1,378 | Fort Collins, CO (108) | Loveland, CO (114) |
+| 4 | Buffalo, NY to Spokane, WA | 1,883 | Fargo, ND (137) | Moorhead, MN (159) |
+| 5 | Colorado Springs, CO to Sacramento, CA | 898 | Provo, UT (90) | Eagle Mountain, UT (96) |
 
 ## #28: 2027-01-24
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Baton Rouge, LA to Raleigh, NC | 813 | South Fulton, GA (118) | Newnan, GA (128) |
-| 2 | Riverside, CA to Modesto, CA | 325 | Visalia, CA (108) | Delano, CA (127) |
-| 3 | Cleveland, OH to Wichita, KS | 872 | Springfield, IL (120) | Springfield, IL (120) |
-| 4 | Baltimore, MD to Tucson, AZ | 1,972 | Springfield, MO (113) | Joplin, MO (128) |
-| 5 | San Jose, CA to El Paso, TX | 956 | Surprise, AZ (91) | Lake Havasu City, AZ (120) |
+| 1 | Madison, WI to San Antonio, TX | 1,069 | Fayetteville, AR (140) | Springdale, AR (144) |
+| 2 | Pittsburgh, PA to Chicago, IL | 410 | Toledo, OH (108) | Lorain, OH (109) |
+| 3 | Atlanta, GA to Cape Coral, FL | 517 | Gainesville, FL (113) | Valdosta, GA (145) |
+| 4 | Salt Lake City, UT to Washington, DC | 1,842 | Des Moines, IA (124) | Ankeny, IA (140) |
+| 5 | Portland, OR to Modesto, CA | 552 | Chico, CA (97) | Redding, CA (112) |
 
 ## #29: 2027-01-25
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Denver, CO to Columbus, GA | 1,221 | Fayetteville, AR (118) | Springdale, AR (121) |
-| 2 | Des Moines, IA to Rochester, NY | 822 | Lansing, MI (114) | Wyoming, MI (122) |
-| 3 | San Diego, CA to Miami, FL | 2,268 | Georgetown, TX (121) | Georgetown, TX (121) |
-| 4 | Philadelphia, PA to Omaha, NE | 1,091 | Fort Wayne, IN (112) | Lima, OH (121) |
-| 5 | Lubbock, TX to Laredo, TX | 442 | Midland, TX (66) | Ozona, TX (134) |
+| 1 | Port St. Lucie, FL to Fort Wayne, IN | 994 | Augusta, GA (122) | Asheville, NC (125) |
+| 2 | Kansas City, MO to Columbus, OH | 620 | Springfield, IL (133) | Decatur, IL (147) |
+| 3 | San Antonio, TX to Columbus, GA | 827 | Lafayette, LA (113) | Lake Charles, LA (117) |
+| 4 | Huntsville, AL to El Paso, TX | 1,166 | Allen, TX (132) | Flower Mound, TX (136) |
+| 5 | Minneapolis, MN to San Jose, CA | 1,570 | West Jordan, UT (100) | Sandy, UT (103) |
 
 ## #30: 2027-01-26
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Pittsburgh, PA to Port St. Lucie, FL | 909 | North Charleston, SC (110) | Goose Creek, SC (120) |
-| 2 | San Antonio, TX to Orlando, FL | 1,035 | Metairie, LA (104) | Terrytown, LA (122) |
-| 3 | Milwaukee, WI to New York City, NY | 732 | Warren, MI (94) | Willoughby, OH (122) |
-| 4 | Detroit, MI to Spokane, WA | 1,705 | Fargo, ND (94) | Aberdeen, SD (122) |
-| 5 | Portland, OR to San Francisco, CA | 536 | Chico, CA (75) | Ashland, OR (131) |
+| 1 | Buffalo, NY to Albuquerque, NM | 1,577 | Independence, MO (131) | St. Joseph, MO (140) |
+| 2 | Madison, WI to Port St. Lucie, FL | 1,202 | Sandy Springs, GA (124) | Roswell, GA (128) |
+| 3 | Wichita, KS to Baton Rouge, LA | 612 | Shreveport, LA (92) | Fort Smith, AR (112) |
+| 4 | Portland, OR to Denver, CO | 981 | Meridian, ID (100) | Caldwell, ID (103) |
+| 5 | San Diego, CA to Lubbock, TX | 887 | Tempe, AZ (101) | Queen Creek, AZ (118) |
 
 ## #31: 2027-01-27
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Salt Lake City, UT to Oklahoma City, OK | 861 | Pueblo, CO (120) | Pueblo, CO (120) |
-| 2 | Cincinnati, OH to Laredo, TX | 1,178 | Shreveport, LA (103) | Pine Bluff, AR (125) |
-| 3 | Omaha, NE to Memphis, TN | 529 | Columbia, MO (90) | Sedalia, MO (131) |
-| 4 | San Jose, CA to Miami, FL | 2,559 | Abilene, TX (111) | Weatherford, TX (121) |
-| 5 | Tucson, AZ to Colorado Springs, CO | 571 | Rio Rancho, NM (77) | Gallup, NM (122) |
+| 1 | Modesto, CA to Houston, TX | 1,565 | Rio Rancho, NM (116) | Roswell, NM (118) |
+| 2 | Washington, DC to Port St. Lucie, FL | 824 | Wilmington, NC (117) | Myrtle Beach, SC (154) |
+| 3 | New Orleans, LA to Fayetteville, NC | 741 | Columbus, GA (128) | Warner Robins, GA (131) |
+| 4 | Worcester, MA to Madison, WI | 894 | Amherst, NY (124) | Cheektowaga, NY (131) |
+| 5 | Colorado Springs, CO to Oklahoma City, OK | 465 | Pueblo, CO (59) | Enid, OK (69) |
 
 ## #32: 2027-01-28
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Fayetteville, NC to Omaha, NE | 1,019 | Evansville, IN (109) | New Albany, IN (122) |
-| 2 | Boston, MA to Augusta, GA | 854 | Richmond, VA (110) | Tuckahoe, VA (124) |
-| 3 | Lubbock, TX to New Orleans, LA | 735 | Tyler, TX (107) | Ennis, TX (126) |
-| 4 | Rochester, NY to Kansas City, MO | 924 | South Bend, IN (120) | South Bend, IN (120) |
-| 5 | Fort Worth, TX to Seattle, WA | 1,661 | Boulder, CO (88) | Rock Springs, WY (130) |
+| 1 | Richmond, VA to Cape Coral, FL | 803 | North Charleston, SC (128) | Mount Pleasant, SC (136) |
+| 2 | New York City, NY to Laredo, TX | 1,711 | Murfreesboro, TN (121) | Franklin, TN (130) |
+| 3 | Fort Worth, TX to Cleveland, OH | 1,050 | Evansville, IN (105) | Jonesboro, AR (110) |
+| 4 | Phoenix, AZ to Reno, NV | 601 | Spring Valley, NV (127) | Whitney, NV (151) |
+| 5 | New Orleans, LA to Tallahassee, FL | 348 | Mobile, AL (100) | Pensacola, FL (151) |
 
 ## #33: 2027-01-29
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Cleveland, OH to Oklahoma City, OK | 950 | St. Louis, MO (112) | St. Charles, MO (122) |
-| 2 | Philadelphia, PA to Las Vegas, NV | 2,172 | Topeka, KS (112) | St. Joseph, MO (122) |
-| 3 | San Antonio, TX to Lincoln, NE | 793 | Norman, OK (118) | Moore, OK (125) |
-| 4 | Modesto, CA to Colorado Springs, CO | 881 | St. George, UT (75) | Enoch, UT (124) |
-| 5 | Miami, FL to Washington, DC | 925 | Wilmington, NC (91) | Garden City, SC (123) |
+| 1 | Raleigh, NC to Stockton, CA | 2,342 | Topeka, KS (107) | Manhattan, KS (129) |
+| 2 | Milwaukee, WI to New York City, NY | 732 | Dearborn, MI (110) | Clinton Township, MI (114) |
+| 3 | Atlanta, GA to New Orleans, LA | 424 | Montgomery, AL (113) | Prattville, AL (141) |
+| 4 | Pittsburgh, PA to Louisville, KY | 343 | Cincinnati, OH (88) | Hamilton, OH (99) |
+| 5 | Tucson, AZ to Oxnard, CA | 496 | Menifee, CA (95) | Yuma, AZ (127) |
 
 ## #34: 2027-01-30
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Madison, WI to Lexington, KY | 436 | Carmel, IN (110) | Lafayette, IN (124) |
-| 2 | Des Moines, IA to Richmond, VA | 903 | Fishers, IN (118) | Noblesville, IN (121) |
-| 3 | Austin, TX to Tucson, AZ | 790 | Odessa, TX (87) | Fort Stockton, TX (124) |
-| 4 | Winston-Salem, NC to Memphis, TN | 554 | Murfreesboro, TN (102) | Oak Ridge, TN (121) |
-| 5 | Portland, OR to Pittsburgh, PA | 2,160 | Sioux Falls, SD (83) | Aberdeen, SD (120) |
+| 1 | Huntsville, AL to Columbus, OH | 412 | Lexington, KY (112) | Georgetown, KY (139) |
+| 2 | Little Rock, AR to Charlotte, NC | 649 | Huntsville, AL (121) | Madison, AL (141) |
+| 3 | Spokane, WA to Winston-Salem, NC | 2,049 | Sioux Falls, SD (128) | Sioux City, IA (137) |
+| 4 | Dallas, TX to Cincinnati, OH | 814 | Little Rock, AR (97) | Jonesboro, AR (142) |
+| 5 | Tampa, FL to Atlanta, GA | 417 | Tallahassee, FL (88) | Warner Robins, GA (93) |
 
 ## #35: 2027-01-31
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Reno, NV to Louisville, KY | 1,823 | Greeley, CO (110) | Evans, CO (124) |
-| 2 | Rochester, NY to Baton Rouge, LA | 1,152 | Lexington, KY (102) | Richmond, KY (124) |
-| 3 | Winston-Salem, NC to Tampa, FL | 578 | Savannah, GA (115) | Bluffton, SC (121) |
-| 4 | Laredo, TX to Santa Clarita, CA | 1,222 | Tucson, AZ (84) | Douglas, AZ (133) |
-| 5 | Dallas, TX to Memphis, TN | 420 | Little Rock, AR (89) | Malvern, AR (133) |
+| 1 | Orlando, FL to Buffalo, NY | 1,001 | High Point, NC (140) | Huntersville, NC (142) |
+| 2 | Port St. Lucie, FL to Toledo, OH | 1,009 | Columbia, SC (124) | Asheville, NC (126) |
+| 3 | Columbus, GA to Cleveland, OH | 650 | Knoxville, TN (116) | Kingsport, TN (121) |
+| 4 | Chicago, IL to Fresno, CA | 1,743 | Greeley, CO (141) | Longmont, CO (142) |
+| 5 | Memphis, TN to Lubbock, TX | 682 | Norman, OK (96) | Lawton, OK (99) |
 
 ## #36: 2027-02-01
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Tucson, AZ to Little Rock, AR | 1,086 | Lubbock, TX (111) | Plainview, TX (133) |
-| 2 | San Antonio, TX to Tulsa, OK | 487 | Lewisville, TX (115) | Mansfield, TX (121) |
-| 3 | Worcester, MA to Houston, TX | 1,566 | Knoxville, TN (104) | Cookeville, TN (127) |
-| 4 | Sacramento, CA to Omaha, NE | 1,362 | Provo, UT (98) | Steamboat Springs, CO (122) |
-| 5 | Fayetteville, NC to Tallahassee, FL | 447 | Augusta, GA (88) | Statesboro, GA (128) |
+| 1 | Tallahassee, FL to El Paso, TX | 1,315 | Tyler, TX (127) | Huntsville, TX (135) |
+| 2 | Tampa, FL to San Francisco, CA | 2,397 | Amarillo, TX (124) | Clovis, NM (147) |
+| 3 | St. Louis, MO to Baltimore, MD | 731 | Dayton, OH (116) | Hamilton, OH (138) |
+| 4 | Winston-Salem, NC to Detroit, MI | 456 | Akron, OH (76) | Parma, OH (78) |
+| 5 | Columbus, GA to Des Moines, IA | 790 | Clarksville, TN (99) | O'Fallon, MO (103) |
 
 ## #37: 2027-02-02
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Fresno, CA to Columbus, GA | 1,989 | Amarillo, TX (109) | Pampa, TX (135) |
-| 2 | Nashville, TN to Albuquerque, NM | 1,116 | Broken Arrow, OK (115) | Stillwater, OK (128) |
-| 3 | Buffalo, NY to Cincinnati, OH | 392 | Akron, OH (114) | Cuyahoga Falls, OH (127) |
-| 4 | Greensboro, NC to Atlanta, GA | 306 | Concord, NC (83) | Greenville, SC (123) |
-| 5 | Fort Worth, TX to Los Angeles, CA | 1,208 | Las Cruces, NM (79) | Socorro, NM (139) |
+| 1 | Milwaukee, WI to Cincinnati, OH | 323 | South Bend, IN (128) | Kokomo, IN (134) |
+| 2 | Tulsa, OK to Columbus, OH | 753 | St. Louis, MO (112) | O'Fallon, MO (113) |
+| 3 | Santa Clarita, CA to Greensboro, NC | 2,176 | Broken Arrow, OK (103) | Edmond, OK (115) |
+| 4 | Riverside, CA to Corpus Christi, TX | 1,257 | Las Cruces, NM (112) | Socorro, TX (148) |
+| 5 | Portland, OR to Tucson, AZ | 1,113 | St. George, UT (89) | Whitney, NV (94) |
 
 ## #38: 2027-02-03
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Dallas, TX to Washington, DC | 1,182 | Clarksville, TN (114) | Hendersonville, TN (123) |
-| 2 | Huntsville, AL to Cape Coral, FL | 628 | Tallahassee, FL (113) | Thomasville, GA (135) |
-| 3 | Charlotte, NC to Baton Rouge, LA | 685 | Montgomery, AL (105) | Prattville, AL (123) |
-| 4 | Portland, OR to Tampa, FL | 2,501 | Wichita, KS (93) | Dodge City, KS (129) |
-| 5 | Boise, ID to Fresno, CA | 510 | Sparks, NV (73) | Fallon, NV (127) |
+| 1 | Corpus Christi, TX to Dallas, TX | 346 | Georgetown, TX (116) | Temple, TX (122) |
+| 2 | Lincoln, NE to Cleveland, OH | 780 | Davenport, IA (129) | Bolingbrook, IL (136) |
+| 3 | Boston, MA to Denver, CO | 1,765 | Elgin, IL (140) | Kenosha, WI (141) |
+| 4 | Baltimore, MD to Worcester, MA | 325 | Edison, NJ (138) | Greenburgh, NY (141) |
+| 5 | Madison, WI to Richmond, VA | 735 | Fort Wayne, IN (100) | Canton, OH (101) |
 
 ## #39: 2027-02-04
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Miami, FL to Tallahassee, FL | 407 | Brandon, FL (119) | Wesley Chapel, FL (124) |
-| 2 | Baltimore, MD to Salt Lake City, UT | 1,857 | Des Moines, IA (113) | Ankeny, IA (121) |
-| 3 | Fayetteville, NC to Detroit, MI | 551 | Roanoke, VA (92) | Parkersburg, WV (120) |
-| 4 | Lincoln, NE to Columbus, OH | 721 | Peoria, IL (119) | Bloomington, IL (120) |
-| 5 | Madison, WI to Denver, CO | 838 | Omaha, NE (87) | Fremont, NE (124) |
+| 1 | Spokane, WA to Fort Worth, TX | 1,472 | Boulder, CO (136) | Longmont, CO (137) |
+| 2 | Seattle, WA to Santa Clarita, CA | 934 | Sparks, NV (120) | Carson City, NV (121) |
+| 3 | Charlotte, NC to Orlando, FL | 463 | Savannah, GA (135) | Hilton Head Island, SC (150) |
+| 4 | Fresno, CA to Cincinnati, OH | 1,916 | Centennial, CO (122) | Highlands Ranch, CO (124) |
+| 5 | Virginia Beach, VA to Indianapolis, IN | 587 | Roanoke, VA (98) | Lynchburg, VA (103) |
 
 ## #40: 2027-02-05
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Rochester, NY to Memphis, TN | 864 | Dayton, OH (114) | Hamilton, OH (123) |
-| 2 | Lincoln, NE to Milwaukee, WI | 476 | Cedar Rapids, IA (113) | Marion, IA (123) |
-| 3 | Buffalo, NY to Indianapolis, IN | 435 | Cleveland, OH (99) | Lorain, OH (123) |
-| 4 | Worcester, MA to Madison, WI | 894 | Amherst, NY (106) | Grand Island, NY (123) |
-| 5 | San Francisco, CA to Richmond, VA | 2,435 | Lincoln, NE (87) | Kearney, NE (121) |
+| 1 | Reno, NV to Santa Clarita, CA | 362 | Visalia, CA (123) | Tulare, CA (128) |
+| 2 | Louisville, KY to Miami, FL | 921 | Macon, GA (120) | Warner Robins, GA (132) |
+| 3 | Philadelphia, PA to Modesto, CA | 2,446 | Lincoln, NE (115) | Sioux City, IA (116) |
+| 4 | San Antonio, TX to Baton Rouge, LA | 443 | Beaumont, TX (132) | The Woodlands, TX (134) |
+| 5 | Lexington, KY to Oklahoma City, OK | 742 | Springfield, MO (92) | Jonesboro, AR (101) |
 
 ## #41: 2027-02-06
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Tampa, FL to Virginia Beach, VA | 722 | Charleston, SC (104) | James Island, SC (126) |
-| 2 | Houston, TX to Augusta, GA | 828 | Jackson, MS (89) | Hattiesburg, MS (122) |
-| 3 | Tulsa, OK to Huntsville, AL | 538 | Memphis, TN (90) | Searcy, AR (125) |
-| 4 | Pittsburgh, PA to Chicago, IL | 410 | Toledo, OH (97) | Findlay, OH (128) |
-| 5 | Oklahoma City, OK to Seattle, WA | 1,523 | Fort Collins, CO (79) | Rock Springs, WY (124) |
+| 1 | Las Vegas, NV to Jacksonville, FL | 1,966 | Wichita Falls, TX (135) | Lawton, OK (143) |
+| 2 | Houston, TX to Fayetteville, NC | 1,027 | Tuscaloosa, AL (130) | Hoover, AL (133) |
+| 3 | Des Moines, IA to Little Rock, AR | 479 | Columbia, MO (110) | Jefferson City, MO (128) |
+| 4 | Laredo, TX to Albuquerque, NM | 672 | Odessa, TX (118) | Hobbs, NM (119) |
+| 5 | New Orleans, LA to St. Louis, MO | 599 | Memphis, TN (100) | Jonesboro, AR (107) |
 
 ## #42: 2027-02-07
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Fort Wayne, IN to Des Moines, IA | 441 | Davenport, IA (107) | Yorkville, IL (121) |
-| 2 | Raleigh, NC to Dallas, TX | 1,056 | Huntsville, AL (106) | Decatur, AL (122) |
-| 3 | Milwaukee, WI to Riverside, CA | 1,703 | Centennial, CO (113) | Englewood, CO (121) |
-| 4 | Cleveland, OH to Washington, DC | 305 | Pittsburgh, PA (103) | Monroeville, PA (129) |
-| 5 | Minneapolis, MN to Boise, ID | 1,135 | Billings, MT (71) | Gillette, WY (122) |
+| 1 | Fayetteville, NC to Little Rock, AR | 760 | Chattanooga, TN (131) | Madison, AL (134) |
+| 2 | Pittsburgh, PA to Tallahassee, FL | 732 | Athens, GA (104) | Asheville, NC (141) |
+| 3 | Lincoln, NE to Columbus, OH | 721 | Peoria, IL (140) | Bloomington, IL (143) |
+| 4 | El Paso, TX to Seattle, WA | 1,376 | Provo, UT (104) | Orem, UT (106) |
+| 5 | Bakersfield, CA to Raleigh, NC | 2,253 | Wichita, KS (110) | Joplin, MO (113) |
 
 ## #43: 2027-02-08
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Wichita, KS to Jacksonville, FL | 1,030 | Tuscaloosa, AL (100) | Olive Branch, MS (120) |
-| 2 | Miami, FL to Reno, NV | 2,469 | Wichita Falls, TX (120) | Wichita Falls, TX (120) |
-| 3 | New Orleans, LA to Washington, DC | 965 | Sandy Springs, GA (115) | Alpharetta, GA (122) |
-| 4 | Fayetteville, NC to Little Rock, AR | 760 | Chattanooga, TN (115) | Cleveland, TN (124) |
-| 5 | Oklahoma City, OK to Laredo, TX | 562 | Killeen, TX (90) | Stephenville, TX (125) |
+| 1 | Chicago, IL to Laredo, TX | 1,196 | Fayetteville, AR (121) | Fort Smith, AR (136) |
+| 2 | Fort Wayne, IN to Washington, DC | 455 | Pittsburgh, PA (96) | Canton, OH (120) |
+| 3 | Des Moines, IA to Richmond, VA | 903 | Fishers, IN (139) | Noblesville, IN (145) |
+| 4 | Bakersfield, CA to Port St. Lucie, FL | 2,334 | Abilene, TX (133) | Mansfield, TX (139) |
+| 5 | San Diego, CA to Colorado Springs, CO | 810 | Surprise, AZ (64) | Flagstaff, AZ (134) |
 
 ## #44: 2027-02-09
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Indianapolis, IN to San Jose, CA | 1,926 | Westminster, CO (119) | Longmont, CO (120) |
-| 2 | Fort Wayne, IN to Tampa, FL | 923 | Athens, GA (115) | Gainesville, GA (127) |
-| 3 | Seattle, WA to Fresno, CA | 762 | Bend, OR (91) | Klamath Falls, OR (120) |
-| 4 | Phoenix, AZ to Modesto, CA | 579 | Enterprise, NV (83) | Fort Irwin, CA (133) |
-| 5 | Tucson, AZ to Bakersfield, CA | 513 | Buckeye, AZ (75) | Blythe, CA (135) |
+| 1 | Atlanta, GA to Austin, TX | 818 | Jackson, MS (127) | Monroe, LA (138) |
+| 2 | Sacramento, CA to Milwaukee, WI | 1,771 | Fort Collins, CO (100) | Loveland, CO (104) |
+| 3 | Raleigh, NC to Rochester, NY | 513 | Arlington, VA (90) | Columbia, MD (91) |
+| 4 | Portland, OR to Omaha, NE | 1,368 | Billings, MT (92) | Idaho Falls, ID (100) |
+| 5 | San Antonio, TX to Cape Coral, FL | 1,028 | Metairie, LA (77) | Kenner, LA (84) |
 
 ## #45: 2027-02-10
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Port St. Lucie, FL to Toledo, OH | 1,009 | Columbia, SC (107) | Greer, SC (125) |
-| 2 | Tulsa, OK to St. Louis, MO | 361 | Springfield, MO (114) | Nixa, MO (125) |
-| 3 | Charlotte, NC to Worcester, MA | 688 | Alexandria, VA (113) | Waldorf, MD (123) |
-| 4 | Portland, OR to Boston, MA | 2,533 | Fargo, ND (118) | Moorhead, MN (129) |
-| 5 | Indianapolis, IN to Fort Worth, TX | 789 | Fayetteville, AR (83) | Harrison, AR (125) |
+| 1 | Nashville, TN to Sioux Falls, SD | 733 | Springfield, IL (100) | O'Fallon, MO (120) |
+| 2 | El Paso, TX to Riverside, CA | 651 | Buckeye, AZ (131) | Avondale, AZ (133) |
+| 3 | Albuquerque, NM to Miami, FL | 1,696 | Lafayette, LA (129) | Alexandria, LA (157) |
+| 4 | Washington, DC to Lincoln, NE | 1,047 | Carmel, IN (139) | Noblesville, IN (145) |
+| 5 | Reno, NV to Portland, OR | 439 | Bend, OR (98) | Redmond, OR (99) |
 
 ## #46: 2027-02-11
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Detroit, MI to Tulsa, OK | 812 | Springfield, IL (117) | Granite City, IL (120) |
-| 2 | Bakersfield, CA to Fort Worth, TX | 1,253 | Rio Rancho, NM (99) | Los Lunas, NM (125) |
-| 3 | Sioux Falls, SD to Memphis, TN | 680 | Columbia, MO (108) | Sedalia, MO (124) |
-| 4 | San Antonio, TX to Tampa, FL | 977 | Metairie, LA (89) | Bayou Cane, LA (121) |
-| 5 | Oxnard, CA to Lexington, KY | 1,944 | Pueblo, CO (93) | Garden City, KS (124) |
+| 1 | Boston, MA to Lexington, KY | 769 | Allentown, PA (100) | Frederick, MD (104) |
+| 2 | Oxnard, CA to Dallas, TX | 1,290 | Rio Rancho, NM (100) | Roswell, NM (107) |
+| 3 | Worcester, MA to Phoenix, AZ | 2,257 | Independence, MO (135) | St. Joseph, MO (138) |
+| 4 | Chicago, IL to Cleveland, OH | 308 | Toledo, OH (108) | Kalamazoo, MI (109) |
+| 5 | Greensboro, NC to Atlanta, GA | 306 | Concord, NC (97) | Gastonia, NC (125) |
 
 ## #47: 2027-02-12
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Lubbock, TX to Cape Coral, FL | 1,282 | Lafayette, LA (116) | Marrero, LA (120) |
-| 2 | Des Moines, IA to Fayetteville, NC | 916 | Louisville, KY (103) | Jeffersonville, IN (126) |
-| 3 | Buffalo, NY to Virginia Beach, VA | 444 | Arlington, VA (98) | Hagerstown, MD (121) |
-| 4 | Tampa, FL to Bakersfield, CA | 2,197 | Abilene, TX (116) | Stephenville, TX (123) |
-| 5 | Corpus Christi, TX to Baton Rouge, LA | 417 | League City, TX (94) | Freeport, TX (123) |
+| 1 | Augusta, GA to Tampa, FL | 383 | Gainesville, FL (113) | Hinesville, GA (118) |
+| 2 | Fort Wayne, IN to Oxnard, CA | 1,910 | Pueblo, CO (131) | Englewood, CO (132) |
+| 3 | Denver, CO to Buffalo, NY | 1,367 | Cedar Rapids, IA (137) | Ankeny, IA (140) |
+| 4 | Greensboro, NC to Miami, FL | 712 | North Charleston, SC (102) | Mount Pleasant, SC (107) |
+| 5 | San Francisco, CA to San Antonio, TX | 1,488 | Tempe, AZ (93) | Avondale, AZ (94) |
 
 ## #48: 2027-02-13
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Winston-Salem, NC to Lincoln, NE | 944 | Evansville, IN (107) | Mattoon, IL (121) |
-| 2 | Atlanta, GA to Albuquerque, NM | 1,270 | Norman, OK (103) | Shawnee, OK (120) |
-| 3 | Rochester, NY to Tucson, AZ | 1,956 | Topeka, KS (119) | Lawrence, KS (122) |
-| 4 | Lexington, KY to Wichita, KS | 701 | St. Louis, MO (95) | Mehlville, MO (120) |
-| 5 | Salt Lake City, UT to Phoenix, AZ | 505 | St. George, UT (64) | Page, AZ (132) |
+| 1 | Columbus, OH to Orlando, FL | 795 | Augusta, GA (123) | Greenville, SC (143) |
+| 2 | San Antonio, TX to Huntsville, AL | 787 | Shreveport, LA (110) | Bossier City, LA (126) |
+| 3 | Memphis, TN to Detroit, MI | 623 | Evansville, IN (125) | Bloomington, IN (144) |
+| 4 | New Orleans, LA to Philadelphia, PA | 1,088 | Sandy Springs, GA (120) | Asheville, NC (141) |
+| 5 | Raleigh, NC to Modesto, CA | 2,330 | Topeka, KS (106) | Manhattan, KS (127) |
 
 ## #49: 2027-02-14
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Worcester, MA to Modesto, CA | 2,589 | Sioux Falls, SD (106) | Sioux City, IA (122) |
-| 2 | Tulsa, OK to Houston, TX | 443 | Tyler, TX (110) | Greenville, TX (121) |
-| 3 | Jacksonville, FL to Richmond, VA | 554 | North Charleston, SC (101) | Florence, SC (128) |
-| 4 | Lexington, KY to Milwaukee, WI | 393 | Fishers, IN (113) | Kokomo, IN (127) |
-| 5 | Cincinnati, OH to Huntsville, AL | 325 | Murfreesboro, TN (85) | Glasgow, KY (132) |
+| 1 | Rochester, NY to Salt Lake City, UT | 1,757 | Sioux Falls, SD (120) | Sioux City, IA (133) |
+| 2 | Albuquerque, NM to Seattle, WA | 1,183 | West Jordan, UT (119) | Sandy, UT (122) |
+| 3 | Toledo, OH to Huntsville, AL | 506 | Cincinnati, OH (105) | Hamilton, OH (124) |
+| 4 | Fort Worth, TX to Virginia Beach, VA | 1,241 | Murfreesboro, TN (126) | Franklin, TN (133) |
+| 5 | Tulsa, OK to Columbus, GA | 677 | Little Rock, AR (101) | North Little Rock, AR (118) |
 
 ## #50: 2027-02-15
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Pittsburgh, PA to Sioux Falls, SD | 884 | Elgin, IL (118) | Waukegan, IL (122) |
-| 2 | Virginia Beach, VA to St. Louis, MO | 786 | Lexington, KY (98) | Ashland, KY (122) |
-| 3 | Cincinnati, OH to Sacramento, CA | 1,976 | Greeley, CO (115) | Brighton, CO (120) |
-| 4 | San Jose, CA to Tucson, AZ | 715 | Victorville, CA (95) | Barstow, CA (126) |
-| 5 | El Paso, TX to Houston, TX | 674 | Odessa, TX (85) | Crane, TX (124) |
+| 1 | Greensboro, NC to Philadelphia, PA | 368 | Alexandria, VA (115) | Silver Spring, MD (117) |
+| 2 | Houston, TX to Washington, DC | 1,218 | Huntsville, AL (129) | Madison, AL (152) |
+| 3 | Atlanta, GA to Cleveland, OH | 555 | Knoxville, TN (93) | Johnson City, TN (94) |
+| 4 | New Orleans, LA to Port St. Lucie, FL | 618 | Clearwater, FL (91) | Largo, FL (94) |
+| 5 | Buffalo, NY to San Jose, CA | 2,280 | Greeley, CO (100) | Sioux City, IA (104) |
 
 ## #51: 2027-02-16
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Augusta, GA to Albuquerque, NM | 1,410 | Little Rock, AR (103) | Hot Springs, AR (123) |
-| 2 | Salt Lake City, UT to Boston, MA | 2,094 | Rochester, MN (113) | La Crosse, WI (125) |
-| 3 | San Diego, CA to El Paso, TX | 627 | Tucson, AZ (100) | Marana, AZ (122) |
-| 4 | Riverside, CA to Stockton, CA | 352 | Visalia, CA (112) | Tulare, CA (122) |
-| 5 | Minneapolis, MN to Fresno, CA | 1,489 | Provo, UT (76) | Rock Springs, WY (120) |
+| 1 | Boston, MA to St. Louis, MO | 1,036 | Akron, OH (126) | Parma, OH (131) |
+| 2 | Cape Coral, FL to New York City, NY | 1,078 | Wilmington, NC (137) | Myrtle Beach, SC (153) |
+| 3 | Winston-Salem, NC to Oxnard, CA | 2,189 | Amarillo, TX (97) | Edmond, OK (112) |
+| 4 | Tallahassee, FL to Raleigh, NC | 492 | Columbia, SC (118) | Sumter, SC (128) |
+| 5 | Chicago, IL to Richmond, VA | 617 | Dayton, OH (100) | Springfield, OH (128) |
 
 ## #52: 2027-02-17
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Des Moines, IA to Austin, TX | 816 | Broken Arrow, OK (120) | Broken Arrow, OK (120) |
-| 2 | Bakersfield, CA to Baton Rouge, LA | 1,644 | Lubbock, TX (90) | Roswell, NM (127) |
-| 3 | Cape Coral, FL to New York City, NY | 1,078 | Wilmington, NC (117) | Myrtle Beach, SC (124) |
-| 4 | Rochester, NY to Boston, MA | 337 | Albany, NY (117) | Schenectady, NY (124) |
-| 5 | Albuquerque, NM to Riverside, CA | 616 | Surprise, AZ (81) | Prescott Valley, AZ (127) |
+| 1 | Charlotte, NC to Tucson, AZ | 1,735 | Norman, OK (124) | Lawton, OK (126) |
+| 2 | Rochester, NY to Madison, WI | 594 | Lansing, MI (118) | Troy, MI (121) |
+| 3 | Denver, CO to Bakersfield, CA | 825 | St. George, UT (124) | Cedar City, UT (153) |
+| 4 | San Antonio, TX to Las Vegas, NV | 1,071 | Las Cruces, NM (121) | Carlsbad, NM (129) |
+| 5 | Dallas, TX to Phoenix, AZ | 884 | Lubbock, TX (91) | Roswell, NM (157) |
 
 ## #53: 2027-02-18
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Columbus, OH to Tallahassee, FL | 662 | Knoxville, TN (106) | Maryville, TN (124) |
-| 2 | Philadelphia, PA to Sioux Falls, SD | 1,136 | South Bend, IN (109) | Kalamazoo, MI (124) |
-| 3 | Kansas City, MO to El Paso, TX | 839 | Amarillo, TX (107) | Pampa, TX (138) |
-| 4 | Omaha, NE to Jacksonville, FL | 1,098 | Clarksville, TN (96) | Murray, KY (130) |
-| 5 | Santa Clarita, CA to Winston-Salem, NC | 2,150 | Wichita, KS (91) | Liberal, KS (130) |
+| 1 | Huntsville, AL to Virginia Beach, VA | 612 | High Point, NC (123) | Asheville, NC (129) |
+| 2 | Rochester, NY to Corpus Christi, TX | 1,530 | Clarksville, TN (124) | Jackson, TN (150) |
+| 3 | Minneapolis, MN to Richmond, VA | 965 | South Bend, IN (129) | Kalamazoo, MI (136) |
+| 4 | Lubbock, TX to St. Louis, MO | 738 | Broken Arrow, OK (134) | Stillwater, OK (148) |
+| 5 | Little Rock, AR to Baltimore, MD | 919 | Lexington, KY (108) | Bowling Green, KY (127) |
 
 ## #54: 2027-02-19
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Riverside, CA to Seattle, WA | 978 | Sparks, NV (104) | Fernley, NV (122) |
-| 2 | Worcester, MA to Las Vegas, NV | 2,332 | Des Moines, IA (112) | Ankeny, IA (121) |
-| 3 | Jacksonville, FL to Pittsburgh, PA | 705 | Concord, NC (118) | Gastonia, NC (120) |
-| 4 | Columbus, GA to Baton Rouge, LA | 391 | Mobile, AL (81) | Monroeville, AL (134) |
-| 5 | Orlando, FL to Detroit, MI | 958 | Augusta, GA (90) | Greer, SC (126) |
+| 1 | Greensboro, NC to New Orleans, LA | 730 | South Fulton, GA (136) | Auburn, AL (140) |
+| 2 | Atlanta, GA to Omaha, NE | 817 | St. Louis, MO (105) | O'Fallon, MO (119) |
+| 3 | San Francisco, CA to Lexington, KY | 2,055 | Centennial, CO (136) | Highlands Ranch, CO (138) |
+| 4 | New York City, NY to Nashville, TN | 759 | Roanoke, VA (82) | Frederick, MD (89) |
+| 5 | Phoenix, AZ to Spokane, WA | 1,021 | Nampa, ID (76) | Caldwell, ID (77) |
 
 ## #55: 2027-02-20
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Greensboro, NC to Chicago, IL | 581 | Dayton, OH (107) | Mason, OH (124) |
-| 2 | Des Moines, IA to Indianapolis, IN | 410 | Peoria, IL (120) | Peoria, IL (120) |
-| 3 | Nashville, TN to Virginia Beach, VA | 602 | Roanoke, VA (93) | Bristol, TN (128) |
-| 4 | Modesto, CA to New York City, NY | 2,496 | Lincoln, NE (100) | Grand Island, NE (122) |
-| 5 | Raleigh, NC to Lexington, KY | 357 | Winston-Salem, NC (82) | Mount Airy, NC (126) |
+| 1 | Louisville, KY to Oklahoma City, OK | 677 | Springfield, MO (106) | Cape Girardeau, MO (120) |
+| 2 | Rochester, NY to Bakersfield, CA | 2,255 | Lincoln, NE (102) | Sioux City, IA (115) |
+| 3 | Charlotte, NC to Tampa, FL | 512 | Savannah, GA (120) | Hilton Head Island, SC (121) |
+| 4 | Omaha, NE to Toledo, OH | 641 | Davenport, IA (137) | DeKalb, IL (145) |
+| 5 | Spokane, WA to Lubbock, TX | 1,265 | Boulder, CO (77) | Ogden, UT (84) |
 
 ## #56: 2027-02-21
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Boise, ID to Tulsa, OK | 1,185 | Boulder, CO (119) | Longmont, CO (122) |
-| 2 | Oxnard, CA to Corpus Christi, TX | 1,360 | Las Cruces, NM (94) | Sunland Park, NM (120) |
-| 3 | New Orleans, LA to Memphis, TN | 359 | Jackson, MS (115) | Pearl, MS (132) |
-| 4 | Tampa, FL to Lexington, KY | 704 | Macon, GA (115) | Perry, GA (126) |
-| 5 | Madison, WI to Reno, NV | 1,589 | Fort Collins, CO (77) | Scottsbluff, NE (127) |
+| 1 | El Paso, TX to Nashville, TN | 1,167 | Wichita Falls, TX (128) | Sherman, TX (138) |
+| 2 | Oklahoma City, OK to Milwaukee, WI | 733 | Columbia, MO (120) | Blue Springs, MO (129) |
+| 3 | Kansas City, MO to Cape Coral, FL | 1,133 | Tuscaloosa, AL (138) | Prattville, AL (140) |
+| 4 | Houston, TX to Wichita, KS | 559 | Allen, TX (125) | Rowlett, TX (132) |
+| 5 | Toledo, OH to Spokane, WA | 1,701 | Fargo, ND (96) | Bismarck, ND (134) |
 
 ## #57: 2027-02-22
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Austin, TX to New Orleans, LA | 459 | Beaumont, TX (119) | Port Arthur, TX (121) |
-| 2 | Modesto, CA to Kansas City, MO | 1,430 | Centennial, CO (93) | Grand Junction, CO (124) |
-| 3 | Fort Wayne, IN to Buffalo, NY | 343 | Dearborn, MI (90) | Port Clinton, OH (125) |
-| 4 | Tulsa, OK to Augusta, GA | 816 | Memphis, TN (96) | Bartlett, TN (120) |
-| 5 | Portland, OR to Toledo, OH | 1,956 | Billings, MT (73) | Pierre, SD (121) |
+| 1 | Charlotte, NC to Memphis, TN | 520 | Chattanooga, TN (128) | Cleveland, TN (151) |
+| 2 | Fort Wayne, IN to Orlando, FL | 895 | Athens, GA (125) | Asheville, NC (126) |
+| 3 | Indianapolis, IN to Omaha, NE | 524 | Peoria, IL (119) | Quincy, IL (125) |
+| 4 | Santa Clarita, CA to Virginia Beach, VA | 2,377 | Wichita, KS (117) | Manhattan, KS (118) |
+| 5 | Sacramento, CA to Wichita, KS | 1,311 | Provo, UT (88) | Grand Junction, CO (144) |
 
 ## #58: 2027-02-23
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Little Rock, AR to Lubbock, TX | 553 | Wichita Falls, TX (102) | Ardmore, OK (134) |
-| 2 | Fresno, CA to Boston, MA | 2,588 | Omaha, NE (97) | Sioux City, IA (122) |
-| 3 | Rochester, NY to Nashville, TN | 686 | Columbus, OH (93) | Newark, OH (126) |
-| 4 | Worcester, MA to Indianapolis, IN | 767 | Pittsburgh, PA (92) | Cranberry Township, PA (120) |
-| 5 | Greensboro, NC to Fort Worth, TX | 1,024 | Huntsville, AL (92) | Florence, AL (124) |
+| 1 | Miami, FL to Las Vegas, NV | 2,177 | Richardson, TX (133) | Mansfield, TX (145) |
+| 2 | Portland, OR to Los Angeles, CA | 826 | Sparks, NV (135) | Carson City, NV (145) |
+| 3 | Dallas, TX to St. Louis, MO | 548 | Fayetteville, AR (125) | Fort Smith, AR (134) |
+| 4 | Little Rock, AR to Omaha, NE | 492 | Lee's Summit, MO (126) | Shawnee, KS (127) |
+| 5 | Cape Coral, FL to Memphis, TN | 763 | Montgomery, AL (100) | Dothan, AL (139) |
 
 ## #59: 2027-02-24
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Lexington, KY to Columbus, GA | 383 | Chattanooga, TN (100) | Cleveland, TN (127) |
-| 2 | Lincoln, NE to Memphis, TN | 531 | Lee's Summit, MO (100) | Warrensburg, MO (123) |
-| 3 | Denver, CO to New York City, NY | 1,627 | Davenport, IA (117) | Plainfield, IL (121) |
-| 4 | Tallahassee, FL to Cincinnati, OH | 601 | Sandy Springs, GA (112) | Milton, GA (124) |
-| 5 | Virginia Beach, VA to Milwaukee, WI | 762 | Akron, OH (89) | Newark, OH (121) |
+| 1 | Boston, MA to Louisville, KY | 824 | Pittsburgh, PA (110) | Harrisburg, PA (122) |
+| 2 | Riverside, CA to Salt Lake City, UT | 559 | Sunrise Manor, NV (105) | Whitney, NV (123) |
+| 3 | Port St. Lucie, FL to Lubbock, TX | 1,350 | Metairie, LA (122) | Gulfport, MS (134) |
+| 4 | San Diego, CA to New Orleans, LA | 1,606 | Odessa, TX (136) | Hobbs, NM (150) |
+| 5 | Virginia Beach, VA to Chicago, IL | 712 | Columbus, OH (89) | Canton, OH (93) |
 
 ## #60: 2027-02-25
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Albuquerque, NM to Washington, DC | 1,648 | Springfield, MO (107) | Jefferson City, MO (121) |
-| 2 | Miami, FL to St. Louis, MO | 1,062 | Columbus, GA (115) | Phenix City, AL (131) |
-| 3 | New Orleans, LA to Oklahoma City, OK | 576 | Shreveport, LA (113) | Bossier City, LA (122) |
-| 4 | Worcester, MA to Toledo, OH | 605 | Amherst, NY (82) | Elmira, NY (127) |
-| 5 | Reno, NV to Portland, OR | 439 | Bend, OR (84) | Alturas, CA (124) |
+| 1 | Bakersfield, CA to Cape Coral, FL | 2,265 | Abilene, TX (139) | Weatherford, TX (141) |
+| 2 | Baton Rouge, LA to St. Louis, MO | 568 | Memphis, TN (93) | Jonesboro, AR (121) |
+| 3 | New York City, NY to Minneapolis, MN | 1,016 | Sterling Heights, MI (125) | Clinton Township, MI (131) |
+| 4 | Oxnard, CA to Phoenix, AZ | 411 | Menifee, CA (106) | Hemet, CA (115) |
+| 5 | Winston-Salem, NC to Des Moines, IA | 812 | Carmel, IN (105) | Champaign, IL (116) |
 
 ## #61: 2027-02-26
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Philadelphia, PA to Winston-Salem, NC | 384 | Alexandria, VA (100) | Fredericksburg, VA (131) |
-| 2 | Boise, ID to San Antonio, TX | 1,383 | Rio Rancho, NM (89) | Durango, CO (125) |
-| 3 | Albuquerque, NM to Buffalo, NY | 1,577 | Independence, MO (112) | Leavenworth, KS (124) |
-| 4 | Memphis, TN to Oklahoma City, OK | 422 | Fayetteville, AR (92) | Russellville, AR (127) |
-| 5 | Salt Lake City, UT to Little Rock, AR | 1,146 | Pueblo, CO (85) | Dodge City, KS (120) |
+| 1 | Chicago, IL to Wichita, KS | 589 | Independence, MO (109) | Blue Springs, MO (119) |
+| 2 | Tulsa, OK to Seattle, WA | 1,558 | Fort Collins, CO (93) | Loveland, CO (99) |
+| 3 | Houston, TX to Augusta, GA | 828 | Jackson, MS (103) | Hattiesburg, MS (149) |
+| 4 | Louisville, KY to Fayetteville, NC | 441 | Concord, NC (86) | Johnson City, TN (136) |
+| 5 | Kansas City, MO to Stockton, CA | 1,441 | Arvada, CO (109) | Highlands Ranch, CO (113) |
 
 ## #62: 2027-02-27
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Jacksonville, FL to Cincinnati, OH | 629 | Athens, GA (103) | Anderson, SC (129) |
-| 2 | Port St. Lucie, FL to Rochester, NY | 1,107 | Fayetteville, NC (114) | Apex, NC (122) |
-| 3 | Corpus Christi, TX to Augusta, GA | 996 | Baton Rouge, LA (104) | Hattiesburg, MS (123) |
-| 4 | New Orleans, LA to Charlotte, NC | 649 | Montgomery, AL (110) | Auburn, AL (123) |
-| 5 | Seattle, WA to Toledo, OH | 1,929 | Fargo, ND (71) | Mandan, ND (125) |
+| 1 | Orlando, FL to Baltimore, MD | 791 | North Charleston, SC (119) | Mount Pleasant, SC (125) |
+| 2 | Dallas, TX to Stockton, CA | 1,421 | Rio Rancho, NM (121) | Farmington, NM (142) |
+| 3 | Sacramento, CA to Santa Clarita, CA | 333 | Clovis, CA (125) | Tulare, CA (132) |
+| 4 | Portland, OR to Madison, WI | 1,642 | Billings, MT (120) | Gillette, WY (132) |
+| 5 | Boise, ID to Austin, TX | 1,369 | Pueblo, CO (96) | Santa Fe, NM (112) |
 
 ## #63: 2027-02-28
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | San Antonio, TX to Jacksonville, FL | 1,010 | Metairie, LA (118) | Kenner, LA (125) |
-| 2 | Omaha, NE to Greensboro, NC | 940 | Evansville, IN (96) | Mattoon, IL (129) |
-| 3 | Atlanta, GA to Cape Coral, FL | 517 | Gainesville, FL (98) | Valdosta, GA (120) |
-| 4 | Salt Lake City, UT to Las Vegas, NV | 362 | St. George, UT (75) | Enterprise, UT (123) |
-| 5 | Pittsburgh, PA to Riverside, CA | 2,090 | Topeka, KS (91) | Dodge City, KS (121) |
+| 1 | Los Angeles, CA to Pittsburgh, PA | 2,132 | Topeka, KS (101) | Manhattan, KS (125) |
+| 2 | Louisville, KY to Laredo, TX | 1,088 | Shreveport, LA (126) | Bossier City, LA (145) |
+| 3 | Lincoln, NE to Cincinnati, OH | 653 | Springfield, IL (132) | Quincy, IL (148) |
+| 4 | Austin, TX to Baton Rouge, LA | 391 | Beaumont, TX (129) | Spring, TX (131) |
+| 5 | New Orleans, LA to Milwaukee, WI | 912 | Evansville, IN (93) | Jonesboro, AR (98) |
 
 ## #64: 2027-03-01
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Wichita, KS to Toledo, OH | 782 | Springfield, IL (111) | Quincy, IL (124) |
-| 2 | Madison, WI to Rochester, NY | 594 | Lansing, MI (101) | Flint, MI (120) |
-| 3 | Sioux Falls, SD to Tallahassee, FL | 1,134 | St. Louis, MO (91) | Cape Girardeau, MO (126) |
-| 4 | Huntsville, AL to Indianapolis, IN | 349 | Murfreesboro, TN (84) | Bowling Green, KY (122) |
-| 5 | Greensboro, NC to Portland, OR | 2,306 | Sioux Falls, SD (87) | Norfolk, NE (122) |
+| 1 | Milwaukee, WI to Tallahassee, FL | 893 | Murfreesboro, TN (117) | Bowling Green, KY (142) |
+| 2 | Toledo, OH to Corpus Christi, TX | 1,236 | Little Rock, AR (115) | Jonesboro, AR (137) |
+| 3 | Port St. Lucie, FL to Cincinnati, OH | 852 | Augusta, GA (126) | Martinez, GA (159) |
+| 4 | Rochester, NY to Sacramento, CA | 2,288 | Sioux Falls, SD (106) | Sioux City, IA (110) |
+| 5 | Stockton, CA to Laredo, TX | 1,452 | Tempe, AZ (108) | Queen Creek, AZ (123) |
 
 ## #65: 2027-03-02
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Little Rock, AR to Philadelphia, PA | 1,005 | Lexington, KY (105) | Richmond, KY (129) |
-| 2 | Colorado Springs, CO to Corpus Christi, TX | 874 | Abilene, TX (102) | Plainview, TX (124) |
-| 3 | Austin, TX to Lincoln, NE | 730 | Norman, OK (117) | Edmond, OK (121) |
-| 4 | San Antonio, TX to Richmond, VA | 1,332 | Tuscaloosa, AL (100) | Tupelo, MS (128) |
-| 5 | Portland, OR to Huntsville, AL | 2,027 | Greeley, CO (92) | North Platte, NE (120) |
+| 1 | El Paso, TX to Columbus, GA | 1,257 | Tyler, TX (140) | Longview, TX (141) |
+| 2 | Stockton, CA to Los Angeles, CA | 319 | Visalia, CA (114) | Tulare, CA (134) |
+| 3 | Buffalo, NY to Omaha, NE | 881 | Elgin, IL (134) | Kenosha, WI (141) |
+| 4 | Augusta, GA to Little Rock, AR | 596 | Huntsville, AL (111) | Hoover, AL (114) |
+| 5 | Pittsburgh, PA to Sacramento, CA | 2,195 | Greeley, CO (107) | Loveland, CO (108) |
 
 ## #66: 2027-03-03
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Worcester, MA to Wichita, KS | 1,383 | Fishers, IN (111) | Muncie, IN (120) |
-| 2 | Dallas, TX to Louisville, KY | 727 | Little Rock, AR (98) | Paragould, AR (124) |
-| 3 | Sioux Falls, SD to Fayetteville, NC | 1,117 | Carmel, IN (105) | Terre Haute, IN (125) |
-| 4 | St. Louis, MO to San Antonio, TX | 793 | Tyler, TX (88) | Paris, TX (121) |
-| 5 | Austin, TX to Portland, OR | 1,708 | Provo, UT (92) | Montrose, CO (130) |
+| 1 | Chicago, IL to Sioux Falls, SD | 475 | Cedar Rapids, IA (106) | Waterloo, IA (142) |
+| 2 | Stockton, CA to Phoenix, AZ | 603 | Enterprise, NV (96) | Lake Havasu City, AZ (97) |
+| 3 | Rochester, NY to Nashville, TN | 686 | Akron, OH (101) | Canton, OH (126) |
+| 4 | Atlanta, GA to Riverside, CA | 1,886 | Amarillo, TX (127) | Clovis, NM (136) |
+| 5 | Pittsburgh, PA to Columbus, GA | 617 | Knoxville, TN (99) | Asheville, NC (125) |
 
 ## #67: 2027-03-04
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Kansas City, MO to Dallas, TX | 454 | Broken Arrow, OK (119) | Owasso, OK (126) |
-| 2 | Tallahassee, FL to Los Angeles, CA | 1,991 | Lubbock, TX (111) | Plainview, TX (126) |
-| 3 | Boston, MA to Tampa, FL | 1,183 | Wilmington, NC (111) | Greenville, NC (121) |
-| 4 | Denver, CO to Rochester, NY | 1,430 | Cedar Rapids, IA (118) | Waterloo, IA (122) |
-| 5 | Philadelphia, PA to Lexington, KY | 518 | Arlington, VA (63) | Fairmont, WV (123) |
+| 1 | Columbus, OH to Port St. Lucie, FL | 888 | Columbia, SC (126) | Greer, SC (134) |
+| 2 | Tucson, AZ to Fayetteville, NC | 1,846 | Norman, OK (115) | Fort Smith, AR (135) |
+| 3 | Buffalo, NY to Des Moines, IA | 758 | Lansing, MI (121) | Kenosha, WI (127) |
+| 4 | Detroit, MI to Colorado Springs, CO | 1,165 | Des Moines, IA (122) | Ankeny, IA (137) |
+| 5 | Fresno, CA to Denver, CO | 828 | St. George, UT (93) | Cedar City, UT (136) |
 
 ## #68: 2027-03-05
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Charlotte, NC to New York City, NY | 531 | Richmond, VA (105) | Tuckahoe, VA (122) |
-| 2 | Tulsa, OK to Albuquerque, NM | 603 | Amarillo, TX (103) | Pampa, TX (134) |
-| 3 | Augusta, GA to Kansas City, MO | 801 | Clarksville, TN (110) | Paducah, KY (125) |
-| 4 | Greensboro, NC to Oxnard, CA | 2,214 | Wichita, KS (90) | Liberal, KS (131) |
-| 5 | Orlando, FL to New Orleans, LA | 533 | Tallahassee, FL (56) | Port St. Joe, FL (129) |
+| 1 | St. Louis, MO to Virginia Beach, VA | 786 | Lexington, KY (108) | Jeffersonville, IN (110) |
+| 2 | Kansas City, MO to Baltimore, MD | 961 | Fishers, IN (135) | Bloomington, IN (136) |
+| 3 | Houston, TX to San Diego, CA | 1,302 | Las Cruces, NM (130) | Socorro, TX (161) |
+| 4 | Memphis, TN to Rochester, NY | 864 | Dayton, OH (132) | Hamilton, OH (149) |
+| 5 | Riverside, CA to Winston-Salem, NC | 2,095 | Broken Arrow, OK (110) | Edmond, OK (125) |
 
 ## #69: 2027-03-06
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Orlando, FL to Dallas, TX | 962 | Mobile, AL (111) | Hattiesburg, MS (124) |
-| 2 | Riverside, CA to New Orleans, LA | 1,620 | Midland, TX (108) | Hobbs, NM (130) |
-| 3 | Nashville, TN to Fayetteville, NC | 451 | Knoxville, TN (101) | Asheville, NC (121) |
-| 4 | Buffalo, NY to St. Louis, MO | 661 | Fort Wayne, IN (107) | Findlay, OH (120) |
-| 5 | Jacksonville, FL to Cleveland, OH | 772 | Concord, NC (92) | Hickory, NC (126) |
+| 1 | Louisville, KY to Madison, WI | 384 | Joliet, IL (117) | Bolingbrook, IL (121) |
+| 2 | Cape Coral, FL to Nashville, TN | 722 | Tallahassee, FL (115) | Albany, GA (150) |
+| 3 | Austin, TX to Boston, MA | 1,694 | Clarksville, TN (118) | Franklin, TN (129) |
+| 4 | Kansas City, MO to Modesto, CA | 1,430 | Centennial, CO (109) | Highlands Ranch, CO (113) |
+| 5 | Charlotte, NC to Rochester, NY | 574 | Roanoke, VA (97) | Harrisonburg, VA (130) |
 
 ## #70: 2027-03-07
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Cape Coral, FL to Des Moines, IA | 1,232 | Birmingham, AL (111) | Decatur, AL (123) |
-| 2 | Detroit, MI to Lubbock, TX | 1,186 | Columbia, MO (113) | Jefferson City, MO (126) |
-| 3 | Raleigh, NC to Port St. Lucie, FL | 594 | Charleston, SC (91) | Isle of Palms, SC (120) |
-| 4 | Baltimore, MD to Modesto, CA | 2,380 | Lincoln, NE (101) | Grand Island, NE (126) |
-| 5 | Richmond, VA to Columbus, OH | 342 | Roanoke, VA (51) | Clarksburg, WV (122) |
+| 1 | Fresno, CA to Des Moines, IA | 1,435 | Boulder, CO (128) | Longmont, CO (129) |
+| 2 | Tampa, FL to Indianapolis, IN | 844 | Sandy Springs, GA (141) | Roswell, GA (144) |
+| 3 | Bakersfield, CA to Boston, MA | 2,590 | Lincoln, NE (119) | Sioux City, IA (130) |
+| 4 | Oklahoma City, OK to Columbus, OH | 851 | St. Louis, MO (111) | O'Fallon, MO (115) |
+| 5 | Phoenix, AZ to Seattle, WA | 1,115 | Nampa, ID (73) | Caldwell, ID (77) |
 
 ## #71: 2027-03-08
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Bakersfield, CA to Corpus Christi, TX | 1,372 | Las Cruces, NM (111) | Socorro, TX (120) |
-| 2 | Los Angeles, CA to Minneapolis, MN | 1,522 | Fort Collins, CO (107) | Johnstown, CO (120) |
-| 3 | Madison, WI to Greensboro, NC | 703 | Dayton, OH (118) | Hamilton, OH (122) |
-| 4 | Raleigh, NC to Columbus, GA | 429 | Columbia, SC (98) | Greenwood, SC (133) |
-| 5 | San Jose, CA to Salt Lake City, UT | 586 | Sparks, NV (58) | Hawthorne, NV (121) |
+| 1 | Austin, TX to Winston-Salem, NC | 1,087 | Tuscaloosa, AL (113) | Decatur, AL (116) |
+| 2 | Cape Coral, FL to Augusta, GA | 477 | Gainesville, FL (127) | Ocala, FL (135) |
+| 3 | Las Vegas, NV to Orlando, FL | 2,029 | Wichita Falls, TX (138) | Flower Mound, TX (144) |
+| 4 | Pittsburgh, PA to Madison, WI | 517 | Toledo, OH (115) | Kalamazoo, MI (134) |
+| 5 | Kansas City, MO to Huntsville, AL | 535 | Columbia, MO (68) | Jonesboro, AR (92) |
 
 ## #72: 2027-03-09
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Rochester, NY to Worcester, MA | 301 | Albany, NY (109) | Glenville, NY (120) |
-| 2 | Seattle, WA to Des Moines, IA | 1,463 | Billings, MT (115) | Sheridan, WY (127) |
-| 3 | Port St. Lucie, FL to Fort Wayne, IN | 994 | Augusta, GA (108) | Martinez, GA (125) |
-| 4 | Tallahassee, FL to Kansas City, MO | 835 | Memphis, TN (97) | Bartlett, TN (121) |
-| 5 | Cleveland, OH to Bakersfield, CA | 2,047 | Centennial, CO (94) | Lexington, NE (129) |
+| 1 | Port St. Lucie, FL to Indianapolis, IN | 924 | Athens, GA (136) | Gainesville, GA (143) |
+| 2 | Las Vegas, NV to Greensboro, NC | 1,962 | Wichita, KS (116) | Joplin, MO (129) |
+| 3 | New York City, NY to Jacksonville, FL | 836 | Fayetteville, NC (121) | Greenville, NC (134) |
+| 4 | Fayetteville, NC to Lexington, KY | 371 | High Point, NC (100) | Johnson City, TN (122) |
+| 5 | Fresno, CA to Minneapolis, MN | 1,489 | Provo, UT (89) | Orem, UT (91) |
 
 ## #73: 2027-03-10
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | San Antonio, TX to Atlanta, GA | 881 | Jackson, MS (103) | Alexandria, LA (122) |
-| 2 | New York City, NY to Cincinnati, OH | 567 | Pittsburgh, PA (97) | Bethel Park, PA (120) |
-| 3 | Sacramento, CA to Santa Clarita, CA | 333 | Clovis, CA (107) | Hanford, CA (123) |
-| 4 | St. Louis, MO to Columbus, GA | 517 | Huntsville, AL (97) | Columbia, TN (121) |
-| 5 | Dallas, TX to Seattle, WA | 1,679 | Boulder, CO (94) | Rock Springs, WY (129) |
+| 1 | Toledo, OH to Kansas City, MO | 606 | Peoria, IL (135) | Bloomington, IL (148) |
+| 2 | Madison, WI to Austin, TX | 997 | Fayetteville, AR (138) | Springdale, AR (142) |
+| 3 | Miami, FL to Worcester, MA | 1,235 | Wilmington, NC (104) | Jacksonville, NC (121) |
+| 4 | San Antonio, TX to Albuquerque, NM | 616 | Midland, TX (135) | Hobbs, NM (153) |
+| 5 | Spokane, WA to Cleveland, OH | 1,792 | Fargo, ND (110) | Bismarck, ND (131) |
 
 ## #74: 2027-03-11
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Sacramento, CA to El Paso, TX | 968 | Sunrise Manor, NV (101) | Kingman, AZ (127) |
-| 2 | San Diego, CA to Tampa, FL | 2,086 | Killeen, TX (109) | Copperas Cove, TX (123) |
-| 3 | Minneapolis, MN to Chicago, IL | 355 | Madison, WI (98) | Middleton, WI (122) |
-| 4 | Greensboro, NC to Des Moines, IA | 835 | Louisville, KY (93) | Bloomington, IN (123) |
-| 5 | Augusta, GA to Detroit, MI | 615 | Columbus, OH (67) | Huntington, WV (125) |
+| 1 | Fort Worth, TX to Port St. Lucie, FL | 1,081 | Mobile, AL (122) | Gulfport, MS (148) |
+| 2 | Albuquerque, NM to Washington, DC | 1,648 | Springfield, MO (122) | O'Fallon, MO (125) |
+| 3 | Cleveland, OH to Milwaukee, WI | 335 | Ann Arbor, MI (122) | Kalamazoo, MI (135) |
+| 4 | Virginia Beach, VA to Detroit, MI | 533 | Pittsburgh, PA (108) | Harrisonburg, VA (117) |
+| 5 | Atlanta, GA to Indianapolis, IN | 427 | Chattanooga, TN (84) | Bowling Green, KY (96) |
 
 ## #75: 2027-03-12
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Albuquerque, NM to Richmond, VA | 1,628 | Springfield, MO (113) | Nixa, MO (130) |
-| 2 | Fayetteville, NC to Lexington, KY | 371 | Winston-Salem, NC (87) | Bristol, TN (126) |
-| 3 | Milwaukee, WI to Worcester, MA | 819 | Amherst, NY (114) | Niagara Falls, NY (124) |
-| 4 | New York City, NY to Tulsa, OK | 1,227 | Cincinnati, OH (108) | Hamilton, OH (121) |
-| 5 | Phoenix, AZ to Stockton, CA | 603 | Enterprise, NV (85) | Fort Irwin, CA (129) |
+| 1 | Port St. Lucie, FL to Los Angeles, CA | 2,286 | Abilene, TX (135) | Burleson, TX (142) |
+| 2 | Tucson, AZ to Little Rock, AR | 1,086 | Lubbock, TX (124) | Clovis, NM (131) |
+| 3 | Bakersfield, CA to Portland, OR | 727 | Sparks, NV (118) | Carson City, NV (123) |
+| 4 | Milwaukee, WI to Atlanta, GA | 669 | Carmel, IN (110) | Bloomington, IN (136) |
+| 5 | Miami, FL to Fayetteville, NC | 646 | Charleston, SC (78) | Mount Pleasant, SC (84) |
 
 ## #76: 2027-03-13
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Augusta, GA to San Diego, CA | 2,028 | Wichita Falls, TX (114) | Duncan, OK (127) |
-| 2 | Las Vegas, NV to Dallas, TX | 1,068 | Rio Rancho, NM (114) | South Valley, NM (125) |
-| 3 | Cape Coral, FL to Washington, DC | 898 | North Charleston, SC (117) | Mount Pleasant, SC (121) |
-| 4 | Wichita, KS to Fresno, CA | 1,233 | Pueblo, CO (75) | Montrose, CO (120) |
-| 5 | Sacramento, CA to Spokane, WA | 660 | Bend, OR (63) | Burns, OR (142) |
+| 1 | Sacramento, CA to Phoenix, AZ | 634 | Spring Valley, NV (104) | Bullhead City, AZ (114) |
+| 2 | Miami, FL to Columbus, OH | 994 | Savannah, GA (128) | Hilton Head Island, SC (144) |
+| 3 | Augusta, GA to Tulsa, OK | 816 | Memphis, TN (100) | Jonesboro, AR (112) |
+| 4 | Milwaukee, WI to Modesto, CA | 1,770 | Fort Collins, CO (117) | Loveland, CO (124) |
+| 5 | San Antonio, TX to Oklahoma City, OK | 421 | Killeen, TX (97) | Mansfield, TX (109) |
 
 ## #77: 2027-03-14
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Fort Wayne, IN to Orlando, FL | 895 | Athens, GA (108) | Anderson, SC (128) |
-| 2 | Wichita, KS to Milwaukee, WI | 618 | Independence, MO (85) | Ottumwa, IA (126) |
-| 3 | Washington, DC to Baton Rouge, LA | 992 | Chattanooga, TN (106) | Cleveland, TN (122) |
-| 4 | Raleigh, NC to Boston, MA | 610 | Edison, NJ (89) | Vineland, NJ (122) |
-| 5 | Detroit, MI to Seattle, WA | 1,933 | Fargo, ND (78) | Bismarck, ND (122) |
+| 1 | Houston, TX to Tampa, FL | 791 | Metairie, LA (101) | Kenner, LA (110) |
+| 2 | Columbus, GA to Fort Worth, TX | 718 | Jackson, MS (119) | Monroe, LA (144) |
+| 3 | Stockton, CA to Charlotte, NC | 2,234 | Pueblo, CO (109) | Salina, KS (127) |
+| 4 | Los Angeles, CA to Wichita, KS | 1,195 | Rio Rancho, NM (98) | Santa Fe, NM (108) |
+| 5 | El Paso, TX to San Jose, CA | 956 | Surprise, AZ (104) | Avondale, AZ (106) |
 
 ## #78: 2027-03-15
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Madison, WI to San Antonio, TX | 1,069 | Fayetteville, AR (119) | Springdale, AR (121) |
-| 2 | Portland, OR to El Paso, TX | 1,287 | St. George, UT (88) | Enoch, UT (131) |
-| 3 | Stockton, CA to Virginia Beach, VA | 2,463 | Topeka, KS (103) | Hastings, NE (123) |
-| 4 | Nashville, TN to Austin, TX | 753 | Shreveport, LA (99) | El Dorado, AR (138) |
-| 5 | Laredo, TX to Phoenix, AZ | 853 | El Paso, TX (83) | San Elizario, TX (122) |
+| 1 | Lubbock, TX to Seattle, WA | 1,439 | West Jordan, UT (126) | Sandy, UT (130) |
+| 2 | Chicago, IL to Boston, MA | 850 | Amherst, NY (125) | Erie, PA (138) |
+| 3 | Memphis, TN to Orlando, FL | 683 | Montgomery, AL (123) | Auburn, AL (128) |
+| 4 | San Diego, CA to Worcester, MA | 2,541 | Topeka, KS (132) | Lawrence, KS (133) |
+| 5 | Philadelphia, PA to Lexington, KY | 518 | Arlington, VA (71) | Columbia, MD (79) |
 
 ## #79: 2027-03-16
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Atlanta, GA to Miami, FL | 606 | Gainesville, FL (117) | Oakleaf Plantation, FL (121) |
-| 2 | Louisville, KY to Cape Coral, FL | 838 | Macon, GA (115) | Warner Robins, GA (122) |
-| 3 | Jacksonville, FL to St. Louis, MO | 751 | South Fulton, GA (105) | Rome, GA (127) |
-| 4 | Buffalo, NY to Des Moines, IA | 758 | Grand Rapids, MI (106) | Kentwood, MI (120) |
-| 5 | Columbus, OH to Portland, OR | 2,028 | Sioux Falls, SD (76) | Pierre, SD (134) |
+| 1 | Rochester, NY to Kansas City, MO | 924 | South Bend, IN (141) | Elkhart, IN (153) |
+| 2 | Winston-Salem, NC to Tallahassee, FL | 455 | Augusta, GA (126) | Martinez, GA (160) |
+| 3 | Denver, CO to Tampa, FL | 1,521 | Little Rock, AR (121) | Fort Smith, AR (130) |
+| 4 | Pittsburgh, PA to Wichita, KS | 948 | Springfield, IL (128) | Decatur, IL (141) |
+| 5 | Lexington, KY to Tulsa, OK | 647 | Evansville, IN (87) | Owensboro, KY (89) |
 
 ## #80: 2027-03-17
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Colorado Springs, CO to New Orleans, LA | 1,039 | Norman, OK (114) | Denison, TX (122) |
-| 2 | Columbus, OH to Rochester, NY | 355 | Akron, OH (95) | Warren, OH (124) |
-| 3 | Pittsburgh, PA to Tulsa, OK | 915 | Evansville, IN (102) | Vincennes, IN (135) |
-| 4 | San Jose, CA to Detroit, MI | 2,072 | Greeley, CO (105) | Scottsbluff, NE (136) |
-| 5 | Washington, DC to Louisville, KY | 473 | Lexington, KY (56) | Charleston, WV (122) |
+| 1 | Tulsa, OK to San Antonio, TX | 487 | Lewisville, TX (134) | Mansfield, TX (144) |
+| 2 | Buffalo, NY to Lincoln, NE | 925 | Elgin, IL (140) | Waukegan, IL (145) |
+| 3 | Albuquerque, NM to Columbus, OH | 1,335 | Lee's Summit, MO (128) | Shawnee, KS (132) |
+| 4 | Greensboro, NC to Little Rock, AR | 709 | Murfreesboro, TN (129) | Franklin, TN (132) |
+| 5 | Boise, ID to Huntsville, AL | 1,690 | Greeley, CO (93) | Cheyenne, WY (101) |
 
 ## #81: 2027-03-18
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Pittsburgh, PA to Omaha, NE | 834 | Joliet, IL (112) | Romeoville, IL (120) |
-| 2 | Rochester, NY to Wichita, KS | 1,101 | Peoria, IL (107) | Normal, IL (121) |
-| 3 | Oklahoma City, OK to Madison, WI | 681 | Lee's Summit, MO (115) | Blue Springs, MO (121) |
-| 4 | Greensboro, NC to El Paso, TX | 1,554 | Little Rock, AR (110) | North Little Rock, AR (120) |
-| 5 | Denver, CO to San Jose, CA | 927 | Provo, UT (76) | Richfield, UT (130) |
+| 1 | Houston, TX to Tucson, AZ | 936 | Odessa, TX (121) | West Odessa, TX (149) |
+| 2 | Fort Worth, TX to Colorado Springs, CO | 595 | Amarillo, TX (91) | Liberal, KS (122) |
+| 3 | Jacksonville, FL to Fort Wayne, IN | 771 | Knoxville, TN (121) | Asheville, NC (130) |
+| 4 | Corpus Christi, TX to Nashville, TN | 848 | Shreveport, LA (91) | Lake Charles, LA (98) |
+| 5 | Charlotte, NC to Seattle, WA | 2,281 | Sioux Falls, SD (106) | Sioux City, IA (124) |
 
 ## #82: 2027-03-19
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Tulsa, OK to Indianapolis, IN | 591 | St. Louis, MO (100) | Oakville, MO (122) |
-| 2 | Seattle, WA to Lubbock, TX | 1,439 | West Jordan, UT (107) | Logan, UT (122) |
-| 3 | New York City, NY to Greensboro, NC | 448 | Alexandria, VA (110) | Waldorf, MD (124) |
-| 4 | Minneapolis, MN to St. Louis, MO | 466 | Cedar Rapids, IA (118) | Iowa City, IA (124) |
-| 5 | Winston-Salem, NC to Los Angeles, CA | 2,140 | Broken Arrow, OK (89) | Enid, OK (120) |
+| 1 | New York City, NY to Madison, WI | 807 | Dearborn, MI (126) | Clinton Township, MI (128) |
+| 2 | Baltimore, MD to Tallahassee, FL | 750 | Concord, NC (136) | Rock Hill, SC (146) |
+| 3 | Omaha, NE to Seattle, WA | 1,366 | Billings, MT (132) | Sheridan, WY (164) |
+| 4 | Charlotte, NC to San Diego, CA | 2,077 | Norman, OK (128) | Lawton, OK (131) |
+| 5 | Wichita, KS to San Jose, CA | 1,342 | St. George, UT (84) | Grand Junction, CO (124) |
 
 ## #83: 2027-03-20
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Augusta, GA to Worcester, MA | 822 | Richmond, VA (111) | Tuckahoe, VA (127) |
-| 2 | Spokane, WA to Cape Coral, FL | 2,405 | Wichita, KS (103) | Salina, KS (127) |
-| 3 | Orlando, FL to Wichita, KS | 1,117 | Tuscaloosa, AL (106) | Starkville, MS (134) |
-| 4 | Reno, NV to San Diego, CA | 493 | Visalia, CA (96) | California City, CA (121) |
-| 5 | Lubbock, TX to San Antonio, TX | 349 | Abilene, TX (75) | Brady, TX (125) |
+| 1 | Denver, CO to Detroit, MI | 1,154 | Des Moines, IA (127) | Ankeny, IA (146) |
+| 2 | Sioux Falls, SD to Houston, TX | 955 | Broken Arrow, OK (135) | Owasso, OK (157) |
+| 3 | Tallahassee, FL to Louisville, KY | 547 | South Fulton, GA (130) | Mableton, GA (138) |
+| 4 | Dallas, TX to Worcester, MA | 1,511 | Lexington, KY (117) | Bowling Green, KY (127) |
+| 5 | Laredo, TX to Phoenix, AZ | 853 | Las Cruces, NM (90) | Socorro, TX (134) |
 
 ## #84: 2027-03-21
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Tallahassee, FL to Houston, TX | 664 | Metairie, LA (115) | Kenner, LA (122) |
-| 2 | Wichita, KS to Winston-Salem, NC | 950 | Clarksville, TN (98) | Cape Girardeau, MO (126) |
-| 3 | Sioux Falls, SD to Charlotte, NC | 1,022 | Springfield, IL (108) | Decatur, IL (122) |
-| 4 | San Jose, CA to Los Angeles, CA | 306 | Bakersfield, CA (84) | Coalinga, CA (130) |
-| 5 | San Francisco, CA to Columbus, GA | 2,133 | Amarillo, TX (94) | Dumas, TX (130) |
+| 1 | Philadelphia, PA to Tampa, FL | 928 | North Charleston, SC (121) | Mount Pleasant, SC (126) |
+| 2 | Oxnard, CA to Des Moines, IA | 1,478 | Centennial, CO (118) | Highlands Ranch, CO (122) |
+| 3 | Salt Lake City, UT to Virginia Beach, VA | 1,939 | Independence, MO (115) | St. Joseph, MO (137) |
+| 4 | Toledo, OH to Greensboro, NC | 436 | Roanoke, VA (81) | Huntington, WV (111) |
+| 5 | Fresno, CA to Albuquerque, NM | 743 | Sunrise Manor, NV (107) | Flagstaff, AZ (110) |
 
 ## #85: 2027-03-22
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | El Paso, TX to Tampa, FL | 1,461 | Beaumont, TX (118) | Lake Charles, LA (120) |
-| 2 | Pittsburgh, PA to Augusta, GA | 494 | Roanoke, VA (89) | Christiansburg, VA (121) |
-| 3 | San Diego, CA to New Orleans, LA | 1,606 | Odessa, TX (116) | Hobbs, NM (121) |
-| 4 | Memphis, TN to Columbus, GA | 345 | Birmingham, AL (106) | Bessemer, AL (124) |
-| 5 | Fayetteville, NC to Corpus Christi, TX | 1,199 | Montgomery, AL (94) | Hattiesburg, MS (124) |
+| 1 | Des Moines, IA to Nashville, TN | 525 | St. Louis, MO (119) | O'Fallon, MO (130) |
+| 2 | Atlanta, GA to Boston, MA | 936 | Alexandria, VA (125) | Germantown, MD (131) |
+| 3 | Chicago, IL to Raleigh, NC | 641 | Dayton, OH (117) | Hamilton, OH (121) |
+| 4 | Washington, DC to San Francisco, CA | 2,435 | Lincoln, NE (105) | Bellevue, NE (117) |
+| 5 | Toledo, OH to Charlotte, NC | 468 | Columbus, OH (72) | Johnson City, TN (75) |
 
 ## #86: 2027-03-23
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Winston-Salem, NC to Colorado Springs, CO | 1,357 | Columbia, MO (104) | Jefferson City, MO (124) |
-| 2 | Detroit, MI to Nashville, TN | 471 | Dayton, OH (104) | Hamilton, OH (121) |
-| 3 | Sacramento, CA to Richmond, VA | 2,373 | Lincoln, NE (95) | Kearney, NE (128) |
-| 4 | San Jose, CA to Boise, ID | 526 | Sparks, NV (104) | Sun Valley, NV (120) |
-| 5 | Sioux Falls, SD to Reno, NV | 1,222 | Salt Lake City, UT (75) | Rock Springs, WY (128) |
+| 1 | St. Louis, MO to San Antonio, TX | 793 | Tyler, TX (104) | Fort Smith, AR (116) |
+| 2 | Rochester, NY to Chicago, IL | 519 | Sterling Heights, MI (137) | Clinton Township, MI (143) |
+| 3 | Orlando, FL to Modesto, CA | 2,359 | Wichita Falls, TX (132) | Lawton, OK (135) |
+| 4 | San Jose, CA to Portland, OR | 567 | Chico, CA (103) | Redding, CA (132) |
+| 5 | Greensboro, NC to Dallas, TX | 995 | Huntsville, AL (108) | Jackson, TN (121) |
 
 ## #87: 2027-03-24
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Little Rock, AR to Portland, OR | 1,756 | Fort Collins, CO (112) | Windsor, CO (123) |
-| 2 | Lincoln, NE to Chicago, IL | 473 | Davenport, IA (100) | Ottumwa, IA (124) |
-| 3 | Memphis, TN to Tucson, AZ | 1,215 | Lubbock, TX (103) | Plainview, TX (130) |
-| 4 | Kansas City, MO to Buffalo, NY | 858 | South Bend, IN (116) | Elkhart, IN (120) |
-| 5 | Santa Clarita, CA to Omaha, NE | 1,317 | Centennial, CO (89) | Montrose, CO (136) |
+| 1 | Miami, FL to Cleveland, OH | 1,090 | Columbia, SC (135) | Goose Creek, SC (137) |
+| 2 | Little Rock, AR to Tallahassee, FL | 553 | Tuscaloosa, AL (110) | Prattville, AL (113) |
+| 3 | Sioux Falls, SD to Riverside, CA | 1,291 | Boulder, CO (114) | Broomfield, CO (115) |
+| 4 | Tucson, AZ to Bakersfield, CA | 513 | Buckeye, AZ (88) | Yuma, AZ (94) |
+| 5 | Las Vegas, NV to Lexington, KY | 1,687 | Wichita, KS (96) | Manhattan, KS (106) |
 
 ## #88: 2027-03-25
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Indianapolis, IN to Rochester, NY | 500 | Cleveland, OH (108) | Parma, OH (120) |
-| 2 | Fort Wayne, IN to Houston, TX | 973 | Memphis, TN (94) | Jonesboro, AR (121) |
-| 3 | Worcester, MA to Corpus Christi, TX | 1,748 | Murfreesboro, TN (113) | Lebanon, TN (120) |
-| 4 | Phoenix, AZ to Lubbock, TX | 589 | Las Cruces, NM (66) | Socorro, NM (133) |
-| 5 | Sacramento, CA to Las Vegas, NV | 387 | Clovis, CA (64) | Mammoth Lakes, CA (137) |
+| 1 | Toledo, OH to Des Moines, IA | 519 | Naperville, IL (134) | Cicero, IL (139) |
+| 2 | Reno, NV to Riverside, CA | 408 | Visalia, CA (102) | Tulare, CA (105) |
+| 3 | Baton Rouge, LA to Lincoln, NE | 779 | Fayetteville, AR (139) | Springdale, AR (141) |
+| 4 | Greensboro, NC to Colorado Springs, CO | 1,382 | Columbia, MO (122) | St. Charles, MO (124) |
+| 5 | Spokane, WA to Detroit, MI | 1,705 | Fargo, ND (109) | Bismarck, ND (141) |
 
 ## #89: 2027-03-26
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Wichita, KS to Corpus Christi, TX | 684 | Denton, TX (113) | Mansfield, TX (122) |
-| 2 | Fort Worth, TX to Spokane, WA | 1,472 | Boulder, CO (116) | Northglenn, CO (122) |
-| 3 | Washington, DC to Laredo, TX | 1,513 | Jackson, MS (98) | Tupelo, MS (127) |
-| 4 | Pittsburgh, PA to Atlanta, GA | 522 | Knoxville, TN (74) | Kingsport, TN (122) |
-| 5 | Louisville, KY to Philadelphia, PA | 580 | Pittsburgh, PA (68) | Parkersburg, WV (121) |
+| 1 | Fort Worth, TX to Washington, DC | 1,211 | Clarksville, TN (130) | Franklin, TN (137) |
+| 2 | Omaha, NE to Sacramento, CA | 1,362 | Provo, UT (115) | Orem, UT (118) |
+| 3 | Cincinnati, OH to Orlando, FL | 753 | Athens, GA (131) | Martinez, GA (144) |
+| 4 | Riverside, CA to Miami, FL | 2,286 | Georgetown, TX (139) | Temple, TX (143) |
+| 5 | Lexington, KY to New York City, NY | 590 | Pittsburgh, PA (79) | Columbia, MD (85) |
 
 ## #90: 2027-03-27
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Atlanta, GA to Denver, CO | 1,210 | Springfield, MO (111) | Joplin, MO (127) |
-| 2 | Madison, WI to Charlotte, NC | 709 | Cincinnati, OH (109) | Hamilton, OH (122) |
-| 3 | El Paso, TX to Oxnard, CA | 754 | Buckeye, AZ (118) | Maricopa, AZ (120) |
-| 4 | Riverside, CA to Baton Rouge, LA | 1,547 | Midland, TX (99) | Roswell, NM (123) |
-| 5 | Spokane, WA to Kansas City, MO | 1,284 | Billings, MT (78) | Gillette, WY (130) |
+| 1 | Kansas City, MO to Fort Wayne, IN | 518 | Peoria, IL (128) | Bloomington, IL (137) |
+| 2 | Cape Coral, FL to Oklahoma City, OK | 1,106 | Mobile, AL (119) | Gulfport, MS (134) |
+| 3 | Madison, WI to Dallas, TX | 817 | Springfield, MO (122) | Joplin, MO (133) |
+| 4 | Rochester, NY to Denver, CO | 1,430 | Cedar Rapids, IA (137) | Iowa City, IA (139) |
+| 5 | New Orleans, LA to Bakersfield, CA | 1,718 | Lubbock, TX (108) | Roswell, NM (156) |
 
 ## #91: 2027-03-28
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Cape Coral, FL to Winston-Salem, NC | 667 | Savannah, GA (111) | Bluffton, SC (120) |
-| 2 | Santa Clarita, CA to Tulsa, OK | 1,275 | Rio Rancho, NM (110) | Gallup, NM (127) |
-| 3 | Minneapolis, MN to Greensboro, NC | 936 | Fishers, IN (109) | Muncie, IN (120) |
-| 4 | Little Rock, AR to Charlotte, NC | 649 | Huntsville, AL (107) | Athens, AL (126) |
-| 5 | Los Angeles, CA to Louisville, KY | 1,826 | Pueblo, CO (91) | Garden City, KS (121) |
+| 1 | Cincinnati, OH to Buffalo, NY | 392 | Akron, OH (129) | Parma, OH (140) |
+| 2 | New Orleans, LA to Tucson, AZ | 1,242 | Midland, TX (120) | San Angelo, TX (143) |
+| 3 | Sacramento, CA to Madison, WI | 1,696 | Fort Collins, CO (98) | Loveland, CO (102) |
+| 4 | Portland, OR to Oxnard, CA | 804 | Sparks, NV (119) | Folsom, CA (120) |
+| 5 | Minneapolis, MN to Lincoln, NE | 336 | Omaha, NE (67) | Bloomington, MN (70) |
 
 ## #92: 2027-03-29
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Sioux Falls, SD to Raleigh, NC | 1,099 | Carmel, IN (114) | Lawrence, IN (121) |
-| 2 | Greensboro, NC to Jacksonville, FL | 411 | Columbia, SC (98) | Port Royal, SC (120) |
-| 3 | Tucson, AZ to Huntsville, AL | 1,410 | Wichita Falls, TX (120) | Wichita Falls, TX (120) |
-| 4 | Phoenix, AZ to Reno, NV | 601 | Spring Valley, NV (111) | Whitney, NV (122) |
-| 5 | Spokane, WA to Boston, MA | 2,260 | Fargo, ND (93) | Superior, WI (127) |
+| 1 | Lexington, KY to Oxnard, CA | 1,944 | Pueblo, CO (110) | Hutchinson, KS (111) |
+| 2 | Philadelphia, PA to Kansas City, MO | 1,034 | Fishers, IN (136) | Noblesville, IN (141) |
+| 3 | Pittsburgh, PA to Worcester, MA | 443 | Allentown, PA (94) | Scranton, PA (147) |
+| 4 | Tulsa, OK to Las Vegas, NV | 1,066 | Rio Rancho, NM (94) | Santa Fe, NM (122) |
+| 5 | Dallas, TX to Atlanta, GA | 720 | Jackson, MS (89) | Monroe, LA (111) |
 
 ## #93: 2027-03-30
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Buffalo, NY to Omaha, NE | 881 | Elgin, IL (115) | Waukegan, IL (122) |
-| 2 | Columbus, GA to Colorado Springs, CO | 1,194 | Fayetteville, AR (121) | Fayetteville, AR (121) |
-| 3 | Lubbock, TX to Port St. Lucie, FL | 1,350 | Baton Rouge, LA (107) | Laplace, LA (120) |
-| 4 | Sacramento, CA to Albuquerque, NM | 855 | St. George, UT (120) | St. George, UT (120) |
-| 5 | Richmond, VA to Stockton, CA | 2,372 | Topeka, KS (92) | Kearney, NE (122) |
+| 1 | Tallahassee, FL to Tucson, AZ | 1,573 | Waco, TX (131) | Mansfield, TX (140) |
+| 2 | Indianapolis, IN to Colorado Springs, CO | 998 | Topeka, KS (125) | Lawrence, KS (126) |
+| 3 | Columbus, OH to Houston, TX | 992 | Memphis, TN (104) | Jackson, TN (144) |
+| 4 | El Paso, TX to Fresno, CA | 832 | Surprise, AZ (117) | Lake Havasu City, AZ (133) |
+| 5 | Orlando, FL to Columbus, GA | 346 | Gainesville, FL (109) | Albany, GA (110) |
 
 ## #94: 2027-03-31
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Richmond, VA to New Orleans, LA | 894 | Sandy Springs, GA (120) | Sandy Springs, GA (120) |
-| 2 | Raleigh, NC to Seattle, WA | 2,362 | Sioux Falls, SD (110) | Brookings, SD (121) |
-| 3 | Houston, TX to Little Rock, AR | 388 | Shreveport, LA (114) | Bossier City, LA (124) |
-| 4 | San Diego, CA to Colorado Springs, CO | 810 | Surprise, AZ (56) | Tuba City, AZ (143) |
-| 5 | Fayetteville, NC to Huntsville, AL | 437 | Concord, NC (75) | Greenville, SC (122) |
+| 1 | Oxnard, CA to Tampa, FL | 2,203 | Abilene, TX (138) | West Odessa, TX (141) |
+| 2 | Worcester, MA to Omaha, NE | 1,242 | Ann Arbor, MI (140) | Livonia, MI (143) |
+| 3 | Des Moines, IA to Atlanta, GA | 740 | Evansville, IN (109) | St. Charles, MO (116) |
+| 4 | Greensboro, NC to Tallahassee, FL | 468 | Augusta, GA (129) | Martinez, GA (161) |
+| 5 | Austin, TX to Miami, FL | 1,113 | Metairie, LA (87) | Kenner, LA (95) |
 
 ## #95: 2027-04-01
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Miami, FL to Oklahoma City, OK | 1,226 | Mobile, AL (115) | Hattiesburg, MS (124) |
-| 2 | Indianapolis, IN to Port St. Lucie, FL | 924 | Athens, GA (117) | Winder, GA (128) |
-| 3 | Huntsville, AL to Chicago, IL | 495 | Evansville, IN (109) | Owensboro, KY (122) |
-| 4 | Baltimore, MD to Columbus, GA | 665 | Winston-Salem, NC (106) | Mooresville, NC (121) |
-| 5 | Nashville, TN to Boise, ID | 1,632 | Greeley, CO (74) | Kearney, NE (123) |
+| 1 | Tampa, FL to Raleigh, NC | 585 | Savannah, GA (124) | Goose Creek, SC (133) |
+| 2 | Stockton, CA to Columbus, OH | 2,046 | Greeley, CO (129) | Loveland, CO (131) |
+| 3 | Fayetteville, NC to Baltimore, MD | 318 | Richmond, VA (122) | Tuckahoe, VA (152) |
+| 4 | Dallas, TX to Memphis, TN | 420 | Little Rock, AR (101) | North Little Rock, AR (115) |
+| 5 | Jacksonville, FL to New Orleans, LA | 504 | Tallahassee, FL (102) | Pensacola, FL (127) |
 
 ## #96: 2027-04-02
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Portland, OR to Lubbock, TX | 1,376 | Provo, UT (120) | Provo, UT (120) |
-| 2 | Columbus, GA to Detroit, MI | 690 | Lexington, KY (101) | Richmond, KY (127) |
-| 3 | Fort Worth, TX to Louisville, KY | 753 | Little Rock, AR (99) | Paragould, AR (120) |
-| 4 | Los Angeles, CA to Charlotte, NC | 2,115 | Norman, OK (98) | Bethany, OK (120) |
-| 5 | Columbus, OH to Memphis, TN | 509 | Louisville, KY (93) | Elizabethtown, KY (120) |
+| 1 | Worcester, MA to Houston, TX | 1,566 | Knoxville, TN (118) | Franklin, TN (120) |
+| 2 | Toledo, OH to Lincoln, NE | 683 | Davenport, IA (141) | Moline, IL (158) |
+| 3 | New York City, NY to Tallahassee, FL | 914 | High Point, NC (131) | Apex, NC (142) |
+| 4 | Reno, NV to Boise, ID | 338 | Nampa, ID (68) | Caldwell, ID (69) |
+| 5 | Charlotte, NC to Huntsville, AL | 327 | Chattanooga, TN (96) | Asheville, NC (102) |
 
 ## #97: 2027-04-03
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Fayetteville, NC to Phoenix, AZ | 1,890 | Broken Arrow, OK (112) | Muskogee, OK (128) |
-| 2 | Louisville, KY to Rochester, NY | 544 | Akron, OH (113) | Canton, OH (121) |
-| 3 | Portland, OR to San Jose, CA | 567 | Chico, CA (88) | Ashland, OR (123) |
-| 4 | Miami, FL to Philadelphia, PA | 1,022 | Wilmington, NC (104) | Murraysville, NC (120) |
-| 5 | Des Moines, IA to Columbus, GA | 790 | St. Louis, MO (87) | Cape Girardeau, MO (127) |
+| 1 | Memphis, TN to Corpus Christi, TX | 667 | Shreveport, LA (109) | Bossier City, LA (126) |
+| 2 | Portland, OR to Des Moines, IA | 1,472 | Billings, MT (109) | Gillette, WY (147) |
+| 3 | Austin, TX to Tucson, AZ | 790 | Odessa, TX (102) | Socorro, TX (127) |
+| 4 | Seattle, WA to Colorado Springs, CO | 1,066 | Meridian, ID (78) | Ogden, UT (80) |
+| 5 | San Jose, CA to Rochester, NY | 2,342 | Sioux Falls, SD (97) | Sioux City, IA (111) |
 
 ## #98: 2027-04-04
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Baltimore, MD to San Diego, CA | 2,292 | Wichita, KS (108) | Hutchinson, KS (128) |
-| 2 | Houston, TX to Lubbock, TX | 464 | Killeen, TX (104) | Brownwood, TX (132) |
-| 3 | Boston, MA to Atlanta, GA | 936 | Alexandria, VA (109) | Dale City, VA (120) |
-| 4 | Columbus, OH to Cape Coral, FL | 928 | Augusta, GA (110) | Martinez, GA (127) |
-| 5 | Los Angeles, CA to Boise, ID | 670 | Visalia, CA (50) | Tonopah, NV (140) |
+| 1 | Tulsa, OK to Lubbock, TX | 377 | Norman, OK (102) | Lawton, OK (121) |
+| 2 | Columbus, OH to Wichita, KS | 787 | Springfield, IL (119) | O'Fallon, MO (141) |
+| 3 | Atlanta, GA to Richmond, VA | 469 | Concord, NC (127) | Gastonia, NC (137) |
+| 4 | Columbus, GA to Santa Clarita, CA | 1,931 | Amarillo, TX (123) | Clovis, NM (150) |
+| 5 | Laredo, TX to Reno, NV | 1,429 | Las Cruces, NM (108) | Flagstaff, AZ (112) |
 
 ## #99: 2027-04-05
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Virginia Beach, VA to Laredo, TX | 1,515 | Tuscaloosa, AL (117) | Meridian, MS (130) |
-| 2 | Charlotte, NC to Wichita, KS | 931 | Clarksville, TN (103) | Cape Girardeau, MO (120) |
-| 3 | Minneapolis, MN to Huntsville, AL | 791 | Springfield, IL (120) | Springfield, IL (120) |
-| 4 | Columbus, OH to Sioux Falls, SD | 749 | Rockford, IL (109) | DeKalb, IL (123) |
-| 5 | Lubbock, TX to Colorado Springs, CO | 399 | Amarillo, TX (70) | Dalhart, TX (120) |
+| 1 | Dallas, TX to Kansas City, MO | 454 | Broken Arrow, OK (139) | Owasso, OK (154) |
+| 2 | Minneapolis, MN to Baltimore, MD | 937 | Lansing, MI (138) | Wyoming, MI (139) |
+| 3 | Washington, DC to Little Rock, AR | 890 | Lexington, KY (100) | Franklin, TN (106) |
+| 4 | St. Louis, MO to San Jose, CA | 1,720 | Centennial, CO (131) | Highlands Ranch, CO (135) |
+| 5 | Fayetteville, NC to Detroit, MI | 551 | Roanoke, VA (108) | Charleston, WV (126) |
 
 ## #100: 2027-04-06
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Columbus, OH to Colorado Springs, CO | 1,165 | Independence, MO (104) | St. Joseph, MO (121) |
-| 2 | Stockton, CA to El Paso, TX | 941 | Enterprise, NV (94) | Bullhead City, AZ (122) |
-| 3 | Raleigh, NC to Philadelphia, PA | 345 | Richmond, VA (107) | Mechanicsville, VA (125) |
-| 4 | St. Louis, MO to Orlando, FL | 861 | South Fulton, GA (109) | Newnan, GA (122) |
-| 5 | Boise, ID to Cincinnati, OH | 1,662 | Omaha, NE (74) | Wayne, NE (125) |
+| 1 | Baltimore, MD to San Francisco, CA | 2,451 | Lincoln, NE (106) | Bellevue, NE (121) |
+| 2 | Pittsburgh, PA to Baton Rouge, LA | 933 | Murfreesboro, TN (126) | Madison, AL (139) |
+| 3 | Greensboro, NC to New York City, NY | 448 | Alexandria, VA (127) | Silver Spring, MD (133) |
+| 4 | Lincoln, NE to Philadelphia, PA | 1,131 | South Bend, IN (123) | Noblesville, IN (127) |
+| 5 | Fort Wayne, IN to Winston-Salem, NC | 436 | Dayton, OH (93) | Springfield, OH (109) |
 
 ## #101: 2027-04-07
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Omaha, NE to Indianapolis, IN | 524 | Peoria, IL (101) | Burlington, IA (132) |
-| 2 | Dallas, TX to Baton Rouge, LA | 368 | Tyler, TX (90) | Henderson, TX (122) |
-| 3 | Oklahoma City, OK to Corpus Christi, TX | 530 | Waco, TX (114) | Cleburne, TX (122) |
-| 4 | Pittsburgh, PA to Greensboro, NC | 302 | Roanoke, VA (99) | Lexington, VA (126) |
-| 5 | Buffalo, NY to San Diego, CA | 2,184 | Lincoln, NE (89) | Hays, KS (132) |
+| 1 | Houston, TX to Oklahoma City, OK | 414 | Richardson, TX (136) | Rowlett, TX (148) |
+| 2 | New Orleans, LA to Washington, DC | 965 | Sandy Springs, GA (135) | Roswell, GA (139) |
+| 3 | Tampa, FL to Stockton, CA | 2,336 | Wichita Falls, TX (128) | Clovis, NM (138) |
+| 4 | Madison, WI to Little Rock, AR | 596 | St. Louis, MO (105) | O'Fallon, MO (142) |
+| 5 | Minneapolis, MN to Boston, MA | 1,121 | Amherst, NY (91) | Flint, MI (96) |
 
 ## #102: 2027-04-08
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Santa Clarita, CA to Minneapolis, MN | 1,521 | Fort Collins, CO (104) | Laramie, WY (120) |
-| 2 | Toledo, OH to Omaha, NE | 641 | Davenport, IA (117) | Moline, IL (125) |
-| 3 | Lincoln, NE to Las Vegas, NV | 1,046 | Centennial, CO (106) | Columbine, CO (120) |
-| 4 | Boston, MA to Madison, WI | 931 | Amherst, NY (111) | Niagara Falls, NY (122) |
-| 5 | San Francisco, CA to Salt Lake City, UT | 599 | Sparks, NV (72) | Fallon Station, NV (124) |
+| 1 | Augusta, GA to Memphis, TN | 475 | Huntsville, AL (120) | Madison, AL (140) |
+| 2 | San Antonio, TX to Raleigh, NC | 1,233 | Tuscaloosa, AL (131) | Vestavia Hills, AL (135) |
+| 3 | Fort Worth, TX to Baton Rouge, LA | 394 | Tyler, TX (110) | Lufkin, TX (142) |
+| 4 | Indianapolis, IN to San Jose, CA | 1,926 | Westminster, CO (139) | Highlands Ranch, CO (140) |
+| 5 | Lubbock, TX to Modesto, CA | 1,109 | St. George, UT (103) | Flagstaff, AZ (125) |
 
 ## #103: 2027-04-09
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Kansas City, MO to New York City, NY | 1,094 | Dayton, OH (108) | Muncie, IN (120) |
-| 2 | Columbus, GA to San Diego, CA | 1,866 | Lubbock, TX (111) | Plainview, TX (129) |
-| 3 | Denver, CO to Winston-Salem, NC | 1,367 | Columbia, MO (116) | Jefferson City, MO (130) |
-| 4 | Sioux Falls, SD to St. Louis, MO | 480 | Des Moines, IA (109) | Urbandale, IA (122) |
-| 5 | Fort Worth, TX to Little Rock, AR | 321 | Allen, TX (75) | Paris, TX (123) |
+| 1 | Phoenix, AZ to Cincinnati, OH | 1,578 | Wichita, KS (108) | Enid, OK (136) |
+| 2 | San Diego, CA to El Paso, TX | 627 | Tucson, AZ (105) | Queen Creek, AZ (107) |
+| 3 | Minneapolis, MN to Columbus, OH | 627 | Elgin, IL (122) | Kenosha, WI (143) |
+| 4 | Port St. Lucie, FL to Winston-Salem, NC | 609 | North Charleston, SC (117) | Mount Pleasant, SC (121) |
+| 5 | Omaha, NE to Columbus, GA | 857 | Columbia, MO (89) | O'Fallon, MO (95) |
 
 ## #104: 2027-04-10
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Pittsburgh, PA to Albuquerque, NM | 1,496 | Lee's Summit, MO (115) | Leawood, KS (122) |
-| 2 | Las Vegas, NV to Miami, FL | 2,177 | Mesquite, TX (113) | Mansfield, TX (122) |
-| 3 | Fort Wayne, IN to Rochester, NY | 409 | Cleveland, OH (86) | North Madison, OH (127) |
-| 4 | Tucson, AZ to San Antonio, TX | 762 | El Paso, TX (78) | Alpine, TX (131) |
-| 5 | Buffalo, NY to Winston-Salem, NC | 475 | Pittsburgh, PA (90) | Morgantown, WV (126) |
+| 1 | Tulsa, OK to Portland, OR | 1,528 | Boulder, CO (103) | Longmont, CO (105) |
+| 2 | Lexington, KY to Worcester, MA | 731 | Pittsburgh, PA (96) | Frederick, MD (99) |
+| 3 | Dallas, TX to Minneapolis, MN | 864 | Olathe, KS (132) | Lawrence, KS (144) |
+| 4 | St. Louis, MO to Detroit, MI | 455 | Carmel, IN (108) | Champaign, IL (114) |
+| 5 | Miami, FL to New Orleans, LA | 669 | Clearwater, FL (85) | Largo, FL (90) |
 
 ## #105: 2027-04-11
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Milwaukee, WI to Jacksonville, FL | 943 | Knoxville, TN (108) | Oak Ridge, TN (127) |
-| 2 | San Francisco, CA to Riverside, CA | 386 | Bakersfield, CA (95) | Wasco, CA (128) |
-| 3 | Austin, TX to Baltimore, MD | 1,347 | Murfreesboro, TN (108) | Spring Hill, TN (122) |
-| 4 | Albuquerque, NM to Virginia Beach, VA | 1,712 | Springfield, MO (106) | Nixa, MO (123) |
-| 5 | Baton Rouge, LA to Nashville, TN | 470 | Jackson, MS (89) | Starkville, MS (133) |
+| 1 | Virginia Beach, VA to New Orleans, LA | 941 | Athens, GA (134) | Stonecrest, GA (142) |
+| 2 | Seattle, WA to Detroit, MI | 1,933 | Fargo, ND (91) | Bismarck, ND (145) |
+| 3 | Reno, NV to San Diego, CA | 493 | Visalia, CA (111) | Tulare, CA (117) |
+| 4 | Kansas City, MO to Atlanta, GA | 676 | Clarksville, TN (89) | Franklin, TN (94) |
+| 5 | Omaha, NE to Modesto, CA | 1,355 | Provo, UT (109) | Orem, UT (110) |
 
 ## #106: 2027-04-12
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Fresno, CA to Corpus Christi, TX | 1,441 | Las Cruces, NM (113) | Sunland Park, NM (121) |
-| 2 | Santa Clarita, CA to Indianapolis, IN | 1,813 | Pueblo, CO (112) | Pueblo West, CO (121) |
-| 3 | Salt Lake City, UT to San Antonio, TX | 1,087 | Rio Rancho, NM (85) | Las Vegas, NM (138) |
-| 4 | Buffalo, NY to Nashville, TN | 626 | Columbus, OH (98) | Newark, OH (123) |
-| 5 | Tucson, AZ to Los Angeles, CA | 442 | Buckeye, AZ (74) | Blythe, CA (126) |
+| 1 | Phoenix, AZ to Philadelphia, PA | 2,078 | Lee's Summit, MO (133) | Shawnee, KS (136) |
+| 2 | Fort Wayne, IN to Nashville, TN | 355 | Louisville, KY (101) | Bloomington, IN (117) |
+| 3 | Madison, WI to Kansas City, MO | 385 | Cedar Rapids, IA (111) | Iowa City, IA (137) |
+| 4 | Orlando, FL to Cleveland, OH | 896 | Columbia, SC (121) | Gastonia, NC (142) |
+| 5 | Virginia Beach, VA to Worcester, MA | 435 | Edison, NJ (99) | Trenton, NJ (100) |
 
 ## #107: 2027-04-13
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Madison, WI to Baltimore, MD | 714 | Toledo, OH (108) | Lorain, OH (121) |
-| 2 | Rochester, NY to Cape Coral, FL | 1,172 | High Point, NC (112) | Indian Trail, NC (120) |
-| 3 | Des Moines, IA to Milwaukee, WI | 308 | Cedar Rapids, IA (106) | Dubuque, IA (125) |
-| 4 | Sioux Falls, SD to Worcester, MA | 1,260 | Lansing, MI (103) | Saginaw, MI (129) |
-| 5 | Cleveland, OH to Seattle, WA | 2,021 | Fargo, ND (84) | Bismarck, ND (121) |
+| 1 | Laredo, TX to Charlotte, NC | 1,221 | Jackson, MS (129) | Hattiesburg, MS (133) |
+| 2 | New Orleans, LA to Lincoln, NE | 836 | Fayetteville, AR (125) | Springdale, AR (128) |
+| 3 | Tallahassee, FL to Baton Rouge, LA | 411 | Mobile, AL (127) | Pensacola, FL (150) |
+| 4 | Salt Lake City, UT to Lubbock, TX | 742 | Rio Rancho, NM (69) | Santa Fe, NM (101) |
+| 5 | Los Angeles, CA to Louisville, KY | 1,826 | Pueblo, CO (106) | Pueblo West, CO (120) |
 
 ## #108: 2027-04-14
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Austin, TX to Richmond, VA | 1,264 | Huntsville, AL (105) | Decatur, AL (122) |
-| 2 | Seattle, WA to Sioux Falls, SD | 1,264 | Billings, MT (114) | Livingston, MT (120) |
-| 3 | Wichita, KS to Little Rock, AR | 347 | Fayetteville, AR (114) | Centerton, AR (123) |
-| 4 | Salt Lake City, UT to Charlotte, NC | 1,724 | Topeka, KS (120) | Topeka, KS (120) |
-| 5 | Spokane, WA to San Jose, CA | 748 | Bend, OR (63) | Burns, OR (130) |
+| 1 | Jacksonville, FL to Virginia Beach, VA | 556 | Wilmington, NC (121) | Mount Pleasant, SC (123) |
+| 2 | Colorado Springs, CO to Fayetteville, NC | 1,451 | Springfield, MO (114) | St. Peters, MO (116) |
+| 3 | Wichita, KS to Madison, WI | 559 | Independence, MO (100) | St. Joseph, MO (124) |
+| 4 | Salt Lake City, UT to Winston-Salem, NC | 1,733 | Topeka, KS (134) | Lawrence, KS (139) |
+| 5 | Louisville, KY to Houston, TX | 803 | Memphis, TN (95) | Jackson, TN (105) |
 
 ## #109: 2027-04-15
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Tulsa, OK to Atlanta, GA | 677 | Memphis, TN (104) | Bartlett, TN (125) |
-| 2 | San Diego, CA to Salt Lake City, UT | 628 | Sunrise Manor, NV (111) | Whitney, NV (123) |
-| 3 | Stockton, CA to Cape Coral, FL | 2,409 | Wichita Falls, TX (110) | Plainview, TX (131) |
-| 4 | Des Moines, IA to Detroit, MI | 545 | Elgin, IL (120) | Elgin, IL (120) |
-| 5 | Charlotte, NC to Columbus, OH | 348 | Concord, NC (54) | St. Albans, WV (121) |
+| 1 | Reno, NV to Seattle, WA | 572 | Bend, OR (137) | Redmond, OR (153) |
+| 2 | Little Rock, AR to Orlando, FL | 771 | Montgomery, AL (112) | Dothan, AL (132) |
+| 3 | Lubbock, TX to Santa Clarita, CA | 957 | Surprise, AZ (97) | Avondale, AZ (98) |
+| 4 | Augusta, GA to Des Moines, IA | 848 | Evansville, IN (138) | Owensboro, KY (150) |
+| 5 | Madison, WI to Stockton, CA | 1,701 | Fort Collins, CO (109) | Loveland, CO (114) |
 
 ## #110: 2027-04-16
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Corpus Christi, TX to St. Louis, MO | 855 | Shreveport, LA (103) | Texarkana, TX (130) |
-| 2 | Stockton, CA to Detroit, MI | 2,025 | Greeley, CO (97) | Scottsbluff, NE (137) |
-| 3 | Jacksonville, FL to Washington, DC | 647 | Fayetteville, NC (108) | Florence, SC (127) |
-| 4 | Denver, CO to Riverside, CA | 793 | St. George, UT (80) | Page, AZ (146) |
-| 5 | Tampa, FL to Houston, TX | 791 | Metairie, LA (87) | Galliano, LA (125) |
+| 1 | Santa Clarita, CA to Portland, OR | 799 | Sparks, NV (131) | Carson City, NV (139) |
+| 2 | Fayetteville, NC to Baton Rouge, LA | 782 | South Fulton, GA (127) | Auburn, AL (144) |
+| 3 | Lubbock, TX to Winston-Salem, NC | 1,235 | Little Rock, AR (119) | Jonesboro, AR (139) |
+| 4 | Detroit, MI to Sioux Falls, SD | 696 | Madison, WI (123) | Waukesha, WI (132) |
+| 5 | San Francisco, CA to Buffalo, NY | 2,295 | Greeley, CO (94) | Sioux City, IA (101) |
 
 ## #111: 2027-04-17
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Atlanta, GA to Toledo, OH | 549 | Lexington, KY (102) | Richmond, KY (127) |
-| 2 | Cincinnati, OH to Cape Coral, FL | 881 | Macon, GA (112) | Perry, GA (122) |
-| 3 | New York City, NY to Sacramento, CA | 2,500 | Sioux Falls, SD (93) | Fremont, NE (121) |
-| 4 | Lubbock, TX to Winston-Salem, NC | 1,235 | Little Rock, AR (105) | Sherwood, AR (123) |
-| 5 | Fresno, CA to Omaha, NE | 1,313 | Boulder, CO (94) | Clifton, CO (130) |
+| 1 | Lincoln, NE to Chicago, IL | 473 | Davenport, IA (117) | Iowa City, IA (141) |
+| 2 | Milwaukee, WI to Virginia Beach, VA | 762 | Akron, OH (100) | Parma, OH (101) |
+| 3 | Minneapolis, MN to San Francisco, CA | 1,582 | West Jordan, UT (96) | Sandy, UT (99) |
+| 4 | Richmond, VA to Rochester, NY | 387 | Arlington, VA (89) | Columbia, MD (101) |
+| 5 | Huntsville, AL to Port St. Lucie, FL | 632 | Gainesville, FL (105) | Albany, GA (137) |
 
 ## #112: 2027-04-18
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Miami, FL to Augusta, GA | 542 | Palm Coast, FL (120) | Palm Coast, FL (120) |
-| 2 | Lincoln, NE to Greensboro, NC | 968 | Evansville, IN (106) | Mattoon, IL (123) |
-| 3 | Tucson, AZ to Winston-Salem, NC | 1,767 | Norman, OK (112) | Muskogee, OK (124) |
-| 4 | Cleveland, OH to Port St. Lucie, FL | 985 | Columbia, SC (117) | Rock Hill, SC (122) |
-| 5 | Boston, MA to Lexington, KY | 769 | Allentown, PA (86) | Altoona, PA (125) |
+| 1 | Houston, TX to Orlando, FL | 848 | Metairie, LA (105) | Gulfport, MS (111) |
+| 2 | Sioux Falls, SD to Portland, OR | 1,280 | Billings, MT (128) | Bozeman, MT (141) |
+| 3 | Lexington, KY to Milwaukee, WI | 393 | Fishers, IN (133) | Noblesville, IN (141) |
+| 4 | Indianapolis, IN to Boise, ID | 1,564 | Sioux Falls, SD (77) | Sioux City, IA (99) |
+| 5 | Atlanta, GA to Louisville, KY | 321 | Chattanooga, TN (99) | Cleveland, TN (135) |
 
 ## #113: 2027-04-19
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Memphis, TN to Colorado Springs, CO | 853 | Wichita, KS (102) | Derby, KS (130) |
-| 2 | Fayetteville, NC to Santa Clarita, CA | 2,238 | Broken Arrow, OK (100) | Enid, OK (126) |
-| 3 | Baton Rouge, LA to Virginia Beach, VA | 979 | Athens, GA (118) | Johns Creek, GA (121) |
-| 4 | Riverside, CA to Lubbock, TX | 892 | Scottsdale, AZ (83) | Show Low, AZ (138) |
-| 5 | Fort Worth, TX to Fort Wayne, IN | 888 | St. Louis, MO (84) | Farmington, MO (125) |
+| 1 | Jacksonville, FL to San Diego, CA | 2,088 | Abilene, TX (136) | North Richland Hills, TX (138) |
+| 2 | Fayetteville, NC to St. Louis, MO | 672 | Knoxville, TN (99) | Bowling Green, KY (108) |
+| 3 | Baltimore, MD to Augusta, GA | 500 | High Point, NC (132) | Burlington, NC (149) |
+| 4 | Corpus Christi, TX to Tucson, AZ | 864 | Las Cruces, NM (65) | Socorro, TX (101) |
+| 5 | Salt Lake City, UT to Baton Rouge, LA | 1,359 | Amarillo, TX (104) | Lawton, OK (109) |
 
 ## #114: 2027-04-20
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Charlotte, NC to Orlando, FL | 463 | Savannah, GA (117) | Hilton Head Island, SC (122) |
-| 2 | Las Vegas, NV to Huntsville, AL | 1,604 | Amarillo, TX (92) | Liberal, KS (125) |
-| 3 | Kansas City, MO to Indianapolis, IN | 452 | Springfield, IL (111) | Jacksonville, IL (133) |
-| 4 | Reno, NV to Denver, CO | 788 | Provo, UT (112) | Spanish Fork, UT (123) |
-| 5 | Louisville, KY to Baton Rouge, LA | 622 | Clarksville, TN (70) | Tupelo, MS (131) |
+| 1 | Albuquerque, NM to Columbus, GA | 1,255 | Norman, OK (109) | Lawton, OK (112) |
+| 2 | Omaha, NE to Cincinnati, OH | 620 | Peoria, IL (128) | Bloomington, IL (131) |
+| 3 | Rochester, NY to Jacksonville, FL | 914 | Roanoke, VA (139) | Burlington, NC (141) |
+| 4 | Detroit, MI to Santa Clarita, CA | 1,984 | Centennial, CO (115) | Highlands Ranch, CO (116) |
+| 5 | Raleigh, NC to Huntsville, AL | 454 | Concord, NC (98) | Asheville, NC (138) |
 
 ## #115: 2027-04-21
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Salt Lake City, UT to Pittsburgh, PA | 1,664 | Omaha, NE (103) | Council Bluffs, IA (122) |
-| 2 | El Paso, TX to Modesto, CA | 918 | Enterprise, NV (89) | Prescott, AZ (121) |
-| 3 | Sacramento, CA to Oxnard, CA | 329 | Clovis, CA (90) | Lemoore, CA (121) |
-| 4 | Orlando, FL to Raleigh, NC | 525 | North Charleston, SC (112) | Hanahan, SC (125) |
-| 5 | Fort Worth, TX to Tucson, AZ | 793 | Midland, TX (83) | Hobbs, NM (123) |
+| 1 | Baltimore, MD to San Jose, CA | 2,433 | Lincoln, NE (108) | Bellevue, NE (121) |
+| 2 | Memphis, TN to New York City, NY | 953 | Lexington, KY (96) | Huntington, WV (155) |
+| 3 | Lubbock, TX to Columbus, GA | 979 | Shreveport, LA (111) | Longview, TX (113) |
+| 4 | Port St. Lucie, FL to Nashville, TN | 720 | Macon, GA (116) | Warner Robins, GA (133) |
+| 5 | Minneapolis, MN to Rochester, NY | 786 | Green Bay, WI (107) | Saginaw, MI (122) |
 
 ## #116: 2027-04-22
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | New Orleans, LA to Lexington, KY | 641 | Tuscaloosa, AL (110) | Decatur, AL (121) |
-| 2 | Orlando, FL to Santa Clarita, CA | 2,215 | Abilene, TX (116) | Weatherford, TX (123) |
-| 3 | Huntsville, AL to Philadelphia, PA | 723 | Roanoke, VA (102) | Christiansburg, VA (120) |
-| 4 | Raleigh, NC to Worcester, MA | 579 | Edison, NJ (89) | Vineland, NJ (123) |
-| 5 | Oklahoma City, OK to Sioux Falls, SD | 560 | Lincoln, NE (89) | Junction City, KS (128) |
+| 1 | Santa Clarita, CA to San Francisco, CA | 319 | Salinas, CA (100) | Gilroy, CA (112) |
+| 2 | Lexington, KY to Des Moines, IA | 545 | Springfield, IL (130) | Champaign, IL (131) |
+| 3 | Oklahoma City, OK to Cleveland, OH | 950 | St. Louis, MO (124) | O'Fallon, MO (138) |
+| 4 | Reno, NV to Tampa, FL | 2,271 | Wichita Falls, TX (125) | Lawton, OK (137) |
+| 5 | Cincinnati, OH to Washington, DC | 402 | Alexandria, VA (55) | Frederick, MD (63) |
 
 ## #117: 2027-04-23
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Little Rock, AR to Buffalo, NY | 913 | Fishers, IN (101) | Columbus, IN (127) |
-| 2 | Boise, ID to Wichita, KS | 1,067 | Fort Collins, CO (109) | Laramie, WY (124) |
-| 3 | Austin, TX to Tallahassee, FL | 802 | Baton Rouge, LA (114) | Laplace, LA (122) |
-| 4 | Boston, MA to Cleveland, OH | 550 | Syracuse, NY (79) | Binghamton, NY (127) |
-| 5 | Greensboro, NC to Sacramento, CA | 2,278 | Centennial, CO (87) | Hays, KS (133) |
+| 1 | Bakersfield, CA to Des Moines, IA | 1,434 | Arvada, CO (126) | Highlands Ranch, CO (129) |
+| 2 | Albuquerque, NM to Modesto, CA | 817 | St. George, UT (130) | Washington, UT (146) |
+| 3 | Columbus, OH to New Orleans, LA | 798 | Huntsville, AL (126) | Franklin, TN (127) |
+| 4 | Baton Rouge, LA to Cincinnati, OH | 709 | Murfreesboro, TN (97) | Franklin, TN (120) |
+| 5 | Cape Coral, FL to Portland, OR | 2,587 | Broken Arrow, OK (103) | Edmond, OK (115) |
 
 ## #118: 2027-04-24
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Virginia Beach, VA to Des Moines, IA | 997 | Dayton, OH (116) | Hamilton, OH (125) |
-| 2 | Fort Worth, TX to Albuquerque, NM | 559 | Lubbock, TX (105) | Plainview, TX (133) |
-| 3 | Denver, CO to Cincinnati, OH | 1,091 | Independence, MO (104) | St. Joseph, MO (124) |
-| 4 | Stockton, CA to Los Angeles, CA | 319 | Visalia, CA (99) | Hanford, CA (121) |
-| 5 | Rochester, NY to Boise, ID | 1,920 | St. Paul, MN (89) | Aberdeen, SD (124) |
+| 1 | Washington, DC to Jacksonville, FL | 647 | Fayetteville, NC (122) | Apex, NC (128) |
+| 2 | Cape Coral, FL to Des Moines, IA | 1,232 | Birmingham, AL (126) | Hoover, AL (140) |
+| 3 | Salt Lake City, UT to Columbus, GA | 1,591 | Wichita, KS (114) | Joplin, MO (115) |
+| 4 | Tulsa, OK to Boston, MA | 1,395 | Dayton, OH (137) | Hamilton, OH (146) |
+| 5 | Sioux Falls, SD to Kansas City, MO | 327 | Omaha, NE (108) | Bellevue, NE (143) |
 
 ## #119: 2027-04-25
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Cincinnati, OH to Rochester, NY | 454 | Akron, OH (114) | Cuyahoga Falls, OH (127) |
-| 2 | Indianapolis, IN to Boston, MA | 806 | Pittsburgh, PA (89) | New Castle, PA (120) |
-| 3 | Worcester, MA to Tucson, AZ | 2,239 | Columbia, MO (119) | Jefferson City, MO (126) |
-| 4 | Miami, FL to Fort Wayne, IN | 1,098 | Augusta, GA (111) | Martinez, GA (128) |
-| 5 | Reno, NV to Las Vegas, NV | 345 | Sparks, NV (54) | Tonopah, NV (143) |
+| 1 | Denver, CO to Winston-Salem, NC | 1,367 | Columbia, MO (135) | St. Peters, MO (136) |
+| 2 | Modesto, CA to Las Vegas, NV | 339 | Clovis, CA (91) | Pahrump, NV (96) |
+| 3 | Oklahoma City, OK to Jacksonville, FL | 985 | Tuscaloosa, AL (114) | Meridian, MS (146) |
+| 4 | Minneapolis, MN to San Diego, CA | 1,531 | Boulder, CO (137) | Broomfield, CO (141) |
+| 5 | Philadelphia, PA to Cleveland, OH | 358 | Pittsburgh, PA (78) | Reading, PA (84) |
 
 ## #120: 2027-04-26
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Austin, TX to Philadelphia, PA | 1,435 | Murfreesboro, TN (115) | Franklin, TN (122) |
-| 2 | Baton Rouge, LA to Fort Worth, TX | 394 | Tyler, TX (94) | Nacogdoches, TX (127) |
-| 3 | Denver, CO to Miami, FL | 1,724 | Jackson, MS (106) | Pine Bluff, AR (122) |
-| 4 | Winston-Salem, NC to Huntsville, AL | 369 | Knoxville, TN (91) | Sevierville, TN (121) |
-| 5 | Orlando, FL to Augusta, GA | 343 | Jacksonville, FL (91) | Jacksonville Beach, FL (120) |
+| 1 | Sioux Falls, SD to Washington, DC | 1,070 | South Bend, IN (142) | Gary, IN (146) |
+| 2 | Tampa, FL to Toledo, OH | 950 | Athens, GA (127) | Asheville, NC (133) |
+| 3 | El Paso, TX to Houston, TX | 674 | Odessa, TX (100) | San Angelo, TX (122) |
+| 4 | New Orleans, LA to Fort Wayne, IN | 820 | Clarksville, TN (121) | Franklin, TN (128) |
+| 5 | Austin, TX to Portland, OR | 1,708 | Provo, UT (108) | Orem, UT (110) |
 
 ## #121: 2027-04-27
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Little Rock, AR to Oxnard, CA | 1,527 | Rio Rancho, NM (118) | South Valley, NM (126) |
-| 2 | Salt Lake City, UT to Dallas, TX | 998 | Pueblo, CO (97) | Dalhart, TX (125) |
-| 3 | Kansas City, MO to Cleveland, OH | 698 | Peoria, IL (103) | Bloomington, IL (120) |
-| 4 | San Antonio, TX to Phoenix, AZ | 847 | Las Cruces, NM (99) | Horizon City, TX (125) |
-| 5 | Atlanta, GA to Orlando, FL | 402 | Gainesville, FL (81) | Tifton, GA (121) |
+| 1 | Lexington, KY to Miami, FL | 880 | Savannah, GA (106) | Warner Robins, GA (107) |
+| 2 | Tallahassee, FL to Oxnard, CA | 2,044 | Lubbock, TX (125) | Clovis, NM (140) |
+| 3 | Columbus, OH to Cape Coral, FL | 928 | Augusta, GA (124) | Greenville, SC (125) |
+| 4 | Omaha, NE to Pittsburgh, PA | 834 | Joliet, IL (129) | Hammond, IN (137) |
+| 5 | New Orleans, LA to Fort Worth, TX | 468 | Tyler, TX (97) | Longview, TX (99) |
 
 ## #122: 2027-04-28
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Memphis, TN to Orlando, FL | 683 | Montgomery, AL (109) | Troy, AL (132) |
-| 2 | Phoenix, AZ to Washington, DC | 1,978 | Springfield, MO (105) | Joplin, MO (123) |
-| 3 | El Paso, TX to Atlanta, GA | 1,289 | Allen, TX (115) | Wylie, TX (121) |
-| 4 | Laredo, TX to Kansas City, MO | 850 | Denton, TX (117) | Flower Mound, TX (122) |
-| 5 | Rochester, NY to Minneapolis, MN | 786 | Green Bay, WI (91) | Traverse City, MI (132) |
+| 1 | Fayetteville, NC to Philadelphia, PA | 395 | Richmond, VA (121) | Tuckahoe, VA (145) |
+| 2 | Sacramento, CA to Fort Worth, TX | 1,411 | Rio Rancho, NM (113) | Farmington, NM (147) |
+| 3 | St. Louis, MO to Oxnard, CA | 1,633 | Pueblo, CO (124) | Farmington, NM (125) |
+| 4 | Tallahassee, FL to Dallas, TX | 754 | Jackson, MS (121) | Monroe, LA (122) |
+| 5 | Stockton, CA to El Paso, TX | 941 | Spring Valley, NV (108) | Flagstaff, AZ (110) |
 
 ## #123: 2027-04-29
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Lincoln, NE to Port St. Lucie, FL | 1,316 | Birmingham, AL (107) | Florence, AL (125) |
-| 2 | Santa Clarita, CA to Washington, DC | 2,302 | Topeka, KS (104) | Salina, KS (126) |
-| 3 | Stockton, CA to San Diego, CA | 430 | Bakersfield, CA (107) | Delano, CA (123) |
-| 4 | Omaha, NE to Spokane, WA | 1,144 | Billings, MT (99) | Gillette, WY (123) |
-| 5 | New Orleans, LA to Tallahassee, FL | 348 | Mobile, AL (87) | Pensacola, FL (124) |
+| 1 | Fort Worth, TX to Chicago, IL | 824 | Springfield, MO (130) | Jefferson City, MO (135) |
+| 2 | Fayetteville, NC to Salt Lake City, UT | 1,831 | Lee's Summit, MO (142) | Lawrence, KS (143) |
+| 3 | Miami, FL to Detroit, MI | 1,155 | Columbia, SC (133) | Rock Hill, SC (137) |
+| 4 | El Paso, TX to Baton Rouge, LA | 909 | Killeen, TX (126) | Temple, TX (128) |
+| 5 | Nashville, TN to Little Rock, AR | 325 | Memphis, TN (100) | Jonesboro, AR (101) |
 
 ## #124: 2027-04-30
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Houston, TX to Baltimore, MD | 1,250 | Huntsville, AL (114) | Madison, AL (125) |
-| 2 | Chicago, IL to Laredo, TX | 1,196 | Fayetteville, AR (103) | Russellville, AR (124) |
-| 3 | Portland, OR to Philadelphia, PA | 2,406 | Fargo, ND (89) | Aberdeen, SD (132) |
-| 4 | Augusta, GA to Nashville, TN | 330 | Chattanooga, TN (98) | Cleveland, TN (121) |
-| 5 | St. Louis, MO to Baton Rouge, LA | 568 | Memphis, TN (89) | West Memphis, AR (120) |
+| 1 | Las Vegas, NV to Columbus, OH | 1,758 | Topeka, KS (101) | Manhattan, KS (127) |
+| 2 | Atlanta, GA to El Paso, TX | 1,289 | Allen, TX (135) | Rowlett, TX (143) |
+| 3 | Phoenix, AZ to San Jose, CA | 615 | Victorville, CA (93) | Tulare, CA (98) |
+| 4 | Sioux Falls, SD to Augusta, GA | 1,056 | Evansville, IN (127) | Owensboro, KY (129) |
+| 5 | Austin, TX to St. Louis, MO | 719 | Fayetteville, AR (96) | Fort Smith, AR (120) |
 
 ## #125: 2027-05-01
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Austin, TX to Jacksonville, FL | 959 | Metairie, LA (108) | Gulfport, MS (121) |
-| 2 | Columbus, OH to San Francisco, CA | 2,109 | Greeley, CO (115) | Windsor, CO (122) |
-| 3 | Laredo, TX to Lincoln, NE | 933 | Wichita Falls, TX (119) | Mustang, OK (120) |
-| 4 | Salt Lake City, UT to Seattle, WA | 700 | Meridian, ID (109) | Eagle, ID (124) |
-| 5 | Denver, CO to Fresno, CA | 828 | St. George, UT (79) | Enoch, UT (127) |
+| 1 | Laredo, TX to Modesto, CA | 1,429 | Tempe, AZ (108) | Queen Creek, AZ (123) |
+| 2 | Lexington, KY to Reno, NV | 1,895 | Greeley, CO (121) | Loveland, CO (122) |
+| 3 | Washington, DC to Cape Coral, FL | 898 | North Charleston, SC (136) | Mount Pleasant, SC (143) |
+| 4 | Seattle, WA to Riverside, CA | 978 | Sparks, NV (122) | Fernley, NV (153) |
+| 5 | Los Angeles, CA to Tucson, AZ | 442 | Buckeye, AZ (86) | Yuma, AZ (127) |
 
 ## #126: 2027-05-02
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Dallas, TX to Spokane, WA | 1,488 | Boulder, CO (117) | Loveland, CO (120) |
-| 2 | Greensboro, NC to Seattle, WA | 2,297 | Sioux Falls, SD (104) | Mitchell, SD (137) |
-| 3 | Lincoln, NE to Toledo, OH | 683 | Davenport, IA (119) | Moline, IL (128) |
-| 4 | Minneapolis, MN to Charlotte, NC | 939 | Carmel, IN (119) | Noblesville, IN (121) |
-| 5 | Memphis, TN to Fort Worth, TX | 449 | Little Rock, AR (86) | Malvern, AR (128) |
+| 1 | Cleveland, OH to St. Louis, MO | 491 | Carmel, IN (141) | Noblesville, IN (148) |
+| 2 | Sacramento, CA to San Diego, CA | 473 | Visalia, CA (123) | Tulare, CA (141) |
+| 3 | Raleigh, NC to El Paso, TX | 1,618 | Little Rock, AR (128) | North Little Rock, AR (149) |
+| 4 | Miami, FL to Memphis, TN | 873 | Tallahassee, FL (125) | Dothan, AL (143) |
+| 5 | Sioux Falls, SD to Salt Lake City, UT | 799 | Fort Collins, CO (66) | Rapid City, SD (81) |
 
 ## #127: 2027-05-03
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Seattle, WA to Reno, NV | 572 | Bend, OR (116) | Redmond, OR (123) |
-| 2 | Miami, FL to El Paso, TX | 1,641 | Beaumont, TX (111) | Port Arthur, TX (121) |
-| 3 | Baton Rouge, LA to Colorado Springs, CO | 966 | Norman, OK (113) | Yukon, OK (124) |
-| 4 | Huntsville, AL to Rochester, NY | 755 | Lexington, KY (76) | Huntington, WV (121) |
-| 5 | Fayetteville, NC to Cincinnati, OH | 419 | Winston-Salem, NC (82) | Mount Airy, NC (122) |
+| 1 | Huntsville, AL to Tallahassee, FL | 326 | Columbus, GA (121) | Auburn, AL (146) |
+| 2 | Salt Lake City, UT to Seattle, WA | 700 | Meridian, ID (127) | Caldwell, ID (137) |
+| 3 | Sioux Falls, SD to Virginia Beach, VA | 1,185 | Fishers, IN (128) | Noblesville, IN (136) |
+| 4 | Cincinnati, OH to Boise, ID | 1,662 | Sioux Falls, SD (84) | Sioux City, IA (113) |
+| 5 | Corpus Christi, TX to Port St. Lucie, FL | 1,044 | Metairie, LA (59) | Kenner, LA (64) |
 
 ## #128: 2027-05-04
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Colorado Springs, CO to Detroit, MI | 1,165 | Des Moines, IA (108) | Urbandale, IA (122) |
-| 2 | Winston-Salem, NC to Oxnard, CA | 2,189 | Wichita, KS (88) | Liberal, KS (132) |
-| 3 | Milwaukee, WI to Little Rock, AR | 619 | St. Louis, MO (110) | St. Charles, MO (123) |
-| 4 | Lincoln, NE to Cleveland, OH | 780 | Joliet, IL (110) | Plainfield, IL (120) |
-| 5 | Los Angeles, CA to Albuquerque, NM | 663 | Surprise, AZ (78) | Prescott Valley, AZ (127) |
+| 1 | Raleigh, NC to Little Rock, AR | 773 | Chattanooga, TN (124) | Smyrna, TN (129) |
+| 2 | Orlando, FL to Los Angeles, CA | 2,198 | Abilene, TX (137) | Burleson, TX (142) |
+| 3 | Columbus, OH to Boston, MA | 642 | Allentown, PA (91) | Scranton, PA (130) |
+| 4 | San Antonio, TX to San Diego, CA | 1,127 | Las Cruces, NM (109) | Sierra Vista, AZ (120) |
+| 5 | Baton Rouge, LA to Miami, FL | 743 | Clearwater, FL (79) | Largo, FL (84) |
 
 ## #129: 2027-05-05
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Jacksonville, FL to Des Moines, IA | 1,024 | Clarksville, TN (114) | Franklin, TN (122) |
-| 2 | Phoenix, AZ to Winston-Salem, NC | 1,808 | Broken Arrow, OK (118) | Moore, OK (120) |
-| 3 | Pittsburgh, PA to Tallahassee, FL | 732 | Athens, GA (90) | Greenville, SC (120) |
-| 4 | Little Rock, AR to Indianapolis, IN | 484 | Evansville, IN (82) | Cape Girardeau, MO (129) |
-| 5 | Nashville, TN to Corpus Christi, TX | 848 | Shreveport, LA (80) | Monroe, LA (125) |
+| 1 | Albuquerque, NM to Oklahoma City, OK | 516 | Amarillo, TX (128) | Pampa, TX (158) |
+| 2 | Philadelphia, PA to Colorado Springs, CO | 1,578 | Peoria, IL (137) | Bloomington, IL (143) |
+| 3 | Madison, WI to Baltimore, MD | 714 | Toledo, OH (120) | Parma, OH (134) |
+| 4 | Boise, ID to Minneapolis, MN | 1,135 | Billings, MT (82) | Rapid City, SD (118) |
+| 5 | Greensboro, NC to Cleveland, OH | 389 | Roanoke, VA (96) | Charleston, WV (106) |
 
 ## #130: 2027-05-06
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Greensboro, NC to Baton Rouge, LA | 764 | South Fulton, GA (112) | Douglasville, GA (122) |
-| 2 | Miami, FL to Cleveland, OH | 1,090 | Columbia, SC (117) | Sumter, SC (123) |
-| 3 | San Antonio, TX to Columbus, GA | 827 | Lafayette, LA (97) | Alexandria, LA (123) |
-| 4 | Fresno, CA to Worcester, MA | 2,552 | Omaha, NE (98) | Sioux City, IA (121) |
-| 5 | Denver, CO to Fort Worth, TX | 645 | Amarillo, TX (69) | Pampa, TX (122) |
+| 1 | Columbus, OH to Columbus, GA | 530 | Knoxville, TN (129) | Oak Ridge, TN (161) |
+| 2 | Spokane, WA to Pittsburgh, PA | 1,904 | Fargo, ND (108) | Brooklyn Park, MN (110) |
+| 3 | New York City, NY to Port St. Lucie, FL | 995 | Wilmington, NC (133) | Jacksonville, NC (144) |
+| 4 | Omaha, NE to Las Vegas, NV | 1,090 | Centennial, CO (134) | Highlands Ranch, CO (137) |
+| 5 | Baltimore, MD to Louisville, KY | 498 | Lexington, KY (58) | Frederick, MD (64) |
 
 ## #131: 2027-05-07
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Milwaukee, WI to Pittsburgh, PA | 445 | Toledo, OH (111) | Jackson, MI (122) |
-| 2 | Philadelphia, PA to Sacramento, CA | 2,452 | Lincoln, NE (97) | Grand Island, NE (121) |
-| 3 | Portland, OR to Albuquerque, NM | 1,107 | Provo, UT (87) | Spring Creek, NV (121) |
-| 4 | Louisville, KY to Lincoln, NE | 607 | Springfield, IL (98) | Quincy, IL (127) |
-| 5 | Spokane, WA to Salt Lake City, UT | 550 | Boise, ID (58) | Hailey, ID (131) |
+| 1 | Jacksonville, FL to Albuquerque, NM | 1,486 | Shreveport, LA (118) | Longview, TX (123) |
+| 2 | Charlotte, NC to Sioux Falls, SD | 1,022 | Springfield, IL (126) | Champaign, IL (139) |
+| 3 | Lincoln, NE to San Antonio, TX | 793 | Norman, OK (137) | Edmond, OK (141) |
+| 4 | Fort Wayne, IN to Worcester, MA | 691 | Amherst, NY (94) | Erie, PA (121) |
+| 5 | Las Vegas, NV to Toledo, OH | 1,729 | Lincoln, NE (95) | Parker, CO (96) |
 
 ## #132: 2027-05-08
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Tallahassee, FL to Memphis, TN | 467 | Tuscaloosa, AL (115) | Prattville, AL (122) |
-| 2 | Louisville, KY to Modesto, CA | 1,909 | Centennial, CO (114) | Parker, CO (120) |
-| 3 | Madison, WI to Virginia Beach, VA | 829 | Columbus, OH (95) | Newark, OH (128) |
-| 4 | Columbus, OH to Milwaukee, WI | 331 | Fort Wayne, IN (106) | Elkhart, IN (120) |
-| 5 | Huntsville, AL to Worcester, MA | 952 | Roanoke, VA (86) | Winchester, VA (120) |
+| 1 | Wichita, KS to Cincinnati, OH | 701 | St. Louis, MO (119) | O'Fallon, MO (141) |
+| 2 | Tulsa, OK to Minneapolis, MN | 626 | Kansas City, KS (105) | Lawrence, KS (111) |
+| 3 | Fresno, CA to Jacksonville, FL | 2,224 | Wichita Falls, TX (124) | Lawton, OK (136) |
+| 4 | Fort Worth, TX to Omaha, NE | 594 | Broken Arrow, OK (100) | Edmond, OK (108) |
+| 5 | Oklahoma City, OK to San Francisco, CA | 1,386 | St. George, UT (95) | Farmington, NM (143) |
 
 ## #133: 2027-05-09
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Winston-Salem, NC to Chicago, IL | 562 | Dayton, OH (107) | Middletown, OH (122) |
-| 2 | Miami, FL to Fresno, CA | 2,438 | Abilene, TX (113) | Burleson, TX (121) |
-| 3 | Orlando, FL to Greensboro, NC | 529 | Savannah, GA (109) | Hilton Head Island, SC (130) |
-| 4 | Philadelphia, PA to New Orleans, LA | 1,088 | Sandy Springs, GA (102) | Easley, SC (125) |
-| 5 | Boise, ID to Omaha, NE | 1,043 | Fort Collins, CO (50) | Casper, WY (126) |
+| 1 | Cape Coral, FL to Chicago, IL | 1,105 | Sandy Springs, GA (141) | Roswell, GA (144) |
+| 2 | Portland, OR to Tampa, FL | 2,501 | Wichita, KS (100) | Commerce City, CO (103) |
+| 3 | Columbus, OH to Baton Rouge, LA | 803 | Murfreesboro, TN (121) | Franklin, TN (139) |
+| 4 | Des Moines, IA to Detroit, MI | 545 | Elgin, IL (141) | Arlington Heights, IL (147) |
+| 5 | Baltimore, MD to Indianapolis, IN | 510 | Dayton, OH (84) | Canton, OH (86) |
 
 ## #134: 2027-05-10
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Milwaukee, WI to Baltimore, MD | 641 | Akron, OH (112) | Parma, OH (121) |
-| 2 | Detroit, MI to Richmond, VA | 443 | Pittsburgh, PA (100) | Mount Lebanon, PA (124) |
-| 3 | Laredo, TX to Dallas, TX | 399 | New Braunfels, TX (113) | Schertz, TX (120) |
-| 4 | Boise, ID to Modesto, CA | 483 | Sparks, NV (95) | Winnemucca, NV (123) |
-| 5 | San Jose, CA to Minneapolis, MN | 1,570 | West Jordan, UT (85) | Rock Springs, WY (131) |
+| 1 | Sioux Falls, SD to Port St. Lucie, FL | 1,447 | Huntsville, AL (119) | Franklin, TN (134) |
+| 2 | Seattle, WA to Oklahoma City, OK | 1,523 | Boulder, CO (92) | Longmont, CO (95) |
+| 3 | Greensboro, NC to Denver, CO | 1,392 | Columbia, MO (135) | St. Peters, MO (140) |
+| 4 | Philadelphia, PA to Fort Wayne, IN | 529 | Pittsburgh, PA (120) | Canton, OH (133) |
+| 5 | Cleveland, OH to Virginia Beach, VA | 444 | Alexandria, VA (89) | Frederick, MD (94) |
 
 ## #135: 2027-05-11
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Columbus, GA to Washington, DC | 629 | Concord, NC (105) | Mooresville, NC (122) |
-| 2 | Philadelphia, PA to Phoenix, AZ | 2,078 | Lee's Summit, MO (113) | Leawood, KS (121) |
-| 3 | Chicago, IL to Boston, MA | 850 | Amherst, NY (107) | West Seneca, NY (120) |
-| 4 | Augusta, GA to Louisville, KY | 393 | Knoxville, TN (115) | Oak Ridge, TN (125) |
-| 5 | Memphis, TN to Minneapolis, MN | 700 | Columbia, MO (86) | Quincy, IL (130) |
+| 1 | Columbus, GA to Port St. Lucie, FL | 452 | Gainesville, FL (134) | Ocala, FL (135) |
+| 2 | Worcester, MA to Salt Lake City, UT | 2,058 | Rochester, MN (130) | Waterloo, IA (139) |
+| 3 | Orlando, FL to Tulsa, OK | 1,001 | Tuscaloosa, AL (114) | Prattville, AL (123) |
+| 4 | Kansas City, MO to Augusta, GA | 801 | Clarksville, TN (125) | Franklin, TN (132) |
+| 5 | Las Vegas, NV to Sacramento, CA | 387 | Clovis, CA (74) | Madera, CA (77) |
 
 ## #136: 2027-05-12
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Los Angeles, CA to Memphis, TN | 1,600 | Rio Rancho, NM (103) | Las Vegas, NM (136) |
-| 2 | Miami, FL to Cincinnati, OH | 956 | Augusta, GA (103) | Statesboro, GA (127) |
-| 3 | New York City, NY to Orlando, FL | 939 | Wilmington, NC (117) | Jacksonville, NC (120) |
-| 4 | Raleigh, NC to Jacksonville, FL | 414 | North Charleston, SC (114) | Goose Creek, SC (126) |
-| 5 | Sioux Falls, SD to Albuquerque, NM | 788 | Pueblo, CO (74) | McCook, NE (125) |
+| 1 | Madison, WI to Lincoln, NE | 405 | Des Moines, IA (120) | Ankeny, IA (143) |
+| 2 | Miami, FL to Cincinnati, OH | 956 | Augusta, GA (117) | Bluffton, SC (123) |
+| 3 | Columbus, OH to Rochester, NY | 355 | Akron, OH (108) | Erie, PA (129) |
+| 4 | Denver, CO to Lexington, KY | 1,107 | Independence, MO (139) | St. Joseph, MO (141) |
+| 5 | Austin, TX to Seattle, WA | 1,770 | Provo, UT (100) | Orem, UT (103) |
 
 ## #137: 2027-05-13
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Tallahassee, FL to Milwaukee, WI | 893 | Murfreesboro, TN (102) | Lebanon, TN (120) |
-| 2 | Oxnard, CA to Lubbock, TX | 993 | Scottsdale, AZ (92) | Payson, AZ (135) |
-| 3 | San Jose, CA to Corpus Christi, TX | 1,565 | Las Cruces, NM (101) | Deming, NM (127) |
-| 4 | Atlanta, GA to Austin, TX | 818 | Jackson, MS (110) | Pearl, MS (125) |
-| 5 | Stockton, CA to Kansas City, MO | 1,441 | Arvada, CO (93) | Grand Junction, CO (123) |
+| 1 | Louisville, KY to Jacksonville, FL | 595 | Athens, GA (136) | Gainesville, GA (155) |
+| 2 | Dallas, TX to Sacramento, CA | 1,437 | Rio Rancho, NM (115) | Santa Fe, NM (116) |
+| 3 | Indianapolis, IN to Los Angeles, CA | 1,806 | Pueblo, CO (127) | Security-Widefield, CO (133) |
+| 4 | Tucson, AZ to Reno, NV | 708 | Spring Valley, NV (132) | Bullhead City, AZ (146) |
+| 5 | Richmond, VA to Fort Wayne, IN | 478 | Columbus, OH (75) | Canton, OH (82) |
 
 ## #138: 2027-05-14
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Augusta, GA to Washington, DC | 465 | High Point, NC (117) | Burlington, NC (124) |
-| 2 | Milwaukee, WI to Austin, TX | 1,036 | Springfield, MO (113) | Nixa, MO (133) |
-| 3 | Oklahoma City, OK to Des Moines, IA | 473 | Topeka, KS (112) | Gardner, KS (120) |
-| 4 | Baton Rouge, LA to Orlando, FL | 604 | Mobile, AL (71) | Parker, FL (123) |
-| 5 | Seattle, WA to Nashville, TN | 1,970 | Billings, MT (65) | Box Elder, SD (130) |
+| 1 | Richmond, VA to Columbus, GA | 552 | Concord, NC (132) | Gastonia, NC (145) |
+| 2 | Phoenix, AZ to Orlando, FL | 1,843 | Tyler, TX (133) | Mansfield, TX (139) |
+| 3 | Colorado Springs, CO to Buffalo, NY | 1,379 | Cedar Rapids, IA (134) | Ankeny, IA (139) |
+| 4 | Toledo, OH to Houston, TX | 1,054 | Memphis, TN (103) | Jonesboro, AR (137) |
+| 5 | St. Louis, MO to Wichita, KS | 393 | Lee's Summit, MO (99) | Blue Springs, MO (100) |
 
 ## #139: 2027-05-15
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Fort Wayne, IN to Huntsville, AL | 449 | Louisville, KY (103) | Jeffersonville, IN (125) |
-| 2 | Oklahoma City, OK to Augusta, GA | 895 | Memphis, TN (99) | Southaven, MS (125) |
-| 3 | Oxnard, CA to Reno, NV | 370 | Clovis, CA (117) | Lemoore, CA (120) |
-| 4 | Buffalo, NY to Denver, CO | 1,367 | Cedar Rapids, IA (118) | Waterloo, IA (121) |
-| 5 | Spokane, WA to Toledo, OH | 1,701 | Fargo, ND (82) | Aberdeen, SD (128) |
+| 1 | Virginia Beach, VA to Sacramento, CA | 2,465 | Topeka, KS (115) | St. Joseph, MO (122) |
+| 2 | Modesto, CA to El Paso, TX | 918 | Surprise, AZ (102) | Flagstaff, AZ (108) |
+| 3 | Philadelphia, PA to Sioux Falls, SD | 1,136 | South Bend, IN (129) | Kalamazoo, MI (149) |
+| 4 | Columbus, GA to Milwaukee, WI | 748 | Evansville, IN (107) | Bloomington, IN (123) |
+| 5 | New York City, NY to Fayetteville, NC | 473 | Richmond, VA (109) | Waldorf, MD (117) |
 
 ## #140: 2027-05-16
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Washington, DC to El Paso, TX | 1,723 | Fayetteville, AR (112) | Van Buren, AR (120) |
-| 2 | Cape Coral, FL to Raleigh, NC | 666 | Charleston, SC (91) | Tybee Island, GA (124) |
-| 3 | Philadelphia, PA to Houston, TX | 1,340 | Huntsville, AL (111) | Madison, AL (121) |
-| 4 | Seattle, WA to Phoenix, AZ | 1,115 | Nampa, ID (63) | Elko, NV (122) |
-| 5 | Santa Clarita, CA to Colorado Springs, CO | 820 | St. George, UT (91) | Page, AZ (145) |
+| 1 | Laredo, TX to Greensboro, NC | 1,297 | Jackson, MS (135) | Meridian, MS (149) |
+| 2 | Columbus, GA to Colorado Springs, CO | 1,194 | Fayetteville, AR (142) | Springdale, AR (143) |
+| 3 | San Francisco, CA to Pittsburgh, PA | 2,260 | Greeley, CO (118) | Loveland, CO (120) |
+| 4 | Spokane, WA to Bakersfield, CA | 853 | Sparks, NV (87) | Kuna, ID (92) |
+| 5 | Lubbock, TX to Corpus Christi, TX | 479 | New Braunfels, TX (95) | San Angelo, TX (121) |
 
 ## #141: 2027-05-17
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Buffalo, NY to Salt Lake City, UT | 1,695 | Sioux Falls, SD (106) | Fort Dodge, IA (122) |
-| 2 | San Diego, CA to Sacramento, CA | 473 | Visalia, CA (107) | Delano, CA (127) |
-| 3 | Oklahoma City, OK to Atlanta, GA | 755 | Little Rock, AR (101) | Jacksonville, AR (122) |
-| 4 | Wichita, KS to Houston, TX | 559 | Allen, TX (107) | Sherman, TX (124) |
-| 5 | New York City, NY to Pittsburgh, PA | 315 | Allentown, PA (93) | Lebanon, PA (120) |
+| 1 | Baton Rouge, LA to Des Moines, IA | 783 | Little Rock, AR (112) | North Little Rock, AR (131) |
+| 2 | Kansas City, MO to Little Rock, AR | 326 | Springfield, MO (128) | Nixa, MO (166) |
+| 3 | Boston, MA to Detroit, MI | 612 | Syracuse, NY (115) | Cheektowaga, NY (119) |
+| 4 | Oxnard, CA to New Orleans, LA | 1,723 | Odessa, TX (115) | Roswell, NM (152) |
+| 5 | Charlotte, NC to Washington, DC | 329 | High Point, NC (100) | Lynchburg, VA (136) |
 
 ## #142: 2027-05-18
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Worcester, MA to Greensboro, NC | 605 | Alexandria, VA (104) | Dundalk, MD (120) |
-| 2 | Laredo, TX to Des Moines, IA | 1,029 | Norman, OK (105) | Shawnee, OK (125) |
-| 3 | Memphis, TN to El Paso, TX | 975 | Wichita Falls, TX (120) | Wichita Falls, TX (120) |
-| 4 | Fayetteville, NC to Indianapolis, IN | 515 | Lexington, KY (71) | Bluefield, WV (120) |
-| 5 | Toledo, OH to Reno, NV | 1,894 | Greeley, CO (82) | Scottsbluff, NE (132) |
+| 1 | Baltimore, MD to Boise, ID | 2,052 | Sioux Falls, SD (126) | Sioux City, IA (136) |
+| 2 | Port St. Lucie, FL to San Antonio, TX | 1,112 | Metairie, LA (97) | Kenner, LA (106) |
+| 3 | Jacksonville, FL to Raleigh, NC | 414 | North Charleston, SC (133) | Goose Creek, SC (154) |
+| 4 | Phoenix, AZ to San Francisco, CA | 653 | Visalia, CA (98) | Tulare, CA (105) |
+| 5 | Rochester, NY to Virginia Beach, VA | 444 | Baltimore, MD (102) | Columbia, MD (129) |
 
 ## #143: 2027-05-19
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Detroit, MI to Omaha, NE | 668 | Rockford, IL (113) | DeKalb, IL (125) |
-| 2 | El Paso, TX to New Orleans, LA | 980 | Killeen, TX (116) | Copperas Cove, TX (130) |
-| 3 | Tulsa, OK to Austin, TX | 419 | Lewisville, TX (118) | Flower Mound, TX (122) |
-| 4 | Atlanta, GA to Tampa, FL | 417 | Tallahassee, FL (77) | Valdosta, GA (127) |
-| 5 | Phoenix, AZ to Louisville, KY | 1,505 | Wichita, KS (87) | Arkansas City, KS (121) |
+| 1 | Austin, TX to Riverside, CA | 1,176 | Las Cruces, NM (138) | Socorro, TX (139) |
+| 2 | Winston-Salem, NC to Minneapolis, MN | 917 | Fishers, IN (131) | Hammond, IN (133) |
+| 3 | Jacksonville, FL to Philadelphia, PA | 759 | Fayetteville, NC (129) | Apex, NC (137) |
+| 4 | Cape Coral, FL to Santa Clarita, CA | 2,232 | Abilene, TX (133) | San Angelo, TX (137) |
+| 5 | Fort Wayne, IN to Huntsville, AL | 449 | Louisville, KY (107) | Bowling Green, KY (123) |
 
 ## #144: 2027-05-20
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Las Vegas, NV to New Orleans, LA | 1,509 | Lubbock, TX (113) | Clovis, NM (120) |
-| 2 | Dallas, TX to Omaha, NE | 587 | Broken Arrow, OK (96) | Bartlesville, OK (123) |
-| 3 | Orlando, FL to Minneapolis, MN | 1,310 | Evansville, IN (110) | Bowling Green, KY (123) |
-| 4 | Memphis, TN to San Antonio, TX | 632 | Shreveport, LA (110) | Marshall, TX (134) |
-| 5 | Boston, MA to Toledo, OH | 643 | Syracuse, NY (86) | Ithaca, NY (125) |
+| 1 | San Diego, CA to Memphis, TN | 1,559 | Amarillo, TX (114) | Roswell, NM (122) |
+| 2 | Omaha, NE to Reno, NV | 1,258 | Fort Collins, CO (99) | Loveland, CO (106) |
+| 3 | Winston-Salem, NC to Cape Coral, FL | 667 | Savannah, GA (128) | Hilton Head Island, SC (146) |
+| 4 | Tucson, AZ to Fresno, CA | 593 | Victorville, CA (84) | Hesperia, CA (85) |
+| 5 | Cleveland, OH to Charlotte, NC | 436 | Roanoke, VA (81) | Huntington, WV (101) |
 
 ## #145: 2027-05-21
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Memphis, TN to Jacksonville, FL | 590 | Columbus, GA (108) | Auburn, AL (122) |
-| 2 | Little Rock, AR to Las Vegas, NV | 1,287 | Amarillo, TX (95) | Dumas, TX (127) |
-| 3 | New York City, NY to Fort Worth, TX | 1,399 | Clarksville, TN (107) | Bowling Green, KY (122) |
-| 4 | Virginia Beach, VA to Tallahassee, FL | 651 | Columbia, SC (100) | Sumter, SC (128) |
-| 5 | Baton Rouge, LA to Santa Clarita, CA | 1,614 | Midland, TX (90) | Roswell, NM (127) |
+| 1 | New York City, NY to Orlando, FL | 939 | Wilmington, NC (137) | Jacksonville, NC (145) |
+| 2 | Richmond, VA to Huntsville, AL | 545 | Knoxville, TN (100) | Asheville, NC (126) |
+| 3 | Tallahassee, FL to Los Angeles, CA | 1,991 | Lubbock, TX (123) | Clovis, NM (132) |
+| 4 | Wichita, KS to Detroit, MI | 820 | Peoria, IL (133) | Normal, IL (139) |
+| 5 | San Diego, CA to Sioux Falls, SD | 1,333 | Arvada, CO (109) | Highlands Ranch, CO (110) |
 
 ## #146: 2027-05-22
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Des Moines, IA to Fresno, CA | 1,435 | Boulder, CO (109) | Louisville, CO (121) |
-| 2 | Washington, DC to Madison, WI | 706 | Toledo, OH (105) | Mansfield, OH (124) |
-| 3 | Indianapolis, IN to Tallahassee, FL | 653 | Chattanooga, TN (115) | Cleveland, TN (125) |
-| 4 | Oxnard, CA to Rochester, NY | 2,300 | Lincoln, NE (94) | Grand Island, NE (123) |
-| 5 | Colorado Springs, CO to Pittsburgh, PA | 1,321 | Peoria, IL (94) | Quincy, IL (121) |
+| 1 | Lexington, KY to Columbus, GA | 383 | Chattanooga, TN (114) | Marietta, GA (115) |
+| 2 | Spokane, WA to Albuquerque, NM | 1,031 | West Jordan, UT (121) | Sandy, UT (125) |
+| 3 | Las Vegas, NV to Cleveland, OH | 1,825 | Lincoln, NE (106) | Bellevue, NE (116) |
+| 4 | New Orleans, LA to Salt Lake City, UT | 1,432 | Norman, OK (103) | Lawton, OK (121) |
+| 5 | Memphis, TN to Philadelphia, PA | 879 | Lexington, KY (97) | Kingsport, TN (105) |
 
 ## #147: 2027-05-23
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Toledo, OH to Bakersfield, CA | 1,951 | Centennial, CO (103) | Sterling, CO (123) |
-| 2 | Columbus, OH to Wichita, KS | 787 | St. Louis, MO (105) | O'Fallon, MO (120) |
-| 3 | Detroit, MI to St. Louis, MO | 455 | Carmel, IN (92) | Lafayette, IN (124) |
-| 4 | New York City, NY to Huntsville, AL | 801 | Roanoke, VA (100) | Radford, VA (120) |
-| 5 | Cincinnati, OH to Washington, DC | 402 | Columbus, OH (50) | Parkersburg, WV (122) |
+| 1 | Dallas, TX to Lincoln, NE | 554 | Broken Arrow, OK (102) | Edmond, OK (109) |
+| 2 | Spokane, WA to Houston, TX | 1,704 | Centennial, CO (139) | Highlands Ranch, CO (143) |
+| 3 | Omaha, NE to Fort Wayne, IN | 562 | Davenport, IA (140) | Moline, IL (157) |
+| 4 | Reno, NV to El Paso, TX | 919 | St. George, UT (113) | Flagstaff, AZ (135) |
+| 5 | Tulsa, OK to Baton Rouge, LA | 482 | Shreveport, LA (104) | Bossier City, LA (119) |
 
 ## #148: 2027-05-24
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Jacksonville, FL to Huntsville, AL | 418 | Macon, GA (103) | Perry, GA (132) |
-| 2 | Phoenix, AZ to Port St. Lucie, FL | 1,930 | Waco, TX (112) | Huntsville, TX (122) |
-| 3 | Modesto, CA to Lincoln, NE | 1,316 | Provo, UT (93) | Fruita, CO (126) |
-| 4 | Orlando, FL to Indianapolis, IN | 822 | Athens, GA (118) | Gainesville, GA (128) |
-| 5 | Fort Wayne, IN to Greensboro, NC | 453 | Dayton, OH (76) | Huntington, WV (126) |
+| 1 | Winston-Salem, NC to Baton Rouge, LA | 743 | South Fulton, GA (125) | Hoover, AL (133) |
+| 2 | Miami, FL to Stockton, CA | 2,531 | Wichita Falls, TX (137) | Euless, TX (138) |
+| 3 | Salt Lake City, UT to Los Angeles, CA | 580 | Sunrise Manor, NV (92) | Whitney, NV (106) |
+| 4 | Huntsville, AL to Cincinnati, OH | 325 | Murfreesboro, TN (97) | Bowling Green, KY (106) |
+| 5 | Nashville, TN to Buffalo, NY | 626 | Dayton, OH (106) | Canton, OH (112) |
 
 ## #149: 2027-05-25
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Tallahassee, FL to Lexington, KY | 522 | Sandy Springs, GA (120) | Sandy Springs, GA (120) |
-| 2 | New York City, NY to Augusta, GA | 665 | Richmond, VA (108) | Tuckahoe, VA (123) |
-| 3 | Rochester, NY to Lubbock, TX | 1,463 | Springfield, IL (112) | O'Fallon, MO (122) |
-| 4 | Charlotte, NC to Houston, TX | 925 | Tuscaloosa, AL (114) | Meridian, MS (129) |
-| 5 | Milwaukee, WI to Reno, NV | 1,664 | Fort Collins, CO (77) | Scottsbluff, NE (131) |
+| 1 | Cleveland, OH to Wichita, KS | 872 | Springfield, IL (141) | Decatur, IL (144) |
+| 2 | Worcester, MA to Tucson, AZ | 2,239 | Columbia, MO (138) | Blue Springs, MO (143) |
+| 3 | Little Rock, AR to Chicago, IL | 551 | St. Louis, MO (120) | St. Charles, MO (132) |
+| 4 | Spokane, WA to St. Louis, MO | 1,498 | Billings, MT (73) | Rapid City, SD (148) |
+| 5 | Tulsa, OK to Colorado Springs, CO | 518 | Wichita, KS (55) | Edmond, OK (57) |
 
 ## #150: 2027-05-26
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Jacksonville, FL to Fort Wayne, IN | 771 | Knoxville, TN (107) | Morristown, TN (129) |
-| 2 | Greensboro, NC to New Orleans, LA | 730 | South Fulton, GA (116) | Newnan, GA (127) |
-| 3 | Orlando, FL to Phoenix, AZ | 1,843 | Tyler, TX (113) | DeSoto, TX (120) |
-| 4 | Nashville, TN to Lincoln, NE | 623 | Columbia, MO (113) | Jefferson City, MO (124) |
-| 5 | Miami, FL to Lexington, KY | 880 | Savannah, GA (92) | Statesboro, GA (121) |
+| 1 | Winston-Salem, NC to Houston, TX | 978 | Tuscaloosa, AL (139) | Vestavia Hills, AL (147) |
+| 2 | Cape Coral, FL to Pittsburgh, PA | 965 | Columbia, SC (134) | Sumter, SC (146) |
+| 3 | Portland, OR to Philadelphia, PA | 2,406 | Fargo, ND (103) | Bloomington, MN (112) |
+| 4 | Baltimore, MD to Cincinnati, OH | 423 | Pittsburgh, PA (64) | Frederick, MD (73) |
+| 5 | Tulsa, OK to Charlotte, NC | 852 | Clarksville, TN (110) | Franklin, TN (130) |
 
 ## #151: 2027-05-27
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Corpus Christi, TX to Tallahassee, FL | 812 | Metairie, LA (103) | Harvey, LA (121) |
-| 2 | Detroit, MI to Washington, DC | 394 | Pittsburgh, PA (108) | Boardman, OH (122) |
-| 3 | Riverside, CA to Wichita, KS | 1,151 | Rio Rancho, NM (90) | Gallup, NM (122) |
-| 4 | Fayetteville, NC to Salt Lake City, UT | 1,831 | Lee's Summit, MO (121) | Independence, MO (120) |
-| 5 | Chicago, IL to Phoenix, AZ | 1,450 | Pueblo, CO (70) | Dodge City, KS (123) |
+| 1 | Rochester, NY to Worcester, MA | 301 | Albany, NY (129) | Schenectady, NY (139) |
+| 2 | Oxnard, CA to Miami, FL | 2,389 | Georgetown, TX (133) | San Angelo, TX (135) |
+| 3 | Fresno, CA to Seattle, WA | 762 | Bend, OR (107) | Redmond, OR (115) |
+| 4 | Fayetteville, NC to Fort Worth, TX | 1,068 | Huntsville, AL (112) | Madison, AL (135) |
+| 5 | Denver, CO to San Jose, CA | 927 | Provo, UT (88) | Orem, UT (89) |
 
 ## #152: 2027-05-28
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Bakersfield, CA to Port St. Lucie, FL | 2,334 | Abilene, TX (114) | Burleson, TX (121) |
-| 2 | Boise, ID to San Francisco, CA | 518 | Sparks, NV (91) | Janesville, CA (128) |
-| 3 | Houston, TX to New Orleans, LA | 317 | Lafayette, LA (102) | Youngsville, LA (122) |
-| 4 | Virginia Beach, VA to Lincoln, NE | 1,144 | Fishers, IN (110) | Bloomington, IN (121) |
-| 5 | Laredo, TX to Fresno, CA | 1,343 | Las Cruces, NM (93) | Deming, NM (129) |
+| 1 | Rochester, NY to Louisville, KY | 544 | Akron, OH (128) | Parma, OH (131) |
+| 2 | Jacksonville, FL to Columbus, OH | 670 | Augusta, GA (100) | Asheville, NC (140) |
+| 3 | New Orleans, LA to Sacramento, CA | 1,880 | Rio Rancho, NM (129) | Santa Fe, NM (142) |
+| 4 | Chicago, IL to Port St. Lucie, FL | 1,087 | Athens, GA (135) | Gainesville, GA (155) |
+| 5 | Salt Lake City, UT to Fort Worth, TX | 977 | Pueblo, CO (110) | Pueblo West, CO (125) |
 
 ## #153: 2027-05-29
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Winston-Salem, NC to Little Rock, AR | 684 | Murfreesboro, TN (113) | Spring Hill, TN (121) |
-| 2 | Baltimore, MD to Oxnard, CA | 2,361 | Topeka, KS (103) | Salina, KS (126) |
-| 3 | Cape Coral, FL to Oklahoma City, OK | 1,106 | Mobile, AL (105) | Hattiesburg, MS (129) |
-| 4 | Lubbock, TX to Columbus, OH | 1,130 | Springfield, MO (115) | Nixa, MO (133) |
-| 5 | Phoenix, AZ to Los Angeles, CA | 357 | Menifee, CA (76) | Blythe, CA (131) |
+| 1 | Sacramento, CA to Laredo, TX | 1,480 | Tempe, AZ (103) | Queen Creek, AZ (116) |
+| 2 | Port St. Lucie, FL to Dallas, TX | 1,053 | Mobile, AL (125) | Gulfport, MS (145) |
+| 3 | Cape Coral, FL to Cincinnati, OH | 881 | Macon, GA (128) | Warner Robins, GA (137) |
+| 4 | New Orleans, LA to Augusta, GA | 534 | Montgomery, AL (110) | Auburn, AL (120) |
+| 5 | Fresno, CA to Worcester, MA | 2,552 | Des Moines, IA (107) | Sioux City, IA (144) |
 
 ## #154: 2027-05-30
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | San Antonio, TX to Pittsburgh, PA | 1,291 | Memphis, TN (104) | Bartlett, TN (127) |
-| 2 | Philadelphia, PA to Salt Lake City, UT | 1,920 | Des Moines, IA (113) | Ankeny, IA (124) |
-| 3 | Madison, WI to Omaha, NE | 358 | Cedar Rapids, IA (95) | Waterloo, IA (120) |
-| 4 | Cincinnati, OH to Sioux Falls, SD | 702 | Davenport, IA (121) | Davenport, IA (121) |
-| 5 | Modesto, CA to Las Vegas, NV | 339 | Clovis, CA (79) | Bishop, CA (135) |
+| 1 | Fayetteville, NC to Omaha, NE | 1,019 | Evansville, IN (127) | Owensboro, KY (137) |
+| 2 | Las Vegas, NV to Richmond, VA | 2,071 | Topeka, KS (130) | Lawrence, KS (135) |
+| 3 | Winston-Salem, NC to Philadelphia, PA | 384 | Alexandria, VA (115) | Silver Spring, MD (119) |
+| 4 | Tallahassee, FL to Washington, DC | 714 | Concord, NC (133) | Rock Hill, SC (146) |
+| 5 | Fresno, CA to Phoenix, AZ | 491 | Enterprise, NV (82) | Apple Valley, CA (86) |
 
 ## #155: 2027-05-31
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Augusta, GA to San Antonio, TX | 1,012 | Jackson, MS (109) | Pearl, MS (125) |
-| 2 | Baltimore, MD to Tallahassee, FL | 750 | Concord, NC (116) | Rock Hill, SC (122) |
-| 3 | Lexington, KY to Baton Rouge, LA | 647 | Huntsville, AL (88) | Florence, AL (125) |
-| 4 | Milwaukee, WI to Portland, OR | 1,715 | Billings, MT (96) | Miles City, MT (131) |
-| 5 | Boston, MA to Fort Wayne, IN | 729 | Amherst, NY (83) | Jamestown, NY (123) |
+| 1 | Des Moines, IA to Greensboro, NC | 835 | Carmel, IN (110) | Champaign, IL (114) |
+| 2 | Cleveland, OH to Albuquerque, NM | 1,418 | Lee's Summit, MO (141) | Lawrence, KS (143) |
+| 3 | Sacramento, CA to Kansas City, MO | 1,444 | Boulder, CO (113) | Broomfield, CO (116) |
+| 4 | Stockton, CA to Boise, ID | 473 | Sparks, NV (107) | Fernley, NV (129) |
+| 5 | Reno, NV to Fort Wayne, IN | 1,818 | Greeley, CO (110) | Loveland, CO (112) |
 
 ## #156: 2027-06-01
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Richmond, VA to Spokane, WA | 2,122 | Sioux Falls, SD (101) | Mankato, MN (122) |
-| 2 | Wichita, KS to Memphis, TN | 442 | Fayetteville, AR (101) | Bella Vista, AR (125) |
-| 3 | Fayetteville, NC to Jacksonville, FL | 364 | North Charleston, SC (115) | Goose Creek, SC (125) |
-| 4 | Tampa, FL to St. Louis, MO | 862 | Birmingham, AL (107) | Vestavia Hills, AL (122) |
-| 5 | Tulsa, OK to Columbus, GA | 677 | Little Rock, AR (89) | Oxford, MS (126) |
+| 1 | Miami, FL to Colorado Springs, CO | 1,689 | Jackson, MS (126) | Monroe, LA (149) |
+| 2 | Kansas City, MO to Memphis, TN | 370 | Springfield, MO (102) | Nixa, MO (121) |
+| 3 | Fort Worth, TX to Louisville, KY | 753 | Little Rock, AR (111) | Jonesboro, AR (136) |
+| 4 | Milwaukee, WI to Omaha, NE | 429 | Cedar Rapids, IA (131) | Waterloo, IA (139) |
+| 5 | Indianapolis, IN to Dallas, TX | 764 | Fayetteville, AR (87) | Fort Smith, AR (90) |
 
 ## #157: 2027-06-02
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Laredo, TX to Omaha, NE | 971 | Wichita Falls, TX (113) | Yukon, OK (123) |
-| 2 | Fort Wayne, IN to Columbus, GA | 599 | Lexington, KY (87) | Danville, KY (125) |
-| 3 | Louisville, KY to El Paso, TX | 1,253 | Norman, OK (116) | Moore, OK (122) |
-| 4 | Portland, OR to Memphis, TN | 1,846 | Greeley, CO (107) | Cheyenne, WY (124) |
-| 5 | Salt Lake City, UT to Tucson, AZ | 592 | Scottsdale, AZ (51) | Tuba City, AZ (142) |
+| 1 | Santa Clarita, CA to Baton Rouge, LA | 1,614 | Odessa, TX (105) | Roswell, NM (156) |
+| 2 | Omaha, NE to Boston, MA | 1,279 | Dearborn, MI (141) | Livonia, MI (144) |
+| 3 | Tucson, AZ to Dallas, TX | 823 | Midland, TX (100) | Roswell, NM (131) |
+| 4 | Columbus, GA to Kansas City, MO | 706 | Memphis, TN (87) | Jonesboro, AR (123) |
+| 5 | Boise, ID to Milwaukee, WI | 1,416 | Sioux Falls, SD (74) | Rapid City, SD (143) |
 
 ## #158: 2027-06-03
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Boston, MA to Cape Coral, FL | 1,253 | Wilmington, NC (111) | Jacksonville, NC (122) |
-| 2 | Buffalo, NY to Orlando, FL | 1,001 | High Point, NC (119) | Kannapolis, NC (123) |
-| 3 | Oxnard, CA to Virginia Beach, VA | 2,416 | Wichita, KS (108) | Hutchinson, KS (126) |
-| 4 | Kansas City, MO to San Antonio, TX | 705 | Denton, TX (104) | Sherman, TX (121) |
-| 5 | Tucson, AZ to San Francisco, CA | 754 | Victorville, CA (93) | Ridgecrest, CA (120) |
+| 1 | Greensboro, NC to Salt Lake City, UT | 1,758 | Independence, MO (135) | Lawrence, KS (138) |
+| 2 | Miami, FL to Atlanta, GA | 606 | Gainesville, FL (135) | Ocala, FL (143) |
+| 3 | Dallas, TX to New Orleans, LA | 443 | Tyler, TX (91) | Longview, TX (98) |
+| 4 | Cleveland, OH to Omaha, NE | 738 | Joliet, IL (132) | Cicero, IL (136) |
+| 5 | Phoenix, AZ to Corpus Christi, TX | 955 | Las Cruces, NM (93) | Socorro, TX (132) |
 
 ## #159: 2027-06-04
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Boise, ID to Phoenix, AZ | 737 | St. George, UT (100) | Enoch, UT (123) |
-| 2 | Lexington, KY to Laredo, TX | 1,132 | Shreveport, LA (104) | Monroe, LA (120) |
-| 3 | Kansas City, MO to Greensboro, NC | 835 | Evansville, IN (118) | Owensboro, KY (127) |
-| 4 | Seattle, WA to Boston, MA | 2,486 | Fargo, ND (101) | Grand Forks, ND (123) |
-| 5 | Miami, FL to Little Rock, AR | 950 | Tallahassee, FL (84) | Panama City, FL (130) |
+| 1 | El Paso, TX to Lincoln, NE | 829 | Amarillo, TX (103) | Clovis, NM (109) |
+| 2 | Fayetteville, NC to Cleveland, OH | 471 | Roanoke, VA (123) | Blacksburg, VA (125) |
+| 3 | Augusta, GA to Philadelphia, PA | 585 | High Point, NC (115) | Lynchburg, VA (120) |
+| 4 | Lubbock, TX to Boston, MA | 1,772 | Fishers, IN (128) | Bloomington, IN (144) |
+| 5 | Oxnard, CA to Laredo, TX | 1,252 | Tucson, AZ (91) | Casa Grande, AZ (98) |
 
 ## #160: 2027-06-05
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Sioux Falls, SD to Baltimore, MD | 1,080 | South Bend, IN (121) | South Bend, IN (121) |
-| 2 | New Orleans, LA to Fayetteville, NC | 741 | Columbus, GA (114) | Phenix City, AL (130) |
-| 3 | Oklahoma City, OK to Raleigh, NC | 1,059 | Clarksville, TN (106) | Brentwood, TN (121) |
-| 4 | Virginia Beach, VA to San Diego, CA | 2,337 | Broken Arrow, OK (111) | Enid, OK (126) |
-| 5 | Fort Worth, TX to Colorado Springs, CO | 595 | Amarillo, TX (81) | Pampa, TX (135) |
+| 1 | Orlando, FL to Washington, DC | 758 | North Charleston, SC (125) | Mount Pleasant, SC (131) |
+| 2 | Louisville, KY to Tampa, FL | 737 | Sandy Springs, GA (133) | Warner Robins, GA (140) |
+| 3 | Cape Coral, FL to Tucson, AZ | 1,782 | Conroe, TX (139) | The Woodlands, TX (143) |
+| 4 | Albuquerque, NM to Baton Rouge, LA | 953 | Abilene, TX (114) | Mansfield, TX (129) |
+| 5 | Oxnard, CA to Boise, ID | 670 | Visalia, CA (70) | Tulare, CA (74) |
 
 ## #161: 2027-06-06
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | El Paso, TX to Oklahoma City, OK | 576 | Lubbock, TX (111) | Plainview, TX (127) |
-| 2 | New York City, NY to Madison, WI | 807 | Warren, MI (107) | Mentor, OH (120) |
-| 3 | Buffalo, NY to Bakersfield, CA | 2,191 | Lincoln, NE (89) | Grand Island, NE (121) |
-| 4 | Tucson, AZ to Dallas, TX | 823 | Midland, TX (86) | Hobbs, NM (126) |
-| 5 | Los Angeles, CA to Sioux Falls, SD | 1,326 | Boulder, CO (91) | Grand Junction, CO (124) |
+| 1 | Boston, MA to Madison, WI | 931 | Amherst, NY (130) | Cheektowaga, NY (137) |
+| 2 | Cape Coral, FL to Greensboro, NC | 669 | Savannah, GA (125) | Hilton Head Island, SC (148) |
+| 3 | San Jose, CA to New York City, NY | 2,549 | Lincoln, NE (108) | Sioux City, IA (128) |
+| 4 | Columbus, OH to Tallahassee, FL | 662 | Knoxville, TN (121) | Johns Creek, GA (123) |
+| 5 | Nashville, TN to Pittsburgh, PA | 472 | Lexington, KY (108) | Huntington, WV (132) |
 
 ## #162: 2027-06-07
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | St. Louis, MO to Worcester, MA | 997 | Akron, OH (112) | Canton, OH (125) |
-| 2 | Lexington, KY to Modesto, CA | 1,981 | Centennial, CO (109) | Columbine, CO (120) |
-| 3 | New Orleans, LA to Augusta, GA | 534 | Montgomery, AL (97) | Troy, AL (137) |
-| 4 | Spokane, WA to San Francisco, CA | 728 | Bend, OR (72) | Burns, OR (127) |
-| 5 | Fayetteville, NC to Toledo, OH | 522 | Roanoke, VA (93) | Charleston, WV (120) |
+| 1 | Sioux Falls, SD to Winston-Salem, NC | 1,012 | Peoria, IL (126) | Champaign, IL (146) |
+| 2 | Austin, TX to Lincoln, NE | 730 | Norman, OK (136) | Edmond, OK (143) |
+| 3 | Omaha, NE to Philadelphia, PA | 1,091 | South Bend, IN (129) | Kokomo, IN (138) |
+| 4 | New Orleans, LA to Tulsa, OK | 548 | Shreveport, LA (94) | Bossier City, LA (108) |
+| 5 | Raleigh, NC to Oxnard, CA | 2,281 | Broken Arrow, OK (109) | Edmond, OK (121) |
 
 ## #163: 2027-06-08
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Charlotte, NC to Chicago, IL | 587 | Cincinnati, OH (106) | Covington, KY (125) |
-| 2 | Omaha, NE to Washington, DC | 1,011 | Carmel, IN (115) | Lafayette, IN (123) |
-| 3 | Des Moines, IA to Nashville, TN | 525 | St. Louis, MO (107) | Florissant, MO (124) |
-| 4 | Cape Coral, FL to Detroit, MI | 1,091 | Augusta, GA (105) | Greenville, SC (123) |
-| 5 | Seattle, WA to Austin, TX | 1,770 | Provo, UT (86) | Grand Junction, CO (121) |
+| 1 | Wichita, KS to Minneapolis, MN | 546 | Omaha, NE (107) | Bellevue, NE (145) |
+| 2 | Austin, TX to Orlando, FL | 991 | Metairie, LA (131) | Kenner, LA (143) |
+| 3 | Tampa, FL to Fresno, CA | 2,246 | Wichita Falls, TX (131) | Clovis, NM (133) |
+| 4 | Santa Clarita, CA to Omaha, NE | 1,317 | Centennial, CO (104) | Highlands Ranch, CO (107) |
+| 5 | Las Vegas, NV to Colorado Springs, CO | 594 | St. George, UT (71) | Grand Junction, CO (84) |
 
 ## #164: 2027-06-09
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Madison, WI to Fayetteville, NC | 790 | Dayton, OH (113) | Hamilton, OH (121) |
-| 2 | Raleigh, NC to Little Rock, AR | 773 | Chattanooga, TN (109) | Cleveland, TN (121) |
-| 3 | Tulsa, OK to Portland, OR | 1,528 | Fort Collins, CO (88) | Rock Springs, WY (131) |
-| 4 | Lincoln, NE to Philadelphia, PA | 1,131 | Fort Wayne, IN (109) | Kokomo, IN (122) |
-| 5 | Huntsville, AL to Baton Rouge, LA | 399 | Tuscaloosa, AL (86) | Meridian, MS (124) |
+| 1 | Laredo, TX to Colorado Springs, CO | 840 | Lubbock, TX (123) | Clovis, NM (127) |
+| 2 | San Antonio, TX to Baltimore, MD | 1,417 | Murfreesboro, TN (115) | Franklin, TN (128) |
+| 3 | Memphis, TN to Port St. Lucie, FL | 789 | Tallahassee, FL (117) | Dothan, AL (146) |
+| 4 | Denver, CO to Virginia Beach, VA | 1,579 | Springfield, IL (131) | O'Fallon, MO (139) |
+| 5 | St. Louis, MO to Albuquerque, NM | 941 | Wichita, KS (105) | Enid, OK (126) |
 
 ## #165: 2027-06-10
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Little Rock, AR to Minneapolis, MN | 709 | Columbia, MO (108) | Kirksville, MO (136) |
-| 2 | Columbus, GA to Charlotte, NC | 305 | Athens, GA (109) | Centerville, SC (121) |
-| 3 | Madison, WI to Pittsburgh, PA | 517 | Toledo, OH (103) | Jackson, MI (121) |
-| 4 | Denver, CO to Richmond, VA | 1,487 | Springfield, IL (111) | Quincy, IL (125) |
-| 5 | Cleveland, OH to Salt Lake City, UT | 1,564 | Omaha, NE (92) | Sioux City, IA (120) |
+| 1 | Fort Worth, TX to Augusta, GA | 889 | Tuscaloosa, AL (113) | Tupelo, MS (125) |
+| 2 | Seattle, WA to Rochester, NY | 2,161 | Fargo, ND (123) | Bismarck, ND (129) |
+| 3 | Fayetteville, NC to Atlanta, GA | 327 | Columbia, SC (106) | Greenville, SC (112) |
+| 4 | Worcester, MA to Louisville, KY | 785 | Pittsburgh, PA (115) | Altoona, PA (155) |
+| 5 | Sioux Falls, SD to Tampa, FL | 1,338 | Clarksville, TN (96) | Franklin, TN (103) |
 
 ## #166: 2027-06-11
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Tampa, FL to Dallas, TX | 917 | Metairie, LA (100) | Gulfport, MS (123) |
-| 2 | Oklahoma City, OK to Los Angeles, CA | 1,179 | Rio Rancho, NM (113) | South Valley, NM (120) |
-| 3 | Columbus, OH to Oxnard, CA | 2,019 | Pueblo, CO (103) | Garden City, KS (125) |
-| 4 | Greensboro, NC to Memphis, TN | 579 | Knoxville, TN (105) | Oak Ridge, TN (124) |
-| 5 | Buffalo, NY to Charlotte, NC | 540 | Pittsburgh, PA (86) | Morgantown, WV (127) |
+| 1 | Lubbock, TX to Toledo, OH | 1,143 | Columbia, MO (122) | Joplin, MO (138) |
+| 2 | Cincinnati, OH to Tulsa, OK | 660 | St. Louis, MO (98) | St. Charles, MO (106) |
+| 3 | Augusta, GA to Nashville, TN | 330 | Chattanooga, TN (111) | Alpharetta, GA (112) |
+| 4 | Phoenix, AZ to Bakersfield, CA | 418 | Victorville, CA (95) | Hesperia, CA (97) |
+| 5 | Seattle, WA to Louisville, KY | 1,939 | Billings, MT (83) | Rapid City, SD (144) |
 
 ## #167: 2027-06-12
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Modesto, CA to Corpus Christi, TX | 1,525 | Las Cruces, NM (105) | Deming, NM (125) |
-| 2 | Sioux Falls, SD to San Jose, CA | 1,385 | West Jordan, UT (107) | South Salt Lake, UT (120) |
-| 3 | Charlotte, NC to Cape Coral, FL | 602 | Savannah, GA (100) | Lakeside, FL (121) |
-| 4 | Wichita, KS to Buffalo, NY | 1,034 | Peoria, IL (112) | Bloomington, IL (122) |
-| 5 | Louisville, KY to Raleigh, NC | 429 | Winston-Salem, NC (73) | Bristol, VA (122) |
+| 1 | Richmond, VA to Worcester, MA | 442 | Edison, NJ (132) | Trenton, NJ (141) |
+| 2 | Miami, FL to Indianapolis, IN | 1,027 | Athens, GA (126) | Warner Robins, GA (133) |
+| 3 | Wichita, KS to Oxnard, CA | 1,242 | Rio Rancho, NM (90) | Santa Fe, NM (98) |
+| 4 | Bakersfield, CA to Cincinnati, OH | 1,904 | Pueblo, CO (125) | Security-Widefield, CO (140) |
+| 5 | Stockton, CA to Denver, CO | 885 | Provo, UT (99) | Eagle Mountain, UT (106) |
 
 ## #168: 2027-06-13
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Colorado Springs, CO to Louisville, KY | 1,029 | Topeka, KS (118) | Lawrence, KS (122) |
-| 2 | Dallas, TX to Madison, WI | 817 | Springfield, MO (106) | Sedalia, MO (128) |
-| 3 | Reno, NV to Santa Clarita, CA | 362 | Visalia, CA (106) | Reedley, CA (124) |
-| 4 | Bakersfield, CA to Cape Coral, FL | 2,265 | Abilene, TX (119) | Big Spring, TX (123) |
-| 5 | Toledo, OH to Winston-Salem, NC | 424 | Columbus, OH (73) | Charleston, WV (122) |
+| 1 | Corpus Christi, TX to Huntsville, AL | 797 | Beaumont, TX (102) | Lake Charles, LA (121) |
+| 2 | Fort Worth, TX to Greensboro, NC | 1,024 | Huntsville, AL (104) | Jackson, TN (124) |
+| 3 | Port St. Lucie, FL to Raleigh, NC | 594 | Charleston, SC (104) | Mount Pleasant, SC (113) |
+| 4 | Boise, ID to Richmond, VA | 2,056 | Des Moines, IA (115) | Sioux City, IA (146) |
+| 5 | Augusta, GA to Toledo, OH | 573 | Dayton, OH (70) | Asheville, NC (97) |
 
 ## #169: 2027-06-14
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Winston-Salem, NC to Worcester, MA | 621 | Alexandria, VA (109) | Glen Burnie, MD (123) |
-| 2 | Boston, MA to Phoenix, AZ | 2,295 | Independence, MO (113) | Quincy, IL (125) |
-| 3 | San Diego, CA to San Francisco, CA | 458 | Ventura, CA (98) | Wasco, CA (120) |
-| 4 | Seattle, WA to Bakersfield, CA | 862 | Sparks, NV (89) | Susanville, CA (126) |
-| 5 | Louisville, KY to Houston, TX | 803 | Memphis, TN (91) | Greenville, MS (125) |
+| 1 | Port St. Lucie, FL to Worcester, MA | 1,141 | Wilmington, NC (113) | Greenville, NC (117) |
+| 2 | Los Angeles, CA to Sacramento, CA | 361 | Clovis, CA (125) | Tulare, CA (139) |
+| 3 | Augusta, GA to Boise, ID | 1,961 | Topeka, KS (124) | Manhattan, KS (147) |
+| 4 | Baton Rouge, LA to Tampa, FL | 554 | Mobile, AL (73) | Gulfport, MS (86) |
+| 5 | Albuquerque, NM to Bakersfield, CA | 698 | Spring Valley, NV (84) | Flagstaff, AZ (135) |
 
 ## #170: 2027-06-15
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Riverside, CA to Port St. Lucie, FL | 2,238 | Waco, TX (114) | Copperas Cove, TX (121) |
-| 2 | Fort Worth, TX to Laredo, TX | 384 | New Braunfels, TX (106) | Timberwood Park, TX (127) |
-| 3 | Nashville, TN to Fort Wayne, IN | 355 | Louisville, KY (97) | Columbus, IN (120) |
-| 4 | Winston-Salem, NC to Corpus Christi, TX | 1,155 | Jackson, MS (109) | Meridian, MS (130) |
-| 5 | New York City, NY to Detroit, MI | 481 | Allentown, PA (62) | Olean, NY (125) |
+| 1 | Tulsa, OK to Baltimore, MD | 1,079 | Evansville, IN (134) | Owensboro, KY (148) |
+| 2 | Boise, ID to San Francisco, CA | 518 | Sparks, NV (106) | Fernley, NV (117) |
+| 3 | Milwaukee, WI to Stockton, CA | 1,777 | Fort Collins, CO (111) | Loveland, CO (117) |
+| 4 | Lincoln, NE to Salt Lake City, UT | 796 | Greeley, CO (125) | Loveland, CO (127) |
+| 5 | Los Angeles, CA to Albuquerque, NM | 663 | Surprise, AZ (90) | Flagstaff, AZ (131) |
 
 ## #171: 2027-06-16
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Portland, OR to Washington, DC | 2,348 | Sioux Falls, SD (102) | Aberdeen, SD (121) |
-| 2 | Port St. Lucie, FL to Atlanta, GA | 507 | Gainesville, FL (100) | Lakeside, FL (124) |
-| 3 | Spokane, WA to Lincoln, NE | 1,127 | Billings, MT (98) | Gillette, WY (127) |
-| 4 | Little Rock, AR to Richmond, VA | 849 | Murfreesboro, TN (102) | Cookeville, TN (128) |
-| 5 | San Antonio, TX to Lexington, KY | 998 | Little Rock, AR (94) | Pine Bluff, AR (126) |
+| 1 | Wichita, KS to Huntsville, AL | 633 | Springfield, MO (102) | Jonesboro, AR (130) |
+| 2 | Reno, NV to Kansas City, MO | 1,345 | Boulder, CO (128) | Broomfield, CO (131) |
+| 3 | Fort Worth, TX to Jacksonville, FL | 936 | Jackson, MS (124) | Hattiesburg, MS (150) |
+| 4 | Indianapolis, IN to Modesto, CA | 1,872 | Westminster, CO (136) | Highlands Ranch, CO (137) |
+| 5 | Oklahoma City, OK to Memphis, TN | 422 | Fayetteville, AR (108) | Fort Smith, AR (140) |
 
 ## #172: 2027-06-17
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | San Antonio, TX to Wichita, KS | 575 | Wichita Falls, TX (107) | Duncan, OK (122) |
-| 2 | Baton Rouge, LA to Spokane, WA | 1,827 | Greeley, CO (106) | Sterling, CO (134) |
-| 3 | Little Rock, AR to Augusta, GA | 596 | Huntsville, AL (98) | Albertville, AL (127) |
-| 4 | Huntsville, AL to Cleveland, OH | 538 | Lexington, KY (110) | Georgetown, KY (126) |
-| 5 | Los Angeles, CA to Salt Lake City, UT | 580 | Sunrise Manor, NV (81) | Alamo, NV (150) |
+| 1 | Lincoln, NE to Richmond, VA | 1,051 | Carmel, IN (132) | Bloomington, IN (141) |
+| 2 | Tallahassee, FL to Fayetteville, NC | 447 | Augusta, GA (100) | Summerville, SC (106) |
+| 3 | Virginia Beach, VA to Portland, OR | 2,464 | Sioux Falls, SD (128) | Sioux City, IA (132) |
+| 4 | Corpus Christi, TX to El Paso, TX | 610 | Odessa, TX (60) | Schertz, TX (62) |
+| 5 | Boston, MA to Toledo, OH | 643 | Syracuse, NY (99) | Scranton, PA (101) |
 
 ## #173: 2027-06-18
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Reno, NV to Jacksonville, FL | 2,235 | Norman, OK (101) | Yukon, OK (120) |
-| 2 | Madison, WI to Corpus Christi, TX | 1,146 | Fayetteville, AR (114) | Russellville, AR (124) |
-| 3 | Philadelphia, PA to Greensboro, NC | 368 | Richmond, VA (101) | Fredericksburg, VA (130) |
-| 4 | Milwaukee, WI to Rochester, NY | 519 | Sterling Heights, MI (98) | Port Huron, MI (128) |
-| 5 | Oklahoma City, OK to Omaha, NE | 409 | Wichita, KS (94) | Junction City, KS (124) |
+| 1 | Toledo, OH to Austin, TX | 1,115 | Little Rock, AR (108) | Jonesboro, AR (139) |
+| 2 | Pittsburgh, PA to Boston, MA | 482 | Allentown, PA (97) | Danbury, CT (99) |
+| 3 | Reno, NV to Corpus Christi, TX | 1,516 | Las Cruces, NM (104) | Roswell, NM (106) |
+| 4 | Winston-Salem, NC to Worcester, MA | 621 | Alexandria, VA (125) | Columbia, MD (135) |
+| 5 | Spokane, WA to Tucson, AZ | 1,120 | West Jordan, UT (89) | Lehi, UT (91) |
 
 ## #174: 2027-06-19
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Albuquerque, NM to Corpus Christi, TX | 742 | Odessa, TX (117) | West Odessa, TX (130) |
-| 2 | Boston, MA to Omaha, NE | 1,279 | Dearborn, MI (120) | Dearborn, MI (120) |
-| 3 | Milwaukee, WI to Philadelphia, PA | 692 | Cleveland, OH (107) | Lakewood, OH (124) |
-| 4 | Washington, DC to Oklahoma City, OK | 1,149 | Evansville, IN (117) | Owensboro, KY (126) |
-| 5 | Seattle, WA to Pittsburgh, PA | 2,133 | Fargo, ND (88) | Aberdeen, SD (128) |
+| 1 | Augusta, GA to Oklahoma City, OK | 895 | Memphis, TN (103) | Jonesboro, AR (106) |
+| 2 | Orlando, FL to Sacramento, CA | 2,391 | Amarillo, TX (123) | Lawton, OK (134) |
+| 3 | Port St. Lucie, FL to Buffalo, NY | 1,081 | High Point, NC (132) | Burlington, NC (143) |
+| 4 | Fort Wayne, IN to Rochester, NY | 409 | Dearborn, MI (98) | Erie, PA (114) |
+| 5 | Detroit, MI to Greensboro, NC | 466 | Roanoke, VA (80) | Canton, OH (98) |
 
 ## #175: 2027-06-20
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Toledo, OH to Denver, CO | 1,127 | Des Moines, IA (109) | Urbandale, IA (123) |
-| 2 | Boise, ID to Tucson, AZ | 838 | St. George, UT (109) | Cedar City, UT (128) |
-| 3 | Atlanta, GA to Oxnard, CA | 1,984 | Amarillo, TX (115) | Pampa, TX (135) |
-| 4 | Sioux Falls, SD to Houston, TX | 955 | Broken Arrow, OK (116) | Owasso, OK (128) |
-| 5 | Columbus, GA to Cape Coral, FL | 447 | Tallahassee, FL (91) | Perry, FL (138) |
+| 1 | Cleveland, OH to Minneapolis, MN | 629 | Grand Rapids, MI (111) | Racine, WI (119) |
+| 2 | Miami, FL to Bakersfield, CA | 2,386 | Abilene, TX (135) | Burleson, TX (141) |
+| 3 | New York City, NY to Fort Wayne, IN | 581 | Akron, OH (103) | Parma, OH (108) |
+| 4 | Orlando, FL to Atlanta, GA | 402 | Gainesville, FL (93) | Warner Robins, GA (101) |
+| 5 | Riverside, CA to Spokane, WA | 947 | Nampa, ID (84) | Caldwell, ID (89) |
 
 ## #176: 2027-06-21
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | St. Louis, MO to Laredo, TX | 937 | Tyler, TX (113) | Paris, TX (123) |
-| 2 | Indianapolis, IN to Sioux Falls, SD | 604 | Cedar Rapids, IA (117) | Iowa City, IA (122) |
-| 3 | Cape Coral, FL to Philadelphia, PA | 1,004 | Wilmington, NC (108) | Myrtle Beach, SC (128) |
-| 4 | Los Angeles, CA to Worcester, MA | 2,553 | Lincoln, NE (110) | Bellevue, NE (121) |
-| 5 | Little Rock, AR to Atlanta, GA | 456 | Birmingham, AL (77) | Tupelo, MS (129) |
+| 1 | Jacksonville, FL to Cleveland, OH | 772 | Concord, NC (108) | Asheville, NC (121) |
+| 2 | Little Rock, AR to New York City, NY | 1,078 | Lexington, KY (116) | Huntington, WV (149) |
+| 3 | Charlotte, NC to Nashville, TN | 340 | Knoxville, TN (126) | Oak Ridge, TN (153) |
+| 4 | Portland, OR to Sacramento, CA | 483 | Chico, CA (80) | Redding, CA (103) |
+| 5 | Boise, ID to Lexington, KY | 1,693 | Lincoln, NE (96) | Sioux City, IA (103) |
 
 ## #177: 2027-06-22
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Madison, WI to Port St. Lucie, FL | 1,202 | Sandy Springs, GA (105) | Cleveland, TN (124) |
-| 2 | Bakersfield, CA to Omaha, NE | 1,311 | Arvada, CO (92) | Grand Junction, CO (121) |
-| 3 | San Francisco, CA to St. Louis, MO | 1,742 | Centennial, CO (114) | Littleton, CO (122) |
-| 4 | El Paso, TX to Fort Worth, TX | 540 | Midland, TX (113) | West Odessa, TX (120) |
-| 5 | Cincinnati, OH to Raleigh, NC | 397 | Roanoke, VA (84) | Radford, VA (122) |
+| 1 | Pittsburgh, PA to Albuquerque, NM | 1,496 | Lee's Summit, MO (136) | Shawnee, KS (138) |
+| 2 | Denver, CO to Worcester, MA | 1,728 | Elgin, IL (140) | Waukegan, IL (143) |
+| 3 | San Diego, CA to San Francisco, CA | 458 | Ventura, CA (115) | Santa Barbara, CA (116) |
+| 4 | Dallas, TX to Des Moines, IA | 634 | Broken Arrow, OK (120) | Joplin, MO (132) |
+| 5 | Cape Coral, FL to Raleigh, NC | 666 | North Charleston, SC (106) | Mount Pleasant, SC (112) |
 
 ## #178: 2027-06-23
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Colorado Springs, CO to Virginia Beach, VA | 1,573 | St. Louis, MO (112) | O'Fallon, MO (121) |
-| 2 | Tucson, AZ to Las Vegas, NV | 364 | Surprise, AZ (104) | Sun City West, AZ (121) |
-| 3 | New York City, NY to Jacksonville, FL | 836 | Fayetteville, NC (107) | Rocky Mount, NC (125) |
-| 4 | Fort Worth, TX to Washington, DC | 1,211 | Clarksville, TN (114) | Hendersonville, TN (121) |
-| 5 | San Francisco, CA to Los Angeles, CA | 347 | Salinas, CA (83) | Coalinga, CA (137) |
+| 1 | Madison, WI to Omaha, NE | 358 | Cedar Rapids, IA (110) | Ankeny, IA (128) |
+| 2 | Jacksonville, FL to Los Angeles, CA | 2,143 | Wichita Falls, TX (135) | Keller, TX (138) |
+| 3 | Atlanta, GA to Baton Rouge, LA | 459 | Montgomery, AL (96) | Hattiesburg, MS (118) |
+| 4 | Denver, CO to New Orleans, LA | 1,080 | Norman, OK (138) | Edmond, OK (140) |
+| 5 | Miami, FL to Houston, TX | 967 | Metairie, LA (68) | Kenner, LA (74) |
 
 ## #179: 2027-06-24
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Tampa, FL to Memphis, TN | 668 | Montgomery, AL (104) | Enterprise, AL (132) |
-| 2 | Jacksonville, FL to Oklahoma City, OK | 985 | Tuscaloosa, AL (98) | Starkville, MS (127) |
-| 3 | Phoenix, AZ to Sacramento, CA | 634 | Spring Valley, NV (92) | Pahrump, NV (122) |
-| 4 | Milwaukee, WI to San Jose, CA | 1,824 | Fort Collins, CO (103) | Cheyenne, WY (121) |
-| 5 | Fresno, CA to Sioux Falls, SD | 1,299 | Provo, UT (94) | Vernal, UT (140) |
+| 1 | Riverside, CA to Milwaukee, WI | 1,703 | Centennial, CO (132) | Highlands Ranch, CO (134) |
+| 2 | Omaha, NE to Baltimore, MD | 1,026 | Fishers, IN (126) | Noblesville, IN (135) |
+| 3 | Lexington, KY to Tampa, FL | 704 | Macon, GA (133) | Warner Robins, GA (142) |
+| 4 | Madison, WI to Virginia Beach, VA | 829 | Columbus, OH (96) | Canton, OH (114) |
+| 5 | Tucson, AZ to Indianapolis, IN | 1,474 | Wichita, KS (99) | Edmond, OK (103) |
 
 ## #180: 2027-06-25
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Tallahassee, FL to Boston, MA | 1,101 | Cary, NC (110) | Wake Forest, NC (123) |
-| 2 | Cincinnati, OH to Tampa, FL | 781 | Athens, GA (117) | Gainesville, GA (120) |
-| 3 | Orlando, FL to Cleveland, OH | 896 | Columbia, SC (105) | Gastonia, NC (120) |
-| 4 | Albuquerque, NM to Worcester, MA | 1,930 | Springfield, IL (119) | Normal, IL (122) |
-| 5 | Nashville, TN to Kansas City, MO | 472 | Columbia, MO (73) | Farmington, MO (136) |
+| 1 | Oxnard, CA to Colorado Springs, CO | 858 | St. George, UT (114) | Washington, UT (131) |
+| 2 | Stockton, CA to San Diego, CA | 430 | Bakersfield, CA (116) | Tulare, CA (127) |
+| 3 | Houston, TX to New York City, NY | 1,417 | Murfreesboro, TN (125) | Madison, AL (136) |
+| 4 | Albuquerque, NM to Tampa, FL | 1,503 | Tyler, TX (136) | Longview, TX (143) |
+| 5 | Detroit, MI to Baltimore, MD | 397 | Pittsburgh, PA (107) | Youngstown, OH (138) |
 
 ## #181: 2027-06-26
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Washington, DC to Minneapolis, MN | 932 | Ann Arbor, MI (112) | Kalamazoo, MI (120) |
-| 2 | Reno, NV to Austin, TX | 1,400 | Rio Rancho, NM (110) | South Valley, NM (120) |
-| 3 | Baltimore, MD to Augusta, GA | 500 | High Point, NC (113) | Burlington, NC (123) |
-| 4 | Sacramento, CA to Little Rock, AR | 1,633 | Pueblo, CO (98) | Durango, CO (127) |
-| 5 | Detroit, MI to Philadelphia, PA | 442 | Pittsburgh, PA (68) | St. Marys, PA (130) |
+| 1 | Oklahoma City, OK to Raleigh, NC | 1,059 | Clarksville, TN (120) | Franklin, TN (137) |
+| 2 | Milwaukee, WI to Richmond, VA | 668 | Toledo, OH (94) | Parma, OH (96) |
+| 3 | Louisville, KY to Kansas City, MO | 479 | St. Louis, MO (123) | O'Fallon, MO (140) |
+| 4 | Indianapolis, IN to Des Moines, IA | 410 | Peoria, IL (140) | Normal, IL (144) |
+| 5 | Spokane, WA to Boston, MA | 2,260 | Fargo, ND (108) | Duluth, MN (139) |
 
 ## #182: 2027-06-27
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Lexington, KY to Chicago, IL | 315 | Fishers, IN (121) | Fishers, IN (121) |
-| 2 | Bakersfield, CA to Madison, WI | 1,662 | Boulder, CO (121) | Greeley, CO (120) |
-| 3 | Lubbock, TX to Miami, FL | 1,404 | Metairie, LA (118) | Kenner, LA (125) |
-| 4 | Nashville, TN to Cleveland, OH | 459 | Cincinnati, OH (106) | Covington, KY (126) |
-| 5 | Reno, NV to Laredo, TX | 1,429 | Las Cruces, NM (93) | Show Low, AZ (134) |
+| 1 | San Francisco, CA to Atlanta, GA | 2,136 | Pueblo, CO (123) | Security-Widefield, CO (128) |
+| 2 | Chicago, IL to Des Moines, IA | 308 | Davenport, IA (136) | Moline, IL (150) |
+| 3 | El Paso, TX to Colorado Springs, CO | 498 | Rio Rancho, NM (106) | Santa Fe, NM (138) |
+| 4 | Raleigh, NC to Columbus, GA | 429 | Columbia, SC (113) | Rock Hill, SC (123) |
+| 5 | Omaha, NE to Memphis, TN | 529 | Columbia, MO (105) | Blue Springs, MO (117) |
 
 ## #183: 2027-06-28
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Sioux Falls, SD to Toledo, OH | 682 | Madison, WI (105) | Beloit, WI (123) |
-| 2 | Columbus, OH to Omaha, NE | 684 | Peoria, IL (120) | Peoria, IL (120) |
-| 3 | Madison, WI to Cape Coral, FL | 1,215 | Chattanooga, TN (116) | Cleveland, TN (123) |
-| 4 | Oxnard, CA to New York City, NY | 2,490 | Topeka, KS (105) | Manhattan, KS (120) |
-| 5 | Huntsville, AL to Raleigh, NC | 454 | Concord, NC (84) | Taylors, SC (121) |
+| 1 | Port St. Lucie, FL to Charlotte, NC | 549 | Savannah, GA (116) | Hilton Head Island, SC (144) |
+| 2 | Cape Coral, FL to Sioux Falls, SD | 1,436 | Tuscaloosa, AL (111) | Hoover, AL (115) |
+| 3 | New York City, NY to Corpus Christi, TX | 1,598 | Huntsville, AL (129) | Madison, AL (152) |
+| 4 | Kansas City, MO to Buffalo, NY | 858 | South Bend, IN (136) | Hammond, IN (139) |
+| 5 | Little Rock, AR to Fort Worth, TX | 321 | Allen, TX (88) | Rowlett, TX (93) |
 
 ## #184: 2027-06-29
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Albuquerque, NM to Dallas, TX | 586 | Lubbock, TX (102) | Plainview, TX (135) |
-| 2 | Washington, DC to Orlando, FL | 758 | North Charleston, SC (108) | Myrtle Beach, SC (124) |
-| 3 | Columbus, OH to Columbus, GA | 530 | Knoxville, TN (114) | Oak Ridge, TN (130) |
-| 4 | Omaha, NE to Tallahassee, FL | 991 | Memphis, TN (89) | Paragould, AR (125) |
-| 5 | San Francisco, CA to Minneapolis, MN | 1,582 | West Valley City, UT (82) | Rock Springs, WY (126) |
+| 1 | Philadelphia, PA to Miami, FL | 1,022 | Wilmington, NC (121) | Myrtle Beach, SC (123) |
+| 2 | Tampa, FL to Cincinnati, OH | 781 | Athens, GA (136) | Stonecrest, GA (137) |
+| 3 | Greensboro, NC to Madison, WI | 703 | Dayton, OH (137) | Hamilton, OH (147) |
+| 4 | Colorado Springs, CO to Reno, NV | 804 | Provo, UT (112) | Eagle Mountain, UT (119) |
+| 5 | Portland, OR to Jacksonville, FL | 2,436 | Topeka, KS (99) | Cheyenne, WY (104) |
 
 ## #185: 2027-06-30
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Oklahoma City, OK to Boston, MA | 1,493 | Dayton, OH (117) | Greenwood, IN (120) |
-| 2 | Omaha, NE to Rochester, NY | 945 | Elgin, IL (107) | Buffalo Grove, IL (121) |
-| 3 | Cape Coral, FL to Santa Clarita, CA | 2,232 | Abilene, TX (114) | Copperas Cove, TX (121) |
-| 4 | Tallahassee, FL to Dallas, TX | 754 | Jackson, MS (105) | Pearl, MS (120) |
-| 5 | Fort Wayne, IN to Richmond, VA | 478 | Columbus, OH (75) | Parkersburg, WV (127) |
+| 1 | Minneapolis, MN to Kansas City, MO | 412 | Des Moines, IA (118) | Ankeny, IA (138) |
+| 2 | Cincinnati, OH to Laredo, TX | 1,178 | Shreveport, LA (117) | Bossier City, LA (134) |
+| 3 | Baltimore, MD to Wichita, KS | 1,124 | Evansville, IN (114) | Bloomington, IN (144) |
+| 4 | Portland, OR to Riverside, CA | 847 | Sparks, NV (141) | Carson City, NV (148) |
+| 5 | Bakersfield, CA to Buffalo, NY | 2,191 | Greeley, CO (100) | Sioux City, IA (105) |
 
 ## #186: 2027-07-01
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Albuquerque, NM to New Orleans, LA | 1,027 | Grand Prairie, TX (107) | Burleson, TX (123) |
-| 2 | Milwaukee, WI to Boston, MA | 855 | Amherst, NY (118) | Cheektowaga, NY (122) |
-| 3 | Cleveland, OH to San Antonio, TX | 1,257 | Little Rock, AR (100) | Jonesboro, AR (123) |
-| 4 | Stockton, CA to Buffalo, NY | 2,233 | Sioux Falls, SD (83) | Scottsbluff, NE (122) |
-| 5 | Tulsa, OK to Baton Rouge, LA | 482 | Shreveport, LA (92) | Texarkana, TX (122) |
+| 1 | Cincinnati, OH to Kansas City, MO | 539 | Springfield, IL (120) | O'Fallon, MO (122) |
+| 2 | El Paso, TX to Cleveland, OH | 1,523 | Springfield, MO (119) | Rogers, AR (121) |
+| 3 | Miami, FL to St. Louis, MO | 1,062 | Columbus, GA (129) | Auburn, AL (141) |
+| 4 | Winston-Salem, NC to Albuquerque, NM | 1,481 | Fayetteville, AR (140) | Springdale, AR (144) |
+| 5 | Little Rock, AR to Cape Coral, FL | 834 | Mobile, AL (109) | Pensacola, FL (146) |
 
 ## #187: 2027-07-02
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Baltimore, MD to San Antonio, TX | 1,417 | Murfreesboro, TN (101) | Florence, AL (128) |
-| 2 | Fort Wayne, IN to Modesto, CA | 1,917 | Greeley, CO (116) | Windsor, CO (124) |
-| 3 | Tampa, FL to Augusta, GA | 383 | Gainesville, FL (98) | Waycross, GA (132) |
-| 4 | Houston, TX to Colorado Springs, CO | 826 | Wichita Falls, TX (101) | Altus, OK (127) |
-| 5 | Las Vegas, NV to El Paso, TX | 582 | Scottsdale, AZ (76) | Payson, AZ (134) |
+| 1 | Corpus Christi, TX to Albuquerque, NM | 742 | Odessa, TX (137) | West Odessa, TX (164) |
+| 2 | Seattle, WA to Greensboro, NC | 2,297 | Sioux Falls, SD (118) | Sioux City, IA (123) |
+| 3 | Modesto, CA to Riverside, CA | 325 | Visalia, CA (124) | Tulare, CA (142) |
+| 4 | Lincoln, NE to Boise, ID | 1,016 | Fort Collins, CO (66) | Loveland, CO (67) |
+| 5 | Spokane, WA to Minneapolis, MN | 1,163 | Billings, MT (77) | Bismarck, ND (97) |
 
 ## #188: 2027-07-03
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Atlanta, GA to Fort Wayne, IN | 512 | Lexington, KY (103) | Richmond, KY (120) |
-| 2 | Nashville, TN to Lubbock, TX | 872 | Fayetteville, AR (96) | Fort Smith, AR (120) |
-| 3 | El Paso, TX to Los Angeles, CA | 700 | Buckeye, AZ (116) | Maricopa, AZ (124) |
-| 4 | Huntsville, AL to Laredo, TX | 912 | Beaumont, TX (98) | Alexandria, LA (121) |
-| 5 | Modesto, CA to Greensboro, NC | 2,262 | Wichita, KS (87) | Dodge City, KS (121) |
+| 1 | Charlotte, NC to Lubbock, TX | 1,201 | Little Rock, AR (127) | North Little Rock, AR (147) |
+| 2 | Boston, MA to Raleigh, NC | 610 | Edison, NJ (105) | Trenton, NJ (116) |
+| 3 | Des Moines, IA to San Jose, CA | 1,530 | Boulder, CO (109) | Longmont, CO (111) |
+| 4 | Port St. Lucie, FL to Little Rock, AR | 874 | Tallahassee, FL (103) | Dothan, AL (141) |
+| 5 | San Antonio, TX to Modesto, CA | 1,410 | Las Cruces, NM (98) | Flagstaff, AZ (116) |
 
 ## #189: 2027-07-04
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Lexington, KY to Port St. Lucie, FL | 777 | Augusta, GA (102) | Statesboro, GA (125) |
-| 2 | Lincoln, NE to Corpus Christi, TX | 899 | Norman, OK (108) | Shawnee, OK (122) |
-| 3 | Tulsa, OK to Minneapolis, MN | 626 | Kansas City, KS (91) | Atchison, KS (127) |
-| 4 | Jacksonville, FL to Kansas City, MO | 950 | Huntsville, AL (101) | Decatur, AL (122) |
-| 5 | St. Louis, MO to Seattle, WA | 1,720 | Billings, MT (87) | Gillette, WY (132) |
+| 1 | Tulsa, OK to Buffalo, NY | 1,021 | Carmel, IN (122) | Champaign, IL (140) |
+| 2 | Sacramento, CA to Oxnard, CA | 329 | Clovis, CA (105) | Merced, CA (119) |
+| 3 | Fresno, CA to Tallahassee, FL | 2,076 | Amarillo, TX (129) | Clovis, NM (140) |
+| 4 | Worcester, MA to Greensboro, NC | 605 | Alexandria, VA (119) | Columbia, MD (127) |
+| 5 | Washington, DC to Huntsville, AL | 601 | Roanoke, VA (104) | Johnson City, TN (136) |
 
 ## #190: 2027-07-05
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Seattle, WA to Oxnard, CA | 941 | Sparks, NV (100) | Susanville, CA (138) |
-| 2 | Boston, MA to Winston-Salem, NC | 654 | Alexandria, VA (103) | Wilmington, DE (121) |
-| 3 | Nashville, TN to Madison, WI | 497 | Evansville, IN (85) | Urbana, IL (125) |
-| 4 | Tucson, AZ to Cincinnati, OH | 1,551 | Broken Arrow, OK (91) | Enid, OK (127) |
-| 5 | Phoenix, AZ to St. Louis, MO | 1,270 | Amarillo, TX (87) | Liberal, KS (131) |
+| 1 | New Orleans, LA to El Paso, TX | 980 | Georgetown, TX (134) | Temple, TX (139) |
+| 2 | Stockton, CA to Minneapolis, MN | 1,521 | West Jordan, UT (90) | Sandy, UT (93) |
+| 3 | Cincinnati, OH to Houston, TX | 894 | Memphis, TN (104) | Jackson, TN (126) |
+| 4 | San Antonio, TX to Charlotte, NC | 1,104 | Jackson, MS (133) | Meridian, MS (143) |
+| 5 | Nashville, TN to Toledo, OH | 418 | Cincinnati, OH (106) | Hamilton, OH (136) |
 
 ## #191: 2027-07-06
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Sacramento, CA to Baltimore, MD | 2,387 | Lincoln, NE (100) | Grand Island, NE (126) |
-| 2 | Port St. Lucie, FL to Charlotte, NC | 549 | Savannah, GA (101) | Port Royal, SC (120) |
-| 3 | San Jose, CA to Laredo, TX | 1,467 | Tempe, AZ (103) | Florence, AZ (125) |
-| 4 | Bakersfield, CA to Denver, CO | 825 | St. George, UT (106) | Cedar City, UT (124) |
-| 5 | Phoenix, AZ to Corpus Christi, TX | 955 | El Paso, TX (81) | Alpine, TX (140) |
+| 1 | Lubbock, TX to Austin, TX | 332 | Abilene, TX (121) | Brownwood, TX (152) |
+| 2 | Toledo, OH to Columbus, GA | 641 | Lexington, KY (109) | Georgetown, KY (136) |
+| 3 | Augusta, GA to Lexington, KY | 342 | Knoxville, TN (109) | Asheville, NC (124) |
+| 4 | Pittsburgh, PA to New Orleans, LA | 920 | Chattanooga, TN (130) | Cleveland, TN (149) |
+| 5 | Oxnard, CA to Rochester, NY | 2,300 | Lincoln, NE (104) | Bellevue, NE (119) |
 
 ## #192: 2027-07-07
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Cincinnati, OH to Modesto, CA | 1,965 | Centennial, CO (112) | Brighton, CO (120) |
-| 2 | Des Moines, IA to Baltimore, MD | 906 | Fort Wayne, IN (108) | Lima, OH (126) |
-| 3 | Miami, FL to Tulsa, OK | 1,177 | Mobile, AL (107) | Navarre, FL (124) |
-| 4 | St. Louis, MO to Rochester, NY | 727 | Toledo, OH (103) | Findlay, OH (127) |
-| 5 | Raleigh, NC to Toledo, OH | 486 | Roanoke, VA (86) | Parkersburg, WV (124) |
+| 1 | Charlotte, NC to Philadelphia, PA | 451 | Richmond, VA (115) | Lynchburg, VA (122) |
+| 2 | Tampa, FL to Boise, ID | 2,158 | Broken Arrow, OK (127) | Enid, OK (149) |
+| 3 | Little Rock, AR to Sioux Falls, SD | 652 | Lee's Summit, MO (141) | Shawnee, KS (146) |
+| 4 | Seattle, WA to Sacramento, CA | 625 | Bend, OR (119) | Redmond, OR (125) |
+| 5 | Washington, DC to Chicago, IL | 594 | Akron, OH (103) | Canton, OH (130) |
 
 ## #193: 2027-07-08
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Columbus, GA to Laredo, TX | 933 | Lafayette, LA (119) | New Iberia, LA (127) |
-| 2 | Corpus Christi, TX to Atlanta, GA | 874 | Baton Rouge, LA (108) | Central, LA (128) |
-| 3 | Tallahassee, FL to Nashville, TN | 421 | Columbus, GA (100) | Opelika, AL (121) |
-| 4 | Worcester, MA to San Antonio, TX | 1,727 | Clarksville, TN (110) | Bowling Green, KY (120) |
-| 5 | Oklahoma City, OK to Louisville, KY | 677 | Springfield, MO (93) | Branson, MO (122) |
+| 1 | Austin, TX to Tampa, FL | 936 | Metairie, LA (122) | Kenner, LA (134) |
+| 2 | Minneapolis, MN to Detroit, MI | 542 | Green Bay, WI (112) | Appleton, WI (136) |
+| 3 | San Jose, CA to Orlando, FL | 2,407 | Wichita Falls, TX (129) | Clovis, NM (136) |
+| 4 | Milwaukee, WI to Lincoln, NE | 476 | Cedar Rapids, IA (131) | Waterloo, IA (134) |
+| 5 | Fayetteville, NC to Cincinnati, OH | 419 | High Point, NC (94) | Kingsport, TN (98) |
 
 ## #194: 2027-07-09
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Chicago, IL to Sacramento, CA | 1,788 | Fort Collins, CO (104) | Cheyenne, WY (123) |
-| 2 | Jacksonville, FL to Nashville, TN | 500 | South Fulton, GA (115) | Stonecrest, GA (120) |
-| 3 | Richmond, VA to Lincoln, NE | 1,051 | Carmel, IN (112) | Greenwood, IN (122) |
-| 4 | Cleveland, OH to Tulsa, OK | 852 | St. Louis, MO (104) | Belleville, IL (122) |
-| 5 | Modesto, CA to Denver, CO | 874 | Provo, UT (80) | Richfield, UT (136) |
+| 1 | Orlando, FL to Raleigh, NC | 525 | North Charleston, SC (130) | Mount Pleasant, SC (137) |
+| 2 | Laredo, TX to Columbus, GA | 933 | Lafayette, LA (138) | Lake Charles, LA (141) |
+| 3 | Phoenix, AZ to Charlotte, NC | 1,779 | Norman, OK (136) | Edmond, OK (140) |
+| 4 | San Jose, CA to Tucson, AZ | 715 | Victorville, CA (110) | Hesperia, CA (111) |
+| 5 | Albuquerque, NM to Kansas City, MO | 720 | Wichita, KS (64) | Enid, OK (65) |
 
 ## #195: 2027-07-10
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Milwaukee, WI to Tulsa, OK | 641 | Columbia, MO (108) | Quincy, IL (123) |
-| 2 | Minneapolis, MN to Lexington, KY | 663 | Joliet, IL (113) | Plainfield, IL (124) |
-| 3 | Houston, TX to Raleigh, NC | 1,055 | Tuscaloosa, AL (119) | Hoover, AL (120) |
-| 4 | Riverside, CA to Cape Coral, FL | 2,165 | Killeen, TX (113) | Copperas Cove, TX (126) |
-| 5 | Miami, FL to Boston, MA | 1,258 | Wilmington, NC (81) | Morehead City, NC (129) |
+| 1 | Tulsa, OK to Fayetteville, NC | 963 | Murfreesboro, TN (128) | Franklin, TN (144) |
+| 2 | Fort Worth, TX to Albuquerque, NM | 559 | Lubbock, TX (117) | Clovis, NM (138) |
+| 3 | Fresno, CA to Portland, OR | 625 | Chico, CA (95) | Redding, CA (96) |
+| 4 | Bakersfield, CA to Chicago, IL | 1,741 | Centennial, CO (139) | Highlands Ranch, CO (141) |
+| 5 | Winston-Salem, NC to Buffalo, NY | 475 | Pittsburgh, PA (99) | Harrisonburg, VA (108) |
 
 ## #196: 2027-07-11
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Port St. Lucie, FL to Louisville, KY | 820 | Athens, GA (106) | Milledgeville, GA (136) |
-| 2 | Fort Wayne, IN to Philadelphia, PA | 529 | Pittsburgh, PA (109) | Boardman, OH (122) |
-| 3 | Worcester, MA to Portland, OR | 2,501 | Fargo, ND (119) | Moorhead, MN (130) |
-| 4 | Kansas City, MO to Santa Clarita, CA | 1,362 | Pueblo, CO (97) | Durango, CO (133) |
-| 5 | Riverside, CA to Dallas, TX | 1,189 | Rio Rancho, NM (81) | Socorro, NM (142) |
+| 1 | Rochester, NY to Milwaukee, WI | 519 | Sterling Heights, MI (114) | Clinton Township, MI (119) |
+| 2 | Philadelphia, PA to Tallahassee, FL | 834 | Concord, NC (132) | Rock Hill, SC (133) |
+| 3 | El Paso, TX to Boston, MA | 2,068 | St. Louis, MO (123) | O'Fallon, MO (138) |
+| 4 | Wichita, KS to Winston-Salem, NC | 950 | Clarksville, TN (112) | Bowling Green, KY (119) |
+| 5 | San Francisco, CA to Colorado Springs, CO | 956 | St. George, UT (84) | Spanish Fork, UT (90) |
 
 ## #197: 2027-07-12
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Greensboro, NC to Salt Lake City, UT | 1,758 | Independence, MO (116) | St. Joseph, MO (122) |
-| 2 | Baton Rouge, LA to Lubbock, TX | 661 | Mesquite, TX (103) | Waxahachie, TX (125) |
-| 3 | Kansas City, MO to Columbus, OH | 620 | Springfield, IL (114) | Decatur, IL (123) |
-| 4 | Louisville, KY to Sioux Falls, SD | 679 | Davenport, IA (106) | Galesburg, IL (128) |
-| 5 | Cape Coral, FL to Austin, TX | 992 | Metairie, LA (83) | Galliano, LA (127) |
+| 1 | Las Vegas, NV to Kansas City, MO | 1,140 | Pueblo, CO (140) | Security-Widefield, CO (150) |
+| 2 | Philadelphia, PA to Des Moines, IA | 970 | Fort Wayne, IN (122) | Lorain, OH (123) |
+| 3 | Pittsburgh, PA to Tampa, FL | 875 | Columbia, SC (134) | Rock Hill, SC (143) |
+| 4 | Oxnard, CA to Memphis, TN | 1,651 | Rio Rancho, NM (126) | Santa Fe, NM (139) |
+| 5 | Atlanta, GA to Little Rock, AR | 456 | Birmingham, AL (88) | Hoover, AL (92) |
 
 ## #198: 2027-07-13
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Detroit, MI to Wichita, KS | 820 | Peoria, IL (113) | Quincy, IL (123) |
-| 2 | San Jose, CA to Richmond, VA | 2,414 | Topeka, KS (91) | Hays, KS (128) |
-| 3 | Baltimore, MD to Kansas City, MO | 961 | Fishers, IN (115) | Greenwood, IN (124) |
-| 4 | Oxnard, CA to Houston, TX | 1,425 | Las Cruces, NM (119) | Alamogordo, NM (123) |
-| 5 | Atlanta, GA to Baton Rouge, LA | 459 | Montgomery, AL (85) | Selma, AL (127) |
+| 1 | Memphis, TN to Tallahassee, FL | 467 | Tuscaloosa, AL (135) | Prattville, AL (151) |
+| 2 | Chicago, IL to Oklahoma City, OK | 690 | Columbia, MO (136) | Jefferson City, MO (146) |
+| 3 | Lincoln, NE to Virginia Beach, VA | 1,144 | Fishers, IN (129) | Bloomington, IN (144) |
+| 4 | Columbus, GA to St. Louis, MO | 517 | Huntsville, AL (110) | Franklin, TN (121) |
+| 5 | Seattle, WA to Pittsburgh, PA | 2,133 | Fargo, ND (102) | Bismarck, ND (139) |
 
 ## #199: 2027-07-14
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Laredo, TX to Rochester, NY | 1,632 | Memphis, TN (101) | Bartlett, TN (123) |
-| 2 | Phoenix, AZ to New Orleans, LA | 1,313 | Midland, TX (110) | Big Spring, TX (134) |
-| 3 | Stockton, CA to Seattle, WA | 669 | Bend, OR (98) | Klamath Falls, OR (132) |
-| 4 | Minneapolis, MN to Cleveland, OH | 629 | Grand Rapids, MI (98) | Sheboygan, WI (123) |
-| 5 | Charlotte, NC to St. Louis, MO | 567 | Knoxville, TN (83) | Glasgow, KY (136) |
+| 1 | Pittsburgh, PA to St. Louis, MO | 558 | Dayton, OH (128) | Muncie, IN (129) |
+| 2 | El Paso, TX to Spokane, WA | 1,240 | Provo, UT (139) | Orem, UT (142) |
+| 3 | Sioux Falls, SD to Worcester, MA | 1,260 | Lansing, MI (121) | Flint, MI (138) |
+| 4 | Washington, DC to Fresno, CA | 2,316 | Topeka, KS (111) | St. Joseph, MO (117) |
+| 5 | Winston-Salem, NC to Miami, FL | 713 | Savannah, GA (101) | Mount Pleasant, SC (105) |
 
 ## #200: 2027-07-15
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Chicago, IL to Cape Coral, FL | 1,105 | Sandy Springs, GA (120) | Sandy Springs, GA (120) |
-| 2 | Tampa, FL to Madison, WI | 1,115 | Chattanooga, TN (114) | Lebanon, TN (120) |
-| 3 | Richmond, VA to Atlanta, GA | 469 | Concord, NC (108) | Mooresville, NC (125) |
-| 4 | Bakersfield, CA to Miami, FL | 2,386 | Abilene, TX (116) | Copperas Cove, TX (121) |
-| 5 | Santa Clarita, CA to Boise, ID | 649 | Visalia, CA (52) | Tonopah, NV (132) |
+| 1 | Raleigh, NC to Lincoln, NE | 1,035 | Evansville, IN (125) | Bloomington, IN (128) |
+| 2 | New Orleans, LA to Lubbock, TX | 735 | Tyler, TX (126) | Burleson, TX (129) |
+| 3 | Orlando, FL to Lexington, KY | 677 | Athens, GA (128) | Martinez, GA (137) |
+| 4 | San Francisco, CA to Columbus, OH | 2,109 | Greeley, CO (134) | Loveland, CO (138) |
+| 5 | Modesto, CA to Salt Lake City, UT | 533 | Sparks, NV (58) | Carson City, NV (71) |
 
 ## #201: 2027-07-16
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Chicago, IL to Baltimore, MD | 605 | Akron, OH (104) | Mansfield, OH (127) |
-| 2 | Boise, ID to Cleveland, OH | 1,750 | Sioux Falls, SD (106) | Brookings, SD (121) |
-| 3 | Fort Wayne, IN to Austin, TX | 1,030 | Little Rock, AR (101) | Cabot, AR (121) |
-| 4 | Oklahoma City, OK to Orlando, FL | 1,058 | Jackson, MS (109) | Meridian, MS (129) |
-| 5 | Virginia Beach, VA to Worcester, MA | 435 | Edison, NJ (84) | Atlantic City, NJ (125) |
+| 1 | Denver, CO to Tallahassee, FL | 1,331 | Fayetteville, AR (137) | Fort Smith, AR (143) |
+| 2 | Jacksonville, FL to Nashville, TN | 500 | South Fulton, GA (135) | Mableton, GA (140) |
+| 3 | Boston, MA to Miami, FL | 1,258 | Wilmington, NC (95) | Jacksonville, NC (111) |
+| 4 | New York City, NY to El Paso, TX | 1,900 | Springfield, MO (119) | Rogers, AR (120) |
+| 5 | Wichita, KS to Milwaukee, WI | 618 | Independence, MO (99) | St. Joseph, MO (108) |
 
 ## #202: 2027-07-17
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Little Rock, AR to Omaha, NE | 492 | Lee's Summit, MO (107) | Raymore, MO (122) |
-| 2 | Kansas City, MO to Reno, NV | 1,345 | Boulder, CO (109) | Louisville, CO (122) |
-| 3 | Albuquerque, NM to Spokane, WA | 1,031 | West Jordan, UT (103) | Logan, UT (126) |
-| 4 | Jacksonville, FL to Riverside, CA | 2,095 | Wichita Falls, TX (116) | Weatherford, TX (120) |
-| 5 | Buffalo, NY to Richmond, VA | 376 | Arlington, VA (72) | Altoona, PA (125) |
+| 1 | Tulsa, OK to Miami, FL | 1,177 | Mobile, AL (121) | Pensacola, FL (145) |
+| 2 | Buffalo, NY to Sacramento, CA | 2,227 | Sioux Falls, SD (97) | Sioux City, IA (106) |
+| 3 | Rochester, NY to Toledo, OH | 320 | Amherst, NY (96) | Erie, PA (122) |
+| 4 | Spokane, WA to Des Moines, IA | 1,238 | Billings, MT (101) | Rapid City, SD (121) |
+| 5 | Augusta, GA to Orlando, FL | 343 | Palm Coast, FL (96) | Statesboro, GA (114) |
 
 ## #203: 2027-07-18
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Columbus, OH to Huntsville, AL | 412 | Lexington, KY (102) | Richmond, KY (121) |
-| 2 | Sioux Falls, SD to Washington, DC | 1,070 | South Bend, IN (121) | South Bend, IN (121) |
-| 3 | Winston-Salem, NC to Milwaukee, WI | 629 | Dayton, OH (118) | Springfield, OH (123) |
-| 4 | Austin, TX to Chicago, IL | 977 | Fayetteville, AR (106) | Russellville, AR (121) |
-| 5 | Fayetteville, NC to San Francisco, CA | 2,407 | Wichita, KS (91) | Dodge City, KS (127) |
+| 1 | San Jose, CA to Corpus Christi, TX | 1,565 | Las Cruces, NM (118) | Apache Junction, AZ (125) |
+| 2 | Buffalo, NY to Fort Wayne, IN | 343 | Dearborn, MI (106) | Parma, OH (107) |
+| 3 | Nashville, TN to Austin, TX | 753 | Shreveport, LA (112) | Bossier City, LA (129) |
+| 4 | Louisville, KY to San Antonio, TX | 950 | Little Rock, AR (119) | North Little Rock, AR (138) |
+| 5 | Virginia Beach, VA to Cape Coral, FL | 792 | Charleston, SC (94) | Mount Pleasant, SC (103) |
 
 ## #204: 2027-07-19
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Sioux Falls, SD to Spokane, WA | 1,037 | Billings, MT (101) | Miles City, MT (134) |
-| 2 | Buffalo, NY to New Orleans, LA | 1,087 | Murfreesboro, TN (99) | Cookeville, TN (128) |
-| 3 | Detroit, MI to Modesto, CA | 2,018 | Greeley, CO (101) | North Platte, NE (120) |
-| 4 | Louisville, KY to Tampa, FL | 737 | Macon, GA (114) | Stonecrest, GA (122) |
-| 5 | Memphis, TN to Lubbock, TX | 682 | Norman, OK (83) | Ardmore, OK (121) |
+| 1 | Indianapolis, IN to Sioux Falls, SD | 604 | Davenport, IA (137) | Iowa City, IA (147) |
+| 2 | Houston, TX to Phoenix, AZ | 1,015 | Odessa, TX (130) | Hobbs, NM (133) |
+| 3 | Denver, CO to Washington, DC | 1,489 | Springfield, IL (132) | Decatur, IL (133) |
+| 4 | Albuquerque, NM to Oxnard, CA | 714 | Surprise, AZ (84) | Flagstaff, AZ (129) |
+| 5 | San Diego, CA to Lexington, KY | 1,868 | Amarillo, TX (108) | Enid, OK (117) |
 
 ## #205: 2027-07-20
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Tallahassee, FL to San Francisco, CA | 2,224 | Amarillo, TX (113) | Pampa, TX (132) |
-| 2 | Winston-Salem, NC to Jacksonville, FL | 407 | Columbia, SC (105) | West Columbia, SC (122) |
-| 3 | Cape Coral, FL to Augusta, GA | 477 | Gainesville, FL (110) | Lakeside, FL (130) |
-| 4 | Minneapolis, MN to Corpus Christi, TX | 1,209 | Broken Arrow, OK (118) | Owasso, OK (128) |
-| 5 | Stockton, CA to Portland, OR | 528 | Chico, CA (78) | Klamath Falls, OR (130) |
+| 1 | Miami, FL to Rochester, NY | 1,210 | Fayetteville, NC (127) | Apex, NC (136) |
+| 2 | Seattle, WA to Baton Rouge, LA | 2,028 | Boulder, CO (141) | Longmont, CO (145) |
+| 3 | Los Angeles, CA to San Jose, CA | 306 | Santa Maria, CA (92) | Tulare, CA (99) |
+| 4 | Houston, TX to Huntsville, AL | 617 | Jackson, MS (119) | Monroe, LA (128) |
+| 5 | Cleveland, OH to Winston-Salem, NC | 381 | Roanoke, VA (86) | Charleston, WV (121) |
 
 ## #206: 2027-07-21
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Little Rock, AR to Pittsburgh, PA | 779 | Evansville, IN (100) | Owensboro, KY (120) |
-| 2 | Wichita, KS to Sioux Falls, SD | 406 | Lincoln, NE (105) | Beatrice, NE (133) |
-| 3 | Orlando, FL to Tucson, AZ | 1,774 | Waco, TX (112) | Huntsville, TX (124) |
-| 4 | Colorado Springs, CO to Rochester, NY | 1,443 | Cedar Rapids, IA (118) | Iowa City, IA (124) |
-| 5 | Phoenix, AZ to Dallas, TX | 884 | Lubbock, TX (81) | Roswell, NM (128) |
+| 1 | Rochester, NY to San Diego, CA | 2,249 | Lincoln, NE (106) | St. Joseph, MO (109) |
+| 2 | Tulsa, OK to Des Moines, IA | 398 | Olathe, KS (136) | Shawnee, KS (151) |
+| 3 | Tallahassee, FL to Lincoln, NE | 996 | Memphis, TN (102) | Jonesboro, AR (141) |
+| 4 | Nashville, TN to Minneapolis, MN | 697 | Peoria, IL (139) | Moline, IL (144) |
+| 5 | Stockton, CA to Las Vegas, NV | 361 | Clovis, CA (89) | Madera, CA (91) |
 
 ## #207: 2027-07-22
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | St. Louis, MO to Tallahassee, FL | 658 | Huntsville, AL (106) | Madison, AL (121) |
-| 2 | Lexington, KY to Virginia Beach, VA | 473 | Roanoke, VA (118) | Blacksburg, VA (123) |
-| 3 | Columbus, OH to Fresno, CA | 1,991 | Centennial, CO (101) | Sterling, CO (122) |
-| 4 | Oklahoma City, OK to San Francisco, CA | 1,386 | St. George, UT (81) | Durango, CO (122) |
-| 5 | Toledo, OH to Rochester, NY | 320 | Amherst, NY (82) | Northwest Harborcreek, PA (122) |
+| 1 | Baton Rouge, LA to Baltimore, MD | 1,026 | Chattanooga, TN (121) | Alpharetta, GA (126) |
+| 2 | Buffalo, NY to Huntsville, AL | 699 | Lexington, KY (95) | Canton, OH (98) |
+| 3 | Memphis, TN to Greensboro, NC | 579 | Knoxville, TN (119) | Smyrna, TN (121) |
+| 4 | Port St. Lucie, FL to Lexington, KY | 777 | Augusta, GA (115) | Martinez, GA (145) |
+| 5 | Cincinnati, OH to Tucson, AZ | 1,551 | Broken Arrow, OK (107) | Edmond, OK (125) |
 
 ## #208: 2027-07-23
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Portland, OR to Bakersfield, CA | 727 | Sparks, NV (101) | Truckee, CA (122) |
-| 2 | Lubbock, TX to Tallahassee, FL | 1,051 | Shreveport, LA (112) | Bossier City, LA (121) |
-| 3 | Nashville, TN to Wichita, KS | 592 | Springfield, MO (103) | Ozark, MO (121) |
-| 4 | Austin, TX to Boston, MA | 1,694 | Clarksville, TN (104) | Gallatin, TN (122) |
-| 5 | Indianapolis, IN to Washington, DC | 491 | Columbus, OH (79) | Parkersburg, WV (131) |
+| 1 | Baltimore, MD to Chicago, IL | 605 | Akron, OH (117) | Parma, OH (118) |
+| 2 | Riverside, CA to Tucson, AZ | 393 | Buckeye, AZ (93) | Yuma, AZ (120) |
+| 3 | St. Louis, MO to Fort Wayne, IN | 320 | Carmel, IN (92) | Champaign, IL (127) |
+| 4 | Wichita, KS to Laredo, TX | 715 | Wichita Falls, TX (120) | Weatherford, TX (144) |
+| 5 | San Francisco, CA to Milwaukee, WI | 1,838 | Fort Collins, CO (108) | Loveland, CO (114) |
 
 ## #209: 2027-07-24
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Lincoln, NE to Salt Lake City, UT | 796 | Fort Collins, CO (106) | Cheyenne, WY (123) |
-| 2 | Dallas, TX to Port St. Lucie, FL | 1,053 | Mobile, AL (110) | Gulfport, MS (121) |
-| 3 | Virginia Beach, VA to Minneapolis, MN | 1,060 | Toledo, OH (104) | Findlay, OH (129) |
-| 4 | Spokane, WA to Reno, NV | 574 | Nampa, ID (56) | Burns, OR (146) |
-| 5 | San Antonio, TX to Portland, OR | 1,719 | Provo, UT (89) | Durango, CO (127) |
+| 1 | Sioux Falls, SD to St. Louis, MO | 480 | Des Moines, IA (123) | Ankeny, IA (136) |
+| 2 | Bakersfield, CA to Greensboro, NC | 2,186 | Wichita, KS (106) | Enid, OK (133) |
+| 3 | Jacksonville, FL to Huntsville, AL | 418 | Macon, GA (118) | Warner Robins, GA (137) |
+| 4 | Austin, TX to Port St. Lucie, FL | 1,072 | Metairie, LA (112) | Kenner, LA (122) |
+| 5 | Fort Worth, TX to Lincoln, NE | 559 | Norman, OK (104) | Edmond, OK (121) |
 
 ## #210: 2027-07-25
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Boston, MA to Las Vegas, NV | 2,369 | Des Moines, IA (114) | Ankeny, IA (123) |
-| 2 | Port St. Lucie, FL to Baltimore, MD | 856 | Wilmington, NC (108) | Myrtle Beach, SC (125) |
-| 3 | Tampa, FL to Charlotte, NC | 512 | Savannah, GA (105) | Hinesville, GA (131) |
-| 4 | Little Rock, AR to Columbus, GA | 449 | Tuscaloosa, AL (105) | Starkville, MS (129) |
-| 5 | St. Louis, MO to Omaha, NE | 354 | Columbia, MO (81) | Kirksville, MO (125) |
+| 1 | Salt Lake City, UT to Wichita, KS | 806 | Centennial, CO (140) | Highlands Ranch, CO (142) |
+| 2 | Modesto, CA to Minneapolis, MN | 1,517 | West Jordan, UT (92) | Sandy, UT (95) |
+| 3 | Boston, MA to Augusta, GA | 854 | Richmond, VA (123) | Waldorf, MD (140) |
+| 4 | Lubbock, TX to San Antonio, TX | 349 | Abilene, TX (87) | San Angelo, TX (137) |
+| 5 | Rochester, NY to Winston-Salem, NC | 507 | Pittsburgh, PA (79) | Lynchburg, VA (83) |
 
 ## #211: 2027-07-26
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Oklahoma City, OK to Santa Clarita, CA | 1,191 | Rio Rancho, NM (111) | Gallup, NM (134) |
-| 2 | St. Louis, MO to Washington, DC | 709 | Cincinnati, OH (105) | Covington, KY (123) |
-| 3 | Orlando, FL to Toledo, OH | 915 | Augusta, GA (95) | Asheville, NC (120) |
-| 4 | Jacksonville, FL to Louisville, KY | 595 | Athens, GA (117) | Gainesville, GA (127) |
-| 5 | Modesto, CA to Little Rock, AR | 1,607 | Pueblo, CO (87) | Durango, CO (129) |
+| 1 | Albuquerque, NM to Dallas, TX | 586 | Lubbock, TX (114) | Clovis, NM (133) |
+| 2 | Fort Wayne, IN to Tulsa, OK | 679 | St. Louis, MO (117) | O'Fallon, MO (144) |
+| 3 | Oklahoma City, OK to San Jose, CA | 1,358 | St. George, UT (93) | Farmington, NM (149) |
+| 4 | Winston-Salem, NC to Little Rock, AR | 684 | Murfreesboro, TN (130) | Franklin, TN (134) |
+| 5 | Laredo, TX to Rochester, NY | 1,632 | Clarksville, TN (107) | Jonesboro, AR (137) |
 
 ## #212: 2027-07-27
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Miami, FL to Tucson, AZ | 1,903 | League City, TX (118) | The Woodlands, TX (121) |
-| 2 | Houston, TX to Orlando, FL | 848 | Metairie, LA (91) | Meraux, LA (120) |
-| 3 | Richmond, VA to Tampa, FL | 724 | North Charleston, SC (119) | Mount Pleasant, SC (121) |
-| 4 | Riverside, CA to El Paso, TX | 651 | Buckeye, AZ (112) | Maricopa, AZ (124) |
-| 5 | Portland, OR to Denver, CO | 981 | Meridian, ID (86) | Pocatello, ID (122) |
+| 1 | Greensboro, NC to Boston, MA | 637 | Edison, NJ (112) | Columbia, MD (118) |
+| 2 | Tulsa, OK to Corpus Christi, TX | 583 | Waco, TX (128) | Mansfield, TX (132) |
+| 3 | El Paso, TX to Detroit, MI | 1,478 | Lee's Summit, MO (121) | Shawnee, KS (123) |
+| 4 | San Francisco, CA to Little Rock, AR | 1,684 | Pueblo, CO (101) | Santa Fe, NM (106) |
+| 5 | Lubbock, TX to Fresno, CA | 1,034 | Rio Rancho, NM (80) | Flagstaff, AZ (135) |
 
 ## #213: 2027-07-28
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Memphis, TN to Laredo, TX | 768 | Conroe, TX (101) | Huntsville, TX (120) |
-| 2 | Indianapolis, IN to New York City, NY | 644 | Pittsburgh, PA (111) | Mount Lebanon, PA (132) |
-| 3 | Columbus, GA to Houston, TX | 641 | Baton Rouge, LA (94) | Zachary, LA (121) |
-| 4 | Atlanta, GA to Boise, ID | 1,833 | Topeka, KS (91) | Hays, KS (122) |
-| 5 | Little Rock, AR to Port St. Lucie, FL | 874 | Tallahassee, FL (91) | Crestview, FL (121) |
+| 1 | Milwaukee, WI to Des Moines, IA | 308 | Cedar Rapids, IA (123) | Dubuque, IA (151) |
+| 2 | Philadelphia, PA to Seattle, WA | 2,373 | Fargo, ND (131) | St. Cloud, MN (132) |
+| 3 | Huntsville, AL to New Orleans, LA | 388 | Tuscaloosa, AL (116) | Hattiesburg, MS (121) |
+| 4 | Salt Lake City, UT to Reno, NV | 427 | West Valley City, UT (56) | Sandy, UT (57) |
+| 5 | Los Angeles, CA to Lubbock, TX | 940 | Tempe, AZ (100) | Avondale, AZ (102) |
 
 ## #214: 2027-07-29
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Toledo, OH to St. Louis, MO | 409 | Carmel, IN (100) | Lafayette, IN (122) |
-| 2 | San Francisco, CA to Oxnard, CA | 307 | Salinas, CA (94) | Paso Robles, CA (126) |
-| 3 | Worcester, MA to Baltimore, MD | 325 | Elizabeth, NJ (118) | Clifton, NJ (123) |
-| 4 | Spokane, WA to Buffalo, NY | 1,883 | Fargo, ND (118) | Moorhead, MN (129) |
-| 5 | Stockton, CA to San Antonio, TX | 1,432 | Las Cruces, NM (81) | Show Low, AZ (138) |
+| 1 | Omaha, NE to Port St. Lucie, FL | 1,308 | Birmingham, AL (121) | Hoover, AL (133) |
+| 2 | Atlanta, GA to Memphis, TN | 337 | Huntsville, AL (112) | Madison, AL (138) |
+| 3 | Detroit, MI to Albuquerque, NM | 1,362 | Topeka, KS (138) | Lawrence, KS (141) |
+| 4 | Huntsville, AL to Miami, FL | 727 | Gainesville, FL (120) | Ocala, FL (123) |
+| 5 | Portland, OR to Dallas, TX | 1,631 | Provo, UT (103) | Orem, UT (106) |
 
 ## #215: 2027-07-30
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Columbus, GA to Corpus Christi, TX | 808 | Lafayette, LA (115) | Laplace, LA (120) |
-| 2 | Sioux Falls, SD to Boston, MA | 1,296 | Lansing, MI (99) | Saginaw, MI (128) |
-| 3 | Orlando, FL to Milwaukee, WI | 1,066 | Knoxville, TN (112) | Oak Ridge, TN (131) |
-| 4 | Cape Coral, FL to Los Angeles, CA | 2,214 | Abilene, TX (111) | Copperas Cove, TX (123) |
-| 5 | Tucson, AZ to Oxnard, CA | 496 | Menifee, CA (81) | Brawley, CA (121) |
+| 1 | Louisville, KY to Detroit, MI | 316 | Dayton, OH (116) | Hamilton, OH (122) |
+| 2 | Toledo, OH to Stockton, CA | 2,003 | Greeley, CO (123) | Loveland, CO (126) |
+| 3 | Charlotte, NC to Boston, MA | 720 | Alexandria, VA (124) | Columbia, MD (126) |
+| 4 | Rochester, NY to Fort Worth, TX | 1,288 | Evansville, IN (130) | Terre Haute, IN (134) |
+| 5 | San Diego, CA to Spokane, WA | 1,033 | Nampa, ID (76) | Caldwell, ID (80) |
 
 ## #216: 2027-07-31
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Columbus, OH to Houston, TX | 992 | Memphis, TN (100) | Bartlett, TN (123) |
-| 2 | Worcester, MA to Stockton, CA | 2,595 | Sioux Falls, SD (109) | Sioux City, IA (120) |
-| 3 | Lexington, KY to Des Moines, IA | 545 | Springfield, IL (111) | Decatur, IL (125) |
-| 4 | Omaha, NE to Baltimore, MD | 1,026 | Fishers, IN (107) | Kokomo, IN (126) |
-| 5 | Fort Wayne, IN to Dallas, TX | 864 | St. Louis, MO (85) | Farmington, MO (128) |
+| 1 | Baton Rouge, LA to Raleigh, NC | 813 | South Fulton, GA (139) | Stonecrest, GA (142) |
+| 2 | El Paso, TX to Washington, DC | 1,723 | Fayetteville, AR (131) | Springdale, AR (133) |
+| 3 | Columbus, OH to Lubbock, TX | 1,130 | Springfield, MO (131) | Rogers, AR (132) |
+| 4 | Tallahassee, FL to Cincinnati, OH | 601 | Sandy Springs, GA (131) | Roswell, GA (135) |
+| 5 | Madison, WI to Toledo, OH | 314 | South Bend, IN (103) | Kenosha, WI (115) |
 
 ## #217: 2027-08-01
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Cincinnati, OH to San Francisco, CA | 2,038 | Westminster, CO (116) | Commerce City, CO (121) |
-| 2 | Houston, TX to Denver, CO | 878 | Wichita Falls, TX (101) | Altus, OK (133) |
-| 3 | Dallas, TX to Jacksonville, FL | 907 | Jackson, MS (106) | Hattiesburg, MS (121) |
-| 4 | Laredo, TX to San Diego, CA | 1,113 | Tucson, AZ (61) | Pirtleville, AZ (125) |
-| 5 | Lubbock, TX to Huntsville, AL | 876 | Little Rock, AR (93) | Hot Springs, AR (122) |
+| 1 | Wichita, KS to Boston, MA | 1,421 | Fishers, IN (126) | Noblesville, IN (134) |
+| 2 | Minneapolis, MN to Memphis, TN | 700 | Columbia, MO (100) | O'Fallon, MO (117) |
+| 3 | Seattle, WA to Winston-Salem, NC | 2,275 | Sioux Falls, SD (115) | Sioux City, IA (122) |
+| 4 | Tucson, AZ to Baton Rouge, LA | 1,170 | Midland, TX (130) | San Angelo, TX (140) |
+| 5 | Madison, WI to Cincinnati, OH | 373 | Joliet, IL (108) | Cicero, IL (125) |
 
 ## #218: 2027-08-02
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Chicago, IL to Raleigh, NC | 641 | Dayton, OH (101) | Huntington, WV (123) |
-| 2 | Miami, FL to Rochester, NY | 1,210 | Fayetteville, NC (113) | Fuquay-Varina, NC (120) |
-| 3 | Sioux Falls, SD to Madison, WI | 370 | Rochester, MN (87) | Mason City, IA (129) |
-| 4 | Albuquerque, NM to Cape Coral, FL | 1,574 | Tyler, TX (107) | Alexandria, LA (121) |
-| 5 | Lincoln, NE to Dallas, TX | 554 | Wichita, KS (89) | Ponca City, OK (130) |
+| 1 | Virginia Beach, VA to Columbus, GA | 595 | Concord, NC (121) | Rock Hill, SC (142) |
+| 2 | Omaha, NE to New Orleans, LA | 847 | Little Rock, AR (120) | North Little Rock, AR (140) |
+| 3 | Nashville, TN to Tampa, FL | 622 | Columbus, GA (124) | Albany, GA (145) |
+| 4 | Salt Lake City, UT to Raleigh, NC | 1,825 | Independence, MO (138) | St. Joseph, MO (147) |
+| 5 | Corpus Christi, TX to Louisville, KY | 986 | Shreveport, LA (101) | Bossier City, LA (117) |
 
 ## #219: 2027-08-03
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Laredo, TX to Milwaukee, WI | 1,254 | Fayetteville, AR (117) | Fort Smith, AR (123) |
-| 2 | Virginia Beach, VA to Kansas City, MO | 1,023 | Lexington, KY (106) | Jeffersonville, IN (125) |
-| 3 | Lexington, KY to Buffalo, NY | 448 | Akron, OH (105) | Canton, OH (121) |
-| 4 | Memphis, TN to Spokane, WA | 1,648 | Greeley, CO (60) | North Platte, NE (120) |
-| 5 | Reno, NV to Riverside, CA | 408 | Visalia, CA (89) | Woodlake, CA (123) |
+| 1 | Cleveland, OH to Madison, WI | 408 | Lansing, MI (112) | Kalamazoo, MI (148) |
+| 2 | Detroit, MI to Tulsa, OK | 812 | Springfield, IL (137) | Decatur, IL (142) |
+| 3 | Nashville, TN to Santa Clarita, CA | 1,788 | Amarillo, TX (106) | Santa Fe, NM (114) |
+| 4 | Houston, TX to Oxnard, CA | 1,425 | Las Cruces, NM (139) | Socorro, TX (142) |
+| 5 | Salt Lake City, UT to San Jose, CA | 586 | Sparks, NV (68) | Carson City, NV (84) |
 
 ## #220: 2027-08-04
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Lincoln, NE to Buffalo, NY | 925 | Elgin, IL (119) | Waukegan, IL (122) |
-| 2 | Des Moines, IA to Portland, OR | 1,472 | Billings, MT (93) | Sheridan, WY (132) |
-| 3 | Augusta, GA to Santa Clarita, CA | 2,086 | Amarillo, TX (108) | Altus, OK (128) |
-| 4 | Omaha, NE to Cincinnati, OH | 620 | Peoria, IL (109) | Pekin, IL (125) |
-| 5 | Columbus, OH to Virginia Beach, VA | 436 | Richmond, VA (76) | Harrisonburg, VA (122) |
+| 1 | Lubbock, TX to Oxnard, CA | 993 | Surprise, AZ (106) | Avondale, AZ (107) |
+| 2 | Minneapolis, MN to Portland, OR | 1,423 | Billings, MT (134) | Belgrade, MT (141) |
+| 3 | Raleigh, NC to Fort Wayne, IN | 510 | Roanoke, VA (95) | Huntington, WV (140) |
+| 4 | Miami, FL to San Diego, CA | 2,268 | Georgetown, TX (143) | Leander, TX (146) |
+| 5 | Virginia Beach, VA to Port St. Lucie, FL | 708 | Wilmington, NC (91) | Myrtle Beach, SC (100) |
 
 ## #221: 2027-08-05
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Wichita, KS to Dallas, TX | 341 | Norman, OK (111) | Shawnee, OK (131) |
-| 2 | St. Louis, MO to Augusta, GA | 581 | Murfreesboro, TN (107) | Hendersonville, TN (120) |
-| 3 | Louisville, KY to Columbus, GA | 403 | Chattanooga, TN (114) | East Ridge, TN (133) |
-| 4 | Bakersfield, CA to Pittsburgh, PA | 2,138 | Lincoln, NE (82) | Hays, KS (125) |
-| 5 | Lincoln, NE to Fresno, CA | 1,272 | Boulder, CO (88) | Grand Junction, CO (123) |
+| 1 | Memphis, TN to San Antonio, TX | 632 | Tyler, TX (126) | Longview, TX (142) |
+| 2 | San Jose, CA to Washington, DC | 2,416 | Lincoln, NE (105) | Bellevue, NE (116) |
+| 3 | Pittsburgh, PA to Lincoln, NE | 873 | Peoria, IL (129) | Bloomington, IL (136) |
+| 4 | Modesto, CA to Des Moines, IA | 1,477 | Boulder, CO (114) | Longmont, CO (117) |
+| 5 | New Orleans, LA to Little Rock, AR | 355 | Jackson, MS (93) | Monroe, LA (110) |
 
 ## #222: 2027-08-06
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Lubbock, TX to Baltimore, MD | 1,452 | Evansville, IN (100) | Cape Girardeau, MO (130) |
-| 2 | Santa Clarita, CA to Detroit, MI | 1,984 | Centennial, CO (98) | Fort Morgan, CO (120) |
-| 3 | Oxnard, CA to Denver, CO | 871 | St. George, UT (109) | Hurricane, UT (126) |
-| 4 | Tucson, AZ to Modesto, CA | 682 | Enterprise, NV (77) | Fort Irwin, CA (135) |
-| 5 | Cleveland, OH to Winston-Salem, NC | 381 | Roanoke, VA (73) | Marietta, OH (124) |
+| 1 | El Paso, TX to Austin, TX | 528 | Odessa, TX (110) | West Odessa, TX (135) |
+| 2 | Tallahassee, FL to Port St. Lucie, FL | 322 | Lakeland, FL (108) | Spring Hill, FL (123) |
+| 3 | Orlando, FL to Madison, WI | 1,099 | Chattanooga, TN (120) | Alpharetta, GA (123) |
+| 4 | Winston-Salem, NC to Louisville, KY | 338 | Lexington, KY (84) | Johnson City, TN (105) |
+| 5 | Oxnard, CA to Greensboro, NC | 2,214 | Broken Arrow, OK (100) | Edmond, OK (114) |
 
 ## #223: 2027-08-07
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | San Francisco, CA to Las Vegas, NV | 417 | Clovis, CA (101) | Orange Cove, CA (120) |
-| 2 | Dallas, TX to Des Moines, IA | 634 | Broken Arrow, OK (103) | Pittsburg, KS (126) |
-| 3 | Fort Wayne, IN to Baton Rouge, LA | 812 | Clarksville, TN (101) | Jackson, TN (122) |
-| 4 | Philadelphia, PA to Laredo, TX | 1,634 | Huntsville, AL (104) | Decatur, AL (120) |
-| 5 | Cincinnati, OH to Madison, WI | 373 | Joliet, IL (94) | Calumet City, IL (120) |
+| 1 | New Orleans, LA to San Antonio, TX | 507 | Beaumont, TX (133) | Baytown, TX (140) |
+| 2 | Jacksonville, FL to Madison, WI | 978 | Knoxville, TN (110) | Bowling Green, KY (123) |
+| 3 | Denver, CO to Houston, TX | 878 | Wichita Falls, TX (119) | Altus, OK (169) |
+| 4 | Orlando, FL to Fayetteville, NC | 473 | North Charleston, SC (118) | Mount Pleasant, SC (125) |
+| 5 | Reno, NV to Milwaukee, WI | 1,664 | Fort Collins, CO (88) | Loveland, CO (91) |
 
 ## #224: 2027-08-08
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Fresno, CA to El Paso, TX | 832 | Surprise, AZ (102) | Prescott Valley, AZ (121) |
-| 2 | Philadelphia, PA to Tucson, AZ | 2,052 | Springfield, MO (114) | Joplin, MO (126) |
-| 3 | Columbus, GA to Virginia Beach, VA | 595 | Concord, NC (104) | Indian Trail, NC (123) |
-| 4 | Stockton, CA to Sioux Falls, SD | 1,337 | West Jordan, UT (100) | Rock Springs, WY (134) |
-| 5 | Fayetteville, NC to Atlanta, GA | 327 | Columbia, SC (92) | Greenwood, SC (128) |
+| 1 | Laredo, TX to Little Rock, AR | 657 | College Station, TX (133) | Bryan, TX (140) |
+| 2 | San Diego, CA to Raleigh, NC | 2,197 | Norman, OK (131) | Edmond, OK (143) |
+| 3 | St. Louis, MO to Worcester, MA | 997 | Akron, OH (127) | Parma, OH (131) |
+| 4 | Milwaukee, WI to Louisville, KY | 349 | Carmel, IN (120) | Noblesville, IN (121) |
+| 5 | Lubbock, TX to Kansas City, MO | 556 | Wichita, KS (87) | Edmond, OK (96) |
 
 ## #225: 2027-08-09
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Modesto, CA to Milwaukee, WI | 1,770 | Fort Collins, CO (102) | Cheyenne, WY (122) |
-| 2 | Kansas City, MO to Sioux Falls, SD | 327 | Omaha, NE (101) | Council Bluffs, IA (122) |
-| 3 | Huntsville, AL to Lincoln, NE | 691 | Columbia, MO (97) | Rolla, MO (135) |
-| 4 | Cleveland, OH to Albuquerque, NM | 1,418 | Independence, MO (120) | Independence, MO (120) |
-| 5 | New Orleans, LA to Wichita, KS | 677 | Shreveport, LA (78) | El Dorado, AR (125) |
+| 1 | New York City, NY to Des Moines, IA | 1,019 | Toledo, OH (125) | Canton, MI (127) |
+| 2 | Cape Coral, FL to Austin, TX | 992 | Metairie, LA (96) | Kenner, LA (105) |
+| 3 | San Francisco, CA to Louisville, KY | 1,983 | Centennial, CO (140) | Highlands Ranch, CO (142) |
+| 4 | Fort Wayne, IN to Lincoln, NE | 602 | Davenport, IA (132) | Moline, IL (148) |
+| 5 | Toledo, OH to Richmond, VA | 431 | Pittsburgh, PA (85) | Canton, OH (109) |
 
 ## #226: 2027-08-10
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Omaha, NE to Miami, FL | 1,398 | Tuscaloosa, AL (115) | Hoover, AL (121) |
-| 2 | Houston, TX to Sacramento, CA | 1,606 | Rio Rancho, NM (110) | South Valley, NM (123) |
-| 3 | Santa Clarita, CA to Portland, OR | 799 | Sparks, NV (112) | South Lake Tahoe, CA (123) |
-| 4 | Richmond, VA to Milwaukee, WI | 668 | Columbus, OH (88) | Newark, OH (124) |
-| 5 | Austin, TX to Boise, ID | 1,369 | Pueblo, CO (82) | Alamosa, CO (141) |
+| 1 | San Antonio, TX to New York City, NY | 1,582 | Murfreesboro, TN (131) | Franklin, TN (145) |
+| 2 | Philadelphia, PA to Columbus, GA | 753 | High Point, NC (133) | Huntersville, NC (134) |
+| 3 | Houston, TX to New Orleans, LA | 317 | Lafayette, LA (119) | Lake Charles, LA (130) |
+| 4 | Los Angeles, CA to Reno, NV | 388 | Visalia, CA (123) | Tulare, CA (129) |
+| 5 | Orlando, FL to Lubbock, TX | 1,259 | Baton Rouge, LA (106) | Gulfport, MS (114) |
 
 ## #227: 2027-08-11
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Houston, TX to Virginia Beach, VA | 1,219 | Birmingham, AL (113) | Hoover, AL (120) |
-| 2 | El Paso, TX to Tulsa, OK | 673 | Lubbock, TX (107) | Plainview, TX (133) |
-| 3 | Cape Coral, FL to Fort Worth, TX | 1,015 | Metairie, LA (115) | Kenner, LA (120) |
-| 4 | New Orleans, LA to Santa Clarita, CA | 1,687 | Midland, TX (99) | Roswell, NM (125) |
-| 5 | Denver, CO to Stockton, CA | 885 | Provo, UT (85) | Richfield, UT (130) |
+| 1 | Modesto, CA to Dallas, TX | 1,402 | Rio Rancho, NM (124) | Farmington, NM (135) |
+| 2 | Jacksonville, FL to Des Moines, IA | 1,024 | Clarksville, TN (129) | Franklin, TN (144) |
+| 3 | San Diego, CA to Toledo, OH | 1,936 | Pueblo, CO (110) | Salina, KS (117) |
+| 4 | Colorado Springs, CO to Corpus Christi, TX | 874 | Abilene, TX (118) | Big Spring, TX (126) |
+| 5 | Cape Coral, FL to New Orleans, LA | 547 | Clearwater, FL (61) | Largo, FL (64) |
 
 ## #228: 2027-08-12
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Columbus, GA to Winston-Salem, NC | 369 | Athens, GA (109) | Anderson, SC (130) |
-| 2 | Memphis, TN to Port St. Lucie, FL | 789 | Tallahassee, FL (104) | Dothan, AL (121) |
-| 3 | Phoenix, AZ to Detroit, MI | 1,688 | Topeka, KS (97) | Salina, KS (126) |
-| 4 | El Paso, TX to Santa Clarita, CA | 721 | Buckeye, AZ (120) | Buckeye, AZ (120) |
-| 5 | San Diego, CA to Boise, ID | 755 | Spring Valley, NV (58) | Tonopah, NV (142) |
+| 1 | Los Angeles, CA to El Paso, TX | 700 | Buckeye, AZ (136) | Queen Creek, AZ (138) |
+| 2 | Austin, TX to Greensboro, NC | 1,111 | Tuscaloosa, AL (118) | Decatur, AL (119) |
+| 3 | Albuquerque, NM to Stockton, CA | 836 | St. George, UT (135) | Washington, UT (153) |
+| 4 | Laredo, TX to San Jose, CA | 1,467 | Tempe, AZ (117) | Avondale, AZ (119) |
+| 5 | Seattle, WA to Washington, DC | 2,322 | Fargo, ND (107) | Bloomington, MN (108) |
 
 ## #229: 2027-08-13
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Philadelphia, PA to Spokane, WA | 2,145 | Fargo, ND (104) | St. Cloud, MN (124) |
-| 2 | Miami, FL to Columbus, GA | 545 | Gainesville, FL (107) | Leesburg, FL (120) |
-| 3 | New York City, NY to Tampa, FL | 1,004 | Wilmington, NC (112) | Myrtle Beach, SC (125) |
-| 4 | Cleveland, OH to Denver, CO | 1,224 | Des Moines, IA (111) | West Des Moines, IA (120) |
-| 5 | Virginia Beach, VA to Pittsburgh, PA | 329 | Alexandria, VA (87) | Linton Hall, VA (123) |
+| 1 | Spokane, WA to Richmond, VA | 2,122 | Rochester, MN (115) | Bloomington, MN (120) |
+| 2 | Des Moines, IA to Port St. Lucie, FL | 1,241 | Huntsville, AL (129) | Madison, AL (150) |
+| 3 | Stockton, CA to Lincoln, NE | 1,325 | Provo, UT (115) | Orem, UT (117) |
+| 4 | Minneapolis, MN to Fort Worth, TX | 874 | Topeka, KS (137) | Lawrence, KS (143) |
+| 5 | Charlotte, NC to Detroit, MI | 505 | Columbus, OH (72) | Canton, OH (80) |
 
 ## #230: 2027-08-14
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Orlando, FL to Oxnard, CA | 2,251 | Abilene, TX (118) | Weatherford, TX (120) |
-| 2 | Pittsburgh, PA to Des Moines, IA | 713 | South Bend, IN (110) | Calumet City, IL (121) |
-| 3 | Jacksonville, FL to Madison, WI | 978 | Knoxville, TN (97) | Cookeville, TN (122) |
-| 4 | Baltimore, MD to Cincinnati, OH | 423 | Pittsburgh, PA (58) | Parkersburg, WV (121) |
-| 5 | Austin, TX to Fresno, CA | 1,342 | Las Cruces, NM (84) | Show Low, AZ (127) |
+| 1 | Kansas City, MO to Charlotte, NC | 801 | Evansville, IN (125) | Bowling Green, KY (137) |
+| 2 | Tampa, FL to Little Rock, AR | 746 | Mobile, AL (94) | Dothan, AL (107) |
+| 3 | Augusta, GA to Tucson, AZ | 1,677 | Allen, TX (133) | Flower Mound, TX (137) |
+| 4 | Wichita, KS to Spokane, WA | 1,225 | Greeley, CO (77) | Loveland, CO (78) |
+| 5 | Fort Wayne, IN to Boston, MA | 729 | Amherst, NY (97) | Erie, PA (116) |
 
 ## #231: 2027-08-15
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Louisville, KY to Des Moines, IA | 476 | Springfield, IL (118) | Decatur, IL (120) |
-| 2 | Pittsburgh, PA to Kansas City, MO | 779 | Carmel, IN (112) | West Lafayette, IN (121) |
-| 3 | Charlotte, NC to Jacksonville, FL | 342 | Savannah, GA (104) | Pooler, GA (121) |
-| 4 | Miami, FL to Madison, WI | 1,303 | Sandy Springs, GA (118) | Roswell, GA (120) |
-| 5 | Seattle, WA to Cincinnati, OH | 1,966 | Sioux Falls, SD (72) | Pierre, SD (131) |
+| 1 | Jacksonville, FL to Charlotte, NC | 342 | Savannah, GA (120) | Hilton Head Island, SC (126) |
+| 2 | St. Louis, MO to Philadelphia, PA | 808 | Dayton, OH (120) | Hamilton, OH (130) |
+| 3 | Fort Worth, TX to Fort Wayne, IN | 888 | Springfield, MO (96) | O'Fallon, MO (100) |
+| 4 | Nashville, TN to Oklahoma City, OK | 603 | Fayetteville, AR (108) | Jonesboro, AR (125) |
+| 5 | Salt Lake City, UT to Cleveland, OH | 1,564 | Omaha, NE (98) | Sioux City, IA (143) |
 
 ## #232: 2027-08-16
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Houston, TX to Cincinnati, OH | 894 | Memphis, TN (100) | Bartlett, TN (121) |
-| 2 | Seattle, WA to San Jose, CA | 710 | Bend, OR (87) | Klamath Falls, OR (133) |
-| 3 | Jacksonville, FL to Las Vegas, NV | 1,966 | Wichita Falls, TX (115) | Lawton, OK (121) |
-| 4 | Laredo, TX to Charlotte, NC | 1,221 | Jackson, MS (112) | Pearl, MS (128) |
-| 5 | Austin, TX to Cleveland, OH | 1,184 | Little Rock, AR (90) | Jonesboro, AR (122) |
+| 1 | Richmond, VA to Colorado Springs, CO | 1,483 | Columbia, MO (132) | O'Fallon, MO (143) |
+| 2 | Dallas, TX to Fort Wayne, IN | 864 | St. Louis, MO (94) | O'Fallon, MO (98) |
+| 3 | Wichita, KS to Columbus, GA | 785 | Memphis, TN (102) | Jonesboro, AR (128) |
+| 4 | Memphis, TN to Lincoln, NE | 531 | Lee's Summit, MO (117) | Blue Springs, MO (125) |
+| 5 | Seattle, WA to Lexington, KY | 2,008 | Sioux Falls, SD (84) | Sioux City, IA (88) |
 
 ## #233: 2027-08-17
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | New York City, NY to Wichita, KS | 1,263 | Fishers, IN (121) | Fishers, IN (121) |
-| 2 | Fayetteville, NC to Modesto, CA | 2,331 | Wichita, KS (97) | Hutchinson, KS (124) |
-| 3 | Greensboro, NC to Milwaukee, WI | 646 | Dayton, OH (115) | Springfield, OH (125) |
-| 4 | Rochester, NY to Orlando, FL | 1,031 | High Point, NC (118) | Burlington, NC (125) |
-| 5 | Corpus Christi, TX to El Paso, TX | 610 | Odessa, TX (52) | Val Verde Park, TX (134) |
+| 1 | Port St. Lucie, FL to Atlanta, GA | 507 | Gainesville, FL (115) | Valdosta, GA (123) |
+| 2 | Fayetteville, NC to El Paso, TX | 1,603 | Little Rock, AR (123) | North Little Rock, AR (142) |
+| 3 | Baton Rouge, LA to Greensboro, NC | 764 | South Fulton, GA (131) | Mableton, GA (135) |
+| 4 | Tampa, FL to Columbus, OH | 831 | Athens, GA (126) | Greenville, SC (136) |
+| 5 | Toledo, OH to Colorado Springs, CO | 1,135 | Des Moines, IA (110) | St. Joseph, MO (122) |
 
 ## #234: 2027-08-18
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Richmond, VA to Orlando, FL | 663 | North Charleston, SC (114) | Goose Creek, SC (120) |
-| 2 | Kansas City, MO to Salt Lake City, UT | 923 | Greeley, CO (109) | Evans, CO (123) |
-| 3 | Columbus, OH to Jacksonville, FL | 670 | Augusta, GA (88) | Greenville, SC (123) |
-| 4 | El Paso, TX to Worcester, MA | 2,030 | St. Louis, MO (111) | St. Charles, MO (121) |
-| 5 | Indianapolis, IN to Greensboro, NC | 431 | Lexington, KY (74) | Maysville, KY (125) |
+| 1 | Modesto, CA to Columbus, GA | 2,055 | Amarillo, TX (111) | Dodge City, KS (114) |
+| 2 | New Orleans, LA to Oklahoma City, OK | 576 | Shreveport, LA (128) | Bossier City, LA (147) |
+| 3 | Sioux Falls, SD to San Francisco, CA | 1,398 | West Jordan, UT (124) | Sandy, UT (129) |
+| 4 | Austin, TX to Bakersfield, CA | 1,282 | Las Cruces, NM (119) | Alamogordo, NM (140) |
+| 5 | Boise, ID to Fresno, CA | 510 | Sparks, NV (85) | Carson City, NV (92) |
 
 ## #235: 2027-08-19
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Detroit, MI to Kansas City, MO | 643 | Peoria, IL (117) | Normal, IL (122) |
-| 2 | Raleigh, NC to New Orleans, LA | 775 | Columbus, GA (109) | Newnan, GA (121) |
-| 3 | Boston, MA to Des Moines, IA | 1,156 | Warren, MI (118) | Clinton Township, MI (121) |
-| 4 | Dallas, TX to St. Louis, MO | 548 | Fayetteville, AR (106) | Van Buren, AR (126) |
-| 5 | Fresno, CA to Augusta, GA | 2,135 | Amarillo, TX (87) | Liberal, KS (133) |
+| 1 | Omaha, NE to New York City, NY | 1,142 | South Bend, IN (134) | Elkhart, IN (149) |
+| 2 | Raleigh, NC to Columbus, OH | 375 | Roanoke, VA (124) | Charleston, WV (136) |
+| 3 | Seattle, WA to Kansas City, MO | 1,503 | Billings, MT (105) | Casper, WY (125) |
+| 4 | Lexington, KY to Chicago, IL | 315 | Fishers, IN (143) | Noblesville, IN (148) |
+| 5 | Fayetteville, NC to Corpus Christi, TX | 1,199 | Montgomery, AL (106) | Gulfport, MS (113) |
 
 ## #236: 2027-08-20
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Memphis, TN to Cleveland, OH | 630 | Louisville, KY (101) | Jeffersonville, IN (124) |
-| 2 | Louisville, KY to Buffalo, NY | 482 | Akron, OH (104) | Mansfield, OH (127) |
-| 3 | Houston, TX to New York City, NY | 1,417 | Murfreesboro, TN (109) | Cookeville, TN (127) |
-| 4 | Reno, NV to Port St. Lucie, FL | 2,405 | Norman, OK (113) | Lawton, OK (120) |
-| 5 | Salt Lake City, UT to Chicago, IL | 1,256 | Lincoln, NE (68) | Ogallala, NE (122) |
+| 1 | Buffalo, NY to Santa Clarita, CA | 2,198 | Lincoln, NE (102) | Parker, CO (103) |
+| 2 | San Antonio, TX to Atlanta, GA | 881 | Jackson, MS (119) | Monroe, LA (128) |
+| 3 | Sioux Falls, SD to Oxnard, CA | 1,363 | Boulder, CO (98) | Loveland, CO (101) |
+| 4 | Winston-Salem, NC to Omaha, NE | 917 | Springfield, IL (115) | Bloomington, IN (126) |
+| 5 | Indianapolis, IN to Lincoln, NE | 558 | Peoria, IL (106) | Quincy, IL (145) |
 
 ## #237: 2027-08-21
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Madison, WI to Los Angeles, CA | 1,668 | Centennial, CO (120) | Centennial, CO (120) |
-| 2 | Fort Worth, TX to Cleveland, OH | 1,050 | Evansville, IN (90) | Cape Girardeau, MO (128) |
-| 3 | Lexington, KY to Cape Coral, FL | 803 | Macon, GA (110) | Perry, GA (125) |
-| 4 | Laredo, TX to Bakersfield, CA | 1,269 | Tucson, AZ (88) | Douglas, AZ (125) |
-| 5 | Indianapolis, IN to Virginia Beach, VA | 587 | Roanoke, VA (83) | Charleston, WV (122) |
+| 1 | Raleigh, NC to Riverside, CA | 2,187 | Broken Arrow, OK (121) | Edmond, OK (133) |
+| 2 | Seattle, WA to San Jose, CA | 710 | Bend, OR (102) | Redding, CA (105) |
+| 3 | Charlotte, NC to Tallahassee, FL | 386 | Augusta, GA (115) | Martinez, GA (146) |
+| 4 | Cleveland, OH to Port St. Lucie, FL | 985 | Columbia, SC (135) | Gastonia, NC (138) |
+| 5 | Tucson, AZ to Stockton, CA | 707 | Enterprise, NV (92) | Apple Valley, CA (97) |
 
 ## #238: 2027-08-22
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | New York City, NY to Boise, ID | 2,147 | Rochester, MN (111) | Mankato, MN (128) |
-| 2 | Fayetteville, NC to Fort Worth, TX | 1,068 | Huntsville, AL (99) | Florence, AL (121) |
-| 3 | Colorado Springs, CO to Fresno, CA | 828 | St. George, UT (94) | Cedar City, UT (124) |
-| 4 | Houston, TX to Pittsburgh, PA | 1,137 | Clarksville, TN (100) | Muscle Shoals, AL (122) |
-| 5 | Sacramento, CA to Portland, OR | 483 | Chico, CA (68) | Klamath Falls, OR (132) |
+| 1 | Augusta, GA to Cincinnati, OH | 416 | Knoxville, TN (101) | Asheville, NC (124) |
+| 2 | Atlanta, GA to Phoenix, AZ | 1,589 | Wichita Falls, TX (137) | Lawton, OK (143) |
+| 3 | Sioux Falls, SD to Boston, MA | 1,296 | Lansing, MI (116) | Troy, MI (118) |
+| 4 | Miami, FL to Baltimore, MD | 957 | Wilmington, NC (114) | Myrtle Beach, SC (138) |
+| 5 | Greensboro, NC to Louisville, KY | 361 | Lexington, KY (81) | Johnson City, TN (104) |
 
 ## #239: 2027-08-23
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Lubbock, TX to Fort Wayne, IN | 1,054 | Springfield, MO (106) | Joplin, MO (122) |
-| 2 | Austin, TX to Little Rock, AR | 443 | Tyler, TX (120) | Tyler, TX (120) |
-| 3 | Baltimore, MD to Boston, MA | 359 | Elizabeth, NJ (117) | Greenburgh, NY (121) |
-| 4 | Lincoln, NE to Worcester, MA | 1,286 | Ann Arbor, MI (119) | Canton, MI (120) |
-| 5 | Portland, OR to Detroit, MI | 1,964 | Billings, MT (72) | Belle Fourche, SD (123) |
+| 1 | New Orleans, LA to Los Angeles, CA | 1,669 | Odessa, TX (121) | Roswell, NM (148) |
+| 2 | Wichita, KS to Fort Worth, TX | 343 | Norman, OK (138) | Moore, OK (150) |
+| 3 | St. Louis, MO to Tampa, FL | 862 | Birmingham, AL (122) | Hoover, AL (135) |
+| 4 | Augusta, GA to Minneapolis, MN | 997 | Carmel, IN (111) | Champaign, IL (133) |
+| 5 | Memphis, TN to Colorado Springs, CO | 853 | Wichita, KS (110) | Enid, OK (121) |
 
 ## #240: 2027-08-24
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Worcester, MA to Chicago, IL | 812 | Amherst, NY (102) | Erie, PA (120) |
-| 2 | Minneapolis, MN to Oxnard, CA | 1,558 | Fort Collins, CO (100) | Fruita, CO (123) |
-| 3 | Salt Lake City, UT to Toledo, OH | 1,468 | Omaha, NE (86) | Columbus, NE (124) |
-| 4 | Fresno, CA to Phoenix, AZ | 491 | Enterprise, NV (73) | Fort Irwin, CA (133) |
-| 5 | Madison, WI to Wichita, KS | 559 | Independence, MO (86) | Oskaloosa, IA (123) |
+| 1 | New York City, NY to Raleigh, NC | 424 | Richmond, VA (104) | Waldorf, MD (126) |
+| 2 | Toledo, OH to Sioux Falls, SD | 682 | Rockford, IL (121) | Janesville, WI (143) |
+| 3 | Miami, FL to Tallahassee, FL | 407 | Brandon, FL (140) | Wesley Chapel, FL (149) |
+| 4 | Cincinnati, OH to Worcester, MA | 700 | Pittsburgh, PA (104) | Harrisburg, PA (112) |
+| 5 | Bakersfield, CA to Cleveland, OH | 2,047 | Centennial, CO (110) | Highlands Ranch, CO (111) |
 
 ## #241: 2027-08-25
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Corpus Christi, TX to Des Moines, IA | 977 | Broken Arrow, OK (103) | Muskogee, OK (121) |
-| 2 | Madison, WI to Kansas City, MO | 385 | Cedar Rapids, IA (95) | Ottumwa, IA (132) |
-| 3 | Portland, OR to Laredo, TX | 1,778 | Rio Rancho, NM (86) | Cortez, CO (130) |
-| 4 | Riverside, CA to Omaha, NE | 1,274 | Pueblo, CO (93) | Montrose, CO (127) |
-| 5 | Bakersfield, CA to Spokane, WA | 853 | Sparks, NV (74) | Winnemucca, NV (133) |
+| 1 | San Antonio, TX to Jacksonville, FL | 1,010 | Metairie, LA (136) | Gulfport, MS (141) |
+| 2 | Laredo, TX to New Orleans, LA | 596 | League City, TX (112) | Texas City, TX (134) |
+| 3 | Atlanta, GA to Raleigh, NC | 355 | Concord, NC (114) | Gastonia, NC (131) |
+| 4 | Miami, FL to Los Angeles, CA | 2,335 | Georgetown, TX (137) | Temple, TX (141) |
+| 5 | Boise, ID to Omaha, NE | 1,043 | Fort Collins, CO (57) | Loveland, CO (58) |
 
 ## #242: 2027-08-26
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Houston, TX to Fayetteville, NC | 1,027 | Tuscaloosa, AL (111) | Prattville, AL (120) |
-| 2 | Memphis, TN to Austin, TX | 560 | Shreveport, LA (110) | Marshall, TX (133) |
-| 3 | Omaha, NE to San Jose, CA | 1,408 | Provo, UT (99) | Fruita, CO (120) |
-| 4 | Buffalo, NY to El Paso, TX | 1,690 | Columbia, MO (110) | Jefferson City, MO (121) |
-| 5 | Worcester, MA to Pittsburgh, PA | 443 | Allentown, PA (80) | Scranton, PA (123) |
+| 1 | Washington, DC to Milwaukee, WI | 635 | Akron, OH (123) | Parma, OH (134) |
+| 2 | Jacksonville, FL to Worcester, MA | 989 | Suffolk, VA (139) | Rocky Mount, NC (148) |
+| 3 | Atlanta, GA to Stockton, CA | 2,073 | Pueblo, CO (119) | Security-Widefield, CO (124) |
+| 4 | Fort Worth, TX to Oxnard, CA | 1,262 | Rio Rancho, NM (94) | Roswell, NM (103) |
+| 5 | Indianapolis, IN to Baton Rouge, LA | 704 | Clarksville, TN (94) | Jackson, TN (146) |
 
 ## #243: 2027-08-27
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Colorado Springs, CO to Laredo, TX | 840 | Lubbock, TX (110) | Big Spring, TX (124) |
-| 2 | Fort Wayne, IN to Cape Coral, FL | 1,023 | Athens, GA (119) | Gainesville, GA (124) |
-| 3 | Washington, DC to Oxnard, CA | 2,341 | Topeka, KS (100) | Salina, KS (124) |
-| 4 | Columbus, OH to Albuquerque, NM | 1,335 | Lee's Summit, MO (109) | Raymore, MO (124) |
-| 5 | San Diego, CA to Lubbock, TX | 887 | Tempe, AZ (89) | Gold Canyon, AZ (120) |
+| 1 | Richmond, VA to Tampa, FL | 724 | North Charleston, SC (139) | Mount Pleasant, SC (143) |
+| 2 | Baton Rouge, LA to Buffalo, NY | 1,095 | Murfreesboro, TN (123) | Franklin, TN (128) |
+| 3 | Cape Coral, FL to Los Angeles, CA | 2,214 | Abilene, TX (129) | San Angelo, TX (138) |
+| 4 | Orlando, FL to Wichita, KS | 1,117 | Tuscaloosa, AL (125) | Tupelo, MS (138) |
+| 5 | Cincinnati, OH to Winston-Salem, NC | 314 | High Point, NC (59) | Johnson City, TN (73) |
 
 ## #244: 2027-08-28
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Fort Worth, TX to Tampa, FL | 945 | Metairie, LA (105) | Gulfport, MS (122) |
-| 2 | Philadelphia, PA to Minneapolis, MN | 983 | Lansing, MI (117) | Troy, MI (121) |
-| 3 | Sacramento, CA to Riverside, CA | 393 | Visalia, CA (118) | Tulare, CA (125) |
-| 4 | Las Vegas, NV to Cape Coral, FL | 2,056 | Richardson, TX (112) | Mansfield, TX (122) |
-| 5 | Phoenix, AZ to San Jose, CA | 615 | Victorville, CA (81) | Ridgecrest, CA (126) |
+| 1 | Boise, ID to Tucson, AZ | 838 | St. George, UT (128) | Cedar City, UT (158) |
+| 2 | Riverside, CA to Sacramento, CA | 393 | Visalia, CA (136) | Tulare, CA (149) |
+| 3 | Cape Coral, FL to Indianapolis, IN | 944 | Sandy Springs, GA (134) | Roswell, GA (135) |
+| 4 | Philadelphia, PA to Spokane, WA | 2,145 | Fargo, ND (120) | Bloomington, MN (132) |
+| 5 | Kansas City, MO to Denver, CO | 557 | Topeka, KS (61) | Manhattan, KS (87) |
 
 ## #245: 2027-08-29
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Atlanta, GA to Virginia Beach, VA | 520 | Concord, NC (119) | Kannapolis, NC (122) |
-| 2 | Cape Coral, FL to Richmond, VA | 803 | Charleston, SC (110) | Hanahan, SC (123) |
-| 3 | Santa Clarita, CA to Corpus Christi, TX | 1,328 | Las Cruces, NM (100) | Horizon City, TX (120) |
-| 4 | Jacksonville, FL to Indianapolis, IN | 700 | Knoxville, TN (106) | Maryville, TN (126) |
-| 5 | Spokane, WA to Pittsburgh, PA | 1,904 | Fargo, ND (93) | Aberdeen, SD (130) |
+| 1 | Phoenix, AZ to Baton Rouge, LA | 1,240 | Midland, TX (130) | Hobbs, NM (144) |
+| 2 | Columbus, GA to Cincinnati, OH | 461 | Chattanooga, TN (111) | Cleveland, TN (147) |
+| 3 | Worcester, MA to Tallahassee, FL | 1,070 | Cary, NC (125) | Apex, NC (140) |
+| 4 | Albuquerque, NM to Salt Lake City, UT | 485 | Provo, UT (61) | Grand Junction, CO (89) |
+| 5 | Seattle, WA to Huntsville, AL | 2,037 | Greeley, CO (73) | Rapid City, SD (122) |
 
 ## #246: 2027-08-30
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Austin, TX to Lubbock, TX | 332 | Abilene, TX (104) | Sweetwater, TX (127) |
-| 2 | Stockton, CA to Boston, MA | 2,631 | Sioux Falls, SD (111) | Norfolk, NE (124) |
-| 3 | New York City, NY to Raleigh, NC | 424 | Richmond, VA (93) | Easton, MD (131) |
-| 4 | Sioux Falls, SD to Riverside, CA | 1,291 | Boulder, CO (97) | Grand Junction, CO (122) |
-| 5 | Philadelphia, PA to Columbus, OH | 415 | Pittsburgh, PA (93) | Cumberland, MD (124) |
+| 1 | Cape Coral, FL to Tulsa, OK | 1,059 | Mobile, AL (121) | Pensacola, FL (131) |
+| 2 | Boston, MA to Des Moines, IA | 1,156 | Dearborn, MI (138) | Clinton Township, MI (142) |
+| 3 | Worcester, MA to Washington, DC | 360 | Edison, NJ (142) | Clifton, NJ (143) |
+| 4 | Nashville, TN to Wichita, KS | 592 | Springfield, MO (118) | Nixa, MO (149) |
+| 5 | Rochester, NY to Boise, ID | 1,920 | St. Paul, MN (98) | Bloomington, MN (119) |
 
 ## #247: 2027-08-31
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Omaha, NE to New Orleans, LA | 847 | Little Rock, AR (106) | Conway, AR (122) |
-| 2 | Pittsburgh, PA to Austin, TX | 1,219 | Memphis, TN (101) | Jackson, TN (121) |
-| 3 | Port St. Lucie, FL to Stockton, CA | 2,472 | Wichita Falls, TX (118) | Duncan, OK (126) |
-| 4 | Fort Worth, TX to Atlanta, GA | 750 | Jackson, MS (78) | Greenville, MS (134) |
-| 5 | Detroit, MI to Charlotte, NC | 505 | Columbus, OH (71) | Charleston, WV (124) |
+| 1 | Spokane, WA to Cincinnati, OH | 1,739 | Sioux Falls, SD (105) | Aberdeen, SD (137) |
+| 2 | San Antonio, TX to Washington, DC | 1,385 | Huntsville, AL (111) | Franklin, TN (120) |
+| 3 | New York City, NY to Tulsa, OK | 1,227 | Dayton, OH (121) | Bloomington, IN (135) |
+| 4 | Indianapolis, IN to Little Rock, AR | 484 | Evansville, IN (95) | Jonesboro, AR (98) |
+| 5 | Louisville, KY to Wichita, KS | 631 | St. Louis, MO (101) | O'Fallon, MO (116) |
 
 ## #248: 2027-09-01
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Madison, WI to Lincoln, NE | 405 | Des Moines, IA (107) | Ames, IA (120) |
-| 2 | Omaha, NE to Louisville, KY | 579 | Springfield, IL (109) | Quincy, IL (125) |
-| 3 | Jacksonville, FL to Houston, TX | 820 | Mobile, AL (107) | Gulfport, MS (121) |
-| 4 | San Antonio, TX to San Francisco, CA | 1,488 | Scottsdale, AZ (82) | Payson, AZ (128) |
-| 5 | Nashville, TN to Las Vegas, NV | 1,576 | Wichita, KS (75) | Liberal, KS (137) |
+| 1 | Port St. Lucie, FL to Las Vegas, NV | 2,122 | Richardson, TX (141) | Mansfield, TX (144) |
+| 2 | Huntsville, AL to Lincoln, NE | 691 | Columbia, MO (113) | Jefferson City, MO (145) |
+| 3 | Orlando, FL to Greensboro, NC | 529 | Savannah, GA (126) | Goose Creek, SC (137) |
+| 4 | Fort Wayne, IN to Tampa, FL | 923 | Athens, GA (134) | Johns Creek, GA (135) |
+| 5 | Cincinnati, OH to Fort Worth, TX | 841 | Little Rock, AR (98) | Jonesboro, AR (139) |
 
 ## #249: 2027-09-02
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Baton Rouge, LA to Fayetteville, NC | 782 | South Fulton, GA (109) | Auburn, AL (121) |
-| 2 | Detroit, MI to San Francisco, CA | 2,087 | Greeley, CO (99) | Laramie, WY (121) |
-| 3 | Tallahassee, FL to Charlotte, NC | 386 | Augusta, GA (102) | Evans, GA (120) |
-| 4 | Stockton, CA to Las Vegas, NV | 361 | Clovis, CA (76) | Mammoth Lakes, CA (124) |
-| 5 | Augusta, GA to Toledo, OH | 573 | Dayton, OH (60) | Ashland, KY (122) |
+| 1 | New Orleans, LA to Raleigh, NC | 775 | South Fulton, GA (127) | Auburn, AL (137) |
+| 2 | Houston, TX to Memphis, TN | 484 | Shreveport, LA (103) | Bossier City, LA (119) |
+| 3 | Austin, TX to Tulsa, OK | 419 | Lewisville, TX (137) | Flower Mound, TX (145) |
+| 4 | Bakersfield, CA to Huntsville, AL | 1,827 | Amarillo, TX (114) | Liberal, KS (143) |
+| 5 | Little Rock, AR to Miami, FL | 950 | Tallahassee, FL (95) | Dothan, AL (119) |
 
 ## #250: 2027-09-03
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Madison, WI to Columbus, OH | 395 | South Bend, IN (121) | South Bend, IN (121) |
-| 2 | Laredo, TX to Augusta, GA | 1,120 | Baton Rouge, LA (112) | Central, LA (132) |
-| 3 | Pittsburgh, PA to Memphis, TN | 659 | Lexington, KY (105) | Georgetown, KY (126) |
-| 4 | Lubbock, TX to Milwaukee, WI | 997 | Olathe, KS (116) | Shawnee, KS (121) |
-| 5 | Nashville, TN to Oxnard, CA | 1,826 | Amarillo, TX (93) | Dumas, TX (131) |
+| 1 | San Diego, CA to Austin, TX | 1,155 | Las Cruces, NM (131) | Socorro, TX (154) |
+| 2 | Virginia Beach, VA to Tucson, AZ | 2,003 | Fayetteville, AR (141) | Springdale, AR (142) |
+| 3 | Corpus Christi, TX to Columbus, GA | 808 | Lafayette, LA (135) | Laplace, LA (149) |
+| 4 | Seattle, WA to Des Moines, IA | 1,463 | Billings, MT (135) | Sheridan, WY (161) |
+| 5 | Louisville, KY to Richmond, VA | 455 | Roanoke, VA (97) | Huntington, WV (135) |
 
 ## #251: 2027-09-04
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Cape Coral, FL to Worcester, MA | 1,227 | Wilmington, NC (116) | Jacksonville, NC (124) |
-| 2 | Little Rock, AR to Chicago, IL | 551 | St. Louis, MO (109) | Belleville, IL (129) |
-| 3 | New Orleans, LA to Salt Lake City, UT | 1,432 | Norman, OK (89) | Pampa, TX (130) |
-| 4 | Raleigh, NC to Tucson, AZ | 1,857 | Fayetteville, AR (106) | Fort Smith, AR (120) |
-| 5 | Des Moines, IA to Colorado Springs, CO | 621 | Lincoln, NE (75) | Kearney, NE (127) |
+| 1 | Columbus, GA to Spokane, WA | 1,990 | Lincoln, NE (101) | Bellevue, NE (105) |
+| 2 | Columbus, OH to St. Louis, MO | 396 | Fishers, IN (116) | Bloomington, IN (143) |
+| 3 | Louisville, KY to Sioux Falls, SD | 679 | Davenport, IA (125) | Iowa City, IA (137) |
+| 4 | Fort Worth, TX to Atlanta, GA | 750 | Jackson, MS (89) | Monroe, LA (116) |
+| 5 | Salt Lake City, UT to Sacramento, CA | 532 | Sparks, NV (79) | Carson City, NV (88) |
 
 ## #252: 2027-09-05
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Tulsa, OK to Philadelphia, PA | 1,160 | Evansville, IN (106) | Jeffersonville, IN (126) |
-| 2 | Washington, DC to Des Moines, IA | 892 | Fishers, IN (103) | Muncie, IN (120) |
-| 3 | Louisville, KY to San Jose, CA | 1,961 | Centennial, CO (116) | Castle Rock, CO (121) |
-| 4 | Baton Rouge, LA to Buffalo, NY | 1,095 | Murfreesboro, TN (107) | Gallatin, TN (120) |
-| 5 | Rochester, NY to Columbus, GA | 841 | Roanoke, VA (73) | Charleston, WV (124) |
+| 1 | Houston, TX to Lubbock, TX | 464 | Killeen, TX (119) | Copperas Cove, TX (145) |
+| 2 | Cincinnati, OH to Des Moines, IA | 508 | Peoria, IL (135) | Champaign, IL (137) |
+| 3 | Denver, CO to Laredo, TX | 902 | Lubbock, TX (125) | Clovis, NM (133) |
+| 4 | Riverside, CA to Greensboro, NC | 2,120 | Broken Arrow, OK (113) | Edmond, OK (127) |
+| 5 | Lincoln, NE to Fresno, CA | 1,272 | Boulder, CO (103) | Broomfield, CO (105) |
 
 ## #253: 2027-09-06
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | New Orleans, LA to Pittsburgh, PA | 920 | Chattanooga, TN (115) | Cleveland, TN (122) |
-| 2 | Virginia Beach, VA to Spokane, WA | 2,217 | Rochester, MN (107) | Mankato, MN (127) |
-| 3 | Reno, NV to Tucson, AZ | 708 | Spring Valley, NV (116) | Whitney, NV (129) |
-| 4 | Tulsa, OK to Charlotte, NC | 852 | Clarksville, TN (97) | Jackson, TN (120) |
-| 5 | San Jose, CA to Colorado Springs, CO | 933 | St. George, UT (81) | Enoch, UT (128) |
+| 1 | Columbus, OH to Nashville, TN | 333 | Lexington, KY (110) | Jeffersonville, IN (117) |
+| 2 | Omaha, NE to Rochester, NY | 945 | Elgin, IL (125) | Kenosha, WI (139) |
+| 3 | Baton Rouge, LA to Philadelphia, PA | 1,115 | Knoxville, TN (122) | Asheville, NC (133) |
+| 4 | Modesto, CA to Port St. Lucie, FL | 2,454 | Wichita Falls, TX (140) | Southlake, TX (142) |
+| 5 | New York City, NY to Detroit, MI | 481 | Allentown, PA (72) | Erie, PA (113) |
 
 ## #254: 2027-09-07
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Fort Wayne, IN to Kansas City, MO | 518 | Peoria, IL (109) | Pekin, IL (125) |
-| 2 | Pittsburgh, PA to Denver, CO | 1,317 | Davenport, IA (99) | Burlington, IA (127) |
-| 3 | Tampa, FL to Albuquerque, NM | 1,503 | Tyler, TX (115) | Longview, TX (120) |
-| 4 | Columbus, OH to New Orleans, LA | 798 | Huntsville, AL (112) | Madison, AL (124) |
-| 5 | Sioux Falls, SD to San Diego, CA | 1,333 | Arvada, CO (93) | Montrose, CO (136) |
+| 1 | Denver, CO to Memphis, TN | 877 | Wichita, KS (117) | Hutchinson, KS (154) |
+| 2 | Greensboro, NC to San Diego, CA | 2,130 | Norman, OK (125) | Edmond, OK (138) |
+| 3 | Colorado Springs, CO to Washington, DC | 1,489 | Springfield, IL (134) | Wentzville, MO (137) |
+| 4 | Boston, MA to Cape Coral, FL | 1,253 | Wilmington, NC (130) | Jacksonville, NC (146) |
+| 5 | Spokane, WA to San Francisco, CA | 728 | Bend, OR (84) | Redmond, OR (94) |
 
 ## #255: 2027-09-08
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Huntsville, AL to Miami, FL | 727 | Gainesville, FL (104) | Valdosta, GA (122) |
-| 2 | Wichita, KS to Minneapolis, MN | 546 | Omaha, NE (101) | Bellevue, NE (120) |
-| 3 | Oklahoma City, OK to Spokane, WA | 1,323 | Fort Collins, CO (98) | Laramie, WY (126) |
-| 4 | Chicago, IL to Seattle, WA | 1,733 | Billings, MT (81) | Miles City, MT (136) |
-| 5 | Fresno, CA to Portland, OR | 625 | Chico, CA (80) | Susanville, CA (131) |
+| 1 | Virginia Beach, VA to Houston, TX | 1,219 | Birmingham, AL (128) | Hoover, AL (143) |
+| 2 | Austin, TX to Wichita, KS | 514 | Denton, TX (116) | Flower Mound, TX (121) |
+| 3 | Minneapolis, MN to Louisville, KY | 605 | Rockford, IL (120) | Dubuque, IA (127) |
+| 4 | Tallahassee, FL to Richmond, VA | 628 | Columbia, SC (137) | Sumter, SC (143) |
+| 5 | Oxnard, CA to Buffalo, NY | 2,236 | Centennial, CO (100) | Highlands Ranch, CO (101) |
 
 ## #256: 2027-09-09
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Milwaukee, WI to Dallas, TX | 858 | Springfield, MO (109) | Jefferson City, MO (125) |
-| 2 | San Antonio, TX to Reno, NV | 1,396 | Rio Rancho, NM (95) | Gallup, NM (131) |
-| 3 | Portland, OR to Los Angeles, CA | 826 | Sparks, NV (116) | Carson City, NV (120) |
-| 4 | Boise, ID to Port St. Lucie, FL | 2,286 | Broken Arrow, OK (115) | Owasso, OK (127) |
-| 5 | San Francisco, CA to Tulsa, OK | 1,458 | Pueblo, CO (70) | Durango, CO (128) |
+| 1 | Sioux Falls, SD to Madison, WI | 370 | Rochester, MN (101) | Mankato, MN (104) |
+| 2 | Charlotte, NC to Minneapolis, MN | 939 | Carmel, IN (140) | Noblesville, IN (145) |
+| 3 | Tucson, AZ to Port St. Lucie, FL | 1,859 | Conroe, TX (138) | The Woodlands, TX (139) |
+| 4 | Richmond, VA to Detroit, MI | 443 | Pittsburgh, PA (110) | Canton, OH (120) |
+| 5 | Las Vegas, NV to Houston, TX | 1,226 | Odessa, TX (97) | Roswell, NM (156) |
 
 ## #257: 2027-09-10
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Tampa, FL to Kansas City, MO | 1,038 | Tuscaloosa, AL (117) | Tupelo, MS (127) |
-| 2 | Baton Rouge, LA to San Diego, CA | 1,533 | Odessa, TX (109) | Hobbs, NM (122) |
-| 3 | New York City, NY to Tallahassee, FL | 914 | High Point, NC (112) | Burlington, NC (123) |
-| 4 | Rochester, NY to Lexington, KY | 507 | Akron, OH (101) | Canton, OH (121) |
-| 5 | Memphis, TN to Houston, TX | 484 | Shreveport, LA (90) | Ruston, LA (135) |
+| 1 | Indianapolis, IN to New Orleans, LA | 713 | Clarksville, TN (100) | Franklin, TN (105) |
+| 2 | Wichita, KS to Phoenix, AZ | 877 | Rio Rancho, NM (119) | Santa Fe, NM (137) |
+| 3 | Tampa, FL to Memphis, TN | 668 | Montgomery, AL (118) | Dothan, AL (141) |
+| 4 | Columbus, OH to Bakersfield, CA | 1,982 | Pueblo, CO (115) | Parker, CO (116) |
+| 5 | Baton Rouge, LA to Cape Coral, FL | 621 | Metairie, LA (58) | Largo, FL (59) |
 
 ## #258: 2027-09-11
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Tallahassee, FL to Albuquerque, NM | 1,336 | Allen, TX (108) | Texarkana, TX (122) |
-| 2 | Sacramento, CA to Lincoln, NE | 1,324 | Provo, UT (102) | Mapleton, UT (120) |
-| 3 | Tampa, FL to Indianapolis, IN | 844 | Sandy Springs, GA (120) | Sandy Springs, GA (120) |
-| 4 | Tulsa, OK to Laredo, TX | 632 | Killeen, TX (107) | Copperas Cove, TX (122) |
-| 5 | Columbus, OH to Las Vegas, NV | 1,758 | Topeka, KS (87) | Hays, KS (134) |
+| 1 | Riverside, CA to Tallahassee, FL | 1,943 | Abilene, TX (126) | Weatherford, TX (134) |
+| 2 | Chicago, IL to Baton Rouge, LA | 812 | Memphis, TN (98) | Jonesboro, AR (116) |
+| 3 | San Antonio, TX to Fayetteville, NC | 1,208 | Tuscaloosa, AL (128) | Vestavia Hills, AL (130) |
+| 4 | Los Angeles, CA to Phoenix, AZ | 357 | Menifee, CA (89) | Hemet, CA (98) |
+| 5 | Boise, ID to San Diego, CA | 755 | Spring Valley, NV (66) | Whitney, NV (74) |
 
 ## #259: 2027-09-12
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Jacksonville, FL to Lexington, KY | 553 | Athens, GA (112) | Anderson, SC (123) |
-| 2 | Miami, FL to Dallas, TX | 1,110 | Metairie, LA (98) | Pascagoula, MS (121) |
-| 3 | St. Louis, MO to Lincoln, NE | 375 | Columbia, MO (89) | Moberly, MO (125) |
-| 4 | Riverside, CA to Phoenix, AZ | 308 | Buckeye, AZ (68) | Blythe, CA (136) |
-| 5 | Sacramento, CA to Minneapolis, MN | 1,511 | Salt Lake City, UT (70) | Riverton, WY (138) |
+| 1 | Chicago, IL to Columbus, GA | 665 | Murfreesboro, TN (108) | Bowling Green, KY (145) |
+| 2 | Tampa, FL to El Paso, TX | 1,461 | Beaumont, TX (138) | Lake Charles, LA (143) |
+| 3 | Reno, NV to Charlotte, NC | 2,143 | Topeka, KS (103) | Manhattan, KS (126) |
+| 4 | Des Moines, IA to Stockton, CA | 1,485 | Fort Collins, CO (109) | Longmont, CO (112) |
+| 5 | Riverside, CA to Colorado Springs, CO | 776 | St. George, UT (80) | Flagstaff, AZ (99) |
 
 ## #260: 2027-09-13
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Baton Rouge, LA to Tucson, AZ | 1,170 | Midland, TX (112) | West Odessa, TX (123) |
-| 2 | San Francisco, CA to Corpus Christi, TX | 1,602 | Las Cruces, NM (98) | Payson, AZ (120) |
-| 3 | Greensboro, NC to Port St. Lucie, FL | 607 | Charleston, SC (103) | James Island, SC (126) |
-| 4 | Toledo, OH to Huntsville, AL | 506 | Cincinnati, OH (96) | Frankfort, KY (131) |
-| 5 | Worcester, MA to Fort Wayne, IN | 691 | Amherst, NY (80) | Jamestown, NY (126) |
+| 1 | Richmond, VA to Augusta, GA | 379 | High Point, NC (125) | Burlington, NC (140) |
+| 2 | Columbus, OH to Milwaukee, WI | 331 | South Bend, IN (125) | Elkhart, IN (147) |
+| 3 | Fresno, CA to Pittsburgh, PA | 2,145 | Greeley, CO (103) | Broomfield, CO (104) |
+| 4 | San Diego, CA to Tucson, AZ | 365 | Buckeye, AZ (71) | Yuma, AZ (135) |
+| 5 | Denver, CO to Sacramento, CA | 887 | Provo, UT (110) | Orem, UT (111) |
 
 ## #261: 2027-09-14
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Toledo, OH to Washington, DC | 393 | Pittsburgh, PA (108) | Mount Lebanon, PA (131) |
-| 2 | Tallahassee, FL to Richmond, VA | 628 | Columbia, SC (118) | Aiken, SC (124) |
-| 3 | Detroit, MI to El Paso, TX | 1,478 | Lee's Summit, MO (103) | Bartlesville, OK (120) |
-| 4 | Columbus, GA to Buffalo, NY | 794 | Knoxville, TN (75) | Charleston, WV (122) |
-| 5 | Rochester, NY to Stockton, CA | 2,294 | Sioux Falls, SD (91) | Yankton, SD (122) |
+| 1 | Lexington, KY to Colorado Springs, CO | 1,101 | Lee's Summit, MO (142) | Shawnee, KS (150) |
+| 2 | Augusta, GA to Denver, CO | 1,343 | Springfield, MO (133) | Joplin, MO (141) |
+| 3 | Washington, DC to Columbus, GA | 629 | Concord, NC (123) | Gastonia, NC (138) |
+| 4 | El Paso, TX to Dallas, TX | 570 | Midland, TX (129) | West Odessa, TX (148) |
+| 5 | Cleveland, OH to Seattle, WA | 2,021 | Fargo, ND (97) | Bismarck, ND (145) |
 
 ## #262: 2027-09-15
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Oklahoma City, OK to Huntsville, AL | 620 | Little Rock, AR (103) | Conway, AR (123) |
-| 2 | New York City, NY to Sioux Falls, SD | 1,177 | Lansing, MI (119) | Wyoming, MI (122) |
-| 3 | Phoenix, AZ to Worcester, MA | 2,257 | Independence, MO (116) | Blue Springs, MO (121) |
-| 4 | Baton Rouge, LA to Milwaukee, WI | 889 | Memphis, TN (86) | Cape Girardeau, MO (127) |
-| 5 | Tulsa, OK to Tallahassee, FL | 782 | Jackson, MS (82) | Clarksdale, MS (125) |
+| 1 | Little Rock, AR to Rochester, NY | 977 | Dayton, OH (127) | Bloomington, IN (132) |
+| 2 | Columbus, GA to Baton Rouge, LA | 391 | Mobile, AL (92) | Hattiesburg, MS (131) |
+| 3 | Columbus, OH to Boise, ID | 1,718 | Sioux Falls, SD (106) | Sioux City, IA (125) |
+| 4 | Tulsa, OK to Pittsburgh, PA | 915 | Evansville, IN (120) | Bloomington, IN (126) |
+| 5 | Raleigh, NC to Miami, FL | 697 | Charleston, SC (87) | Mount Pleasant, SC (94) |
 
 ## #263: 2027-09-16
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Buffalo, NY to Chicago, IL | 453 | Dearborn, MI (120) | Dearborn, MI (120) |
-| 2 | El Paso, TX to Little Rock, AR | 845 | Wichita Falls, TX (111) | Burkburnett, TX (126) |
-| 3 | Riverside, CA to Tampa, FL | 2,101 | Abilene, TX (118) | Big Spring, TX (122) |
-| 4 | Cincinnati, OH to Lincoln, NE | 653 | Springfield, IL (113) | Quincy, IL (120) |
-| 5 | Lubbock, TX to Kansas City, MO | 556 | Wichita, KS (80) | Enid, OK (123) |
+| 1 | Colorado Springs, CO to Virginia Beach, VA | 1,573 | St. Louis, MO (124) | O'Fallon, MO (143) |
+| 2 | Portland, OR to Stockton, CA | 528 | Chico, CA (92) | Redding, CA (113) |
+| 3 | Minneapolis, MN to Washington, DC | 932 | Ann Arbor, MI (130) | Kalamazoo, MI (143) |
+| 4 | Huntsville, AL to Dallas, TX | 602 | Little Rock, AR (91) | North Little Rock, AR (104) |
+| 5 | Lincoln, NE to Atlanta, GA | 831 | Columbia, MO (96) | O'Fallon, MO (105) |
 
 ## #264: 2027-09-17
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Milwaukee, WI to Omaha, NE | 429 | Cedar Rapids, IA (113) | Marion, IA (124) |
-| 2 | Orlando, FL to Little Rock, AR | 771 | Montgomery, AL (99) | Enterprise, AL (126) |
-| 3 | Huntsville, AL to Tampa, FL | 528 | Tallahassee, FL (100) | Thomasville, GA (129) |
-| 4 | Detroit, MI to Jacksonville, FL | 833 | Concord, NC (73) | Johnson City, TN (125) |
-| 5 | Reno, NV to Fort Wayne, IN | 1,818 | Greeley, CO (94) | Scottsbluff, NE (136) |
+| 1 | Toledo, OH to Miami, FL | 1,115 | Augusta, GA (128) | Greenville, SC (133) |
+| 2 | Virginia Beach, VA to Boise, ID | 2,151 | Des Moines, IA (124) | Sioux City, IA (140) |
+| 3 | El Paso, TX to Kansas City, MO | 839 | Amarillo, TX (121) | Plainview, TX (132) |
+| 4 | Riverside, CA to Stockton, CA | 352 | Visalia, CA (129) | Tulare, CA (147) |
+| 5 | San Francisco, CA to Oxnard, CA | 307 | Salinas, CA (108) | Gilroy, CA (115) |
 
 ## #265: 2027-09-18
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | San Diego, CA to Fresno, CA | 316 | Lancaster, CA (113) | Altadena, CA (120) |
-| 2 | Lincoln, NE to El Paso, TX | 829 | Amarillo, TX (91) | Liberal, KS (125) |
-| 3 | Colorado Springs, CO to Worcester, MA | 1,739 | Elgin, IL (119) | Cicero, IL (121) |
-| 4 | Madison, WI to Augusta, GA | 775 | Louisville, KY (102) | Jeffersonville, IN (125) |
-| 5 | St. Louis, MO to Greensboro, NC | 598 | Lexington, KY (94) | Elizabethtown, KY (123) |
+| 1 | Chicago, IL to Portland, OR | 1,754 | Billings, MT (105) | Rapid City, SD (130) |
+| 2 | Laredo, TX to Lexington, KY | 1,132 | Shreveport, LA (118) | Bossier City, LA (136) |
+| 3 | Columbus, GA to Tampa, FL | 347 | Tallahassee, FL (114) | Valdosta, GA (118) |
+| 4 | Stockton, CA to San Antonio, TX | 1,432 | Las Cruces, NM (94) | Flagstaff, AZ (121) |
+| 5 | Augusta, GA to Pittsburgh, PA | 494 | Roanoke, VA (104) | Huntersville, NC (105) |
 
 ## #266: 2027-09-19
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Tallahassee, FL to Colorado Springs, CO | 1,300 | Fayetteville, AR (104) | Fort Smith, AR (121) |
-| 2 | Madison, WI to Raleigh, NC | 763 | Dayton, OH (117) | Springfield, OH (123) |
-| 3 | Sacramento, CA to Kansas City, MO | 1,444 | Boulder, CO (97) | Clifton, CO (130) |
-| 4 | Tulsa, OK to Lubbock, TX | 377 | Norman, OK (88) | Altus, OK (133) |
-| 5 | Boise, ID to Lexington, KY | 1,693 | Lincoln, NE (87) | York, NE (123) |
+| 1 | Lincoln, NE to Detroit, MI | 711 | Davenport, IA (138) | DeKalb, IL (148) |
+| 2 | Chicago, IL to Miami, FL | 1,189 | Athens, GA (138) | Johns Creek, GA (140) |
+| 3 | Dallas, TX to Columbus, GA | 688 | Jackson, MS (121) | Monroe, LA (138) |
+| 4 | Los Angeles, CA to Seattle, WA | 960 | Sparks, NV (125) | Carson City, NV (127) |
+| 5 | Buffalo, NY to San Diego, CA | 2,184 | Lincoln, NE (99) | St. Joseph, MO (103) |
 
 ## #267: 2027-09-20
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Des Moines, IA to Toledo, OH | 519 | Aurora, IL (116) | Bolingbrook, IL (122) |
-| 2 | Atlanta, GA to Washington, DC | 542 | Roanoke, VA (103) | Clemmons, NC (120) |
-| 3 | Fayetteville, NC to Columbus, GA | 394 | Augusta, GA (108) | Martinez, GA (127) |
-| 4 | Sacramento, CA to Winston-Salem, NC | 2,254 | Centennial, CO (89) | Hays, KS (132) |
-| 5 | Fort Worth, TX to Columbus, OH | 939 | Evansville, IN (77) | Paragould, AR (126) |
+| 1 | Richmond, VA to Phoenix, AZ | 1,956 | Broken Arrow, OK (131) | Springdale, AR (133) |
+| 2 | Sioux Falls, SD to Lexington, KY | 746 | Peoria, IL (136) | Normal, IL (138) |
+| 3 | Tallahassee, FL to Colorado Springs, CO | 1,300 | Fayetteville, AR (122) | Fort Smith, AR (144) |
+| 4 | Reno, NV to Spokane, WA | 574 | Nampa, ID (66) | Pasco, WA (70) |
+| 5 | Winston-Salem, NC to Fort Worth, TX | 1,000 | Huntsville, AL (99) | Franklin, TN (101) |
 
 ## #268: 2027-09-21
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Wichita, KS to Cincinnati, OH | 701 | St. Louis, MO (108) | O'Fallon, MO (120) |
-| 2 | Tallahassee, FL to Bakersfield, CA | 2,033 | Lubbock, TX (106) | Plainview, TX (135) |
-| 3 | Atlanta, GA to St. Louis, MO | 467 | Clarksville, TN (113) | Franklin, TN (120) |
-| 4 | Baltimore, MD to Cape Coral, FL | 932 | North Charleston, SC (115) | Goose Creek, SC (121) |
-| 5 | Los Angeles, CA to Colorado Springs, CO | 815 | St. George, UT (82) | Tuba City, AZ (128) |
+| 1 | Bakersfield, CA to Jacksonville, FL | 2,183 | Wichita Falls, TX (137) | Ardmore, OK (146) |
+| 2 | Cincinnati, OH to Atlanta, GA | 372 | Knoxville, TN (112) | Richmond, KY (120) |
+| 3 | Fort Wayne, IN to Columbus, GA | 599 | Lexington, KY (96) | Jeffersonville, IN (112) |
+| 4 | Fresno, CA to San Diego, CA | 316 | Burbank, CA (131) | Alhambra, CA (132) |
+| 5 | Fayetteville, NC to Worcester, MA | 627 | Hampton, VA (95) | Trenton, NJ (107) |
 
 ## #269: 2027-09-22
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Orlando, FL to Worcester, MA | 1,089 | Suffolk, VA (108) | Greenville, NC (120) |
-| 2 | Sioux Falls, SD to Port St. Lucie, FL | 1,447 | Huntsville, AL (105) | Spring Hill, TN (120) |
-| 3 | Indianapolis, IN to Pittsburgh, PA | 329 | Columbus, OH (98) | Delaware, OH (127) |
-| 4 | New York City, NY to Portland, OR | 2,439 | Fargo, ND (103) | Aberdeen, SD (129) |
-| 5 | Phoenix, AZ to Albuquerque, NM | 330 | Tempe, AZ (56) | Show Low, AZ (132) |
+| 1 | Albuquerque, NM to Little Rock, AR | 813 | Norman, OK (112) | Lawton, OK (125) |
+| 2 | Cleveland, OH to Tucson, AZ | 1,728 | Wichita, KS (117) | Lawrence, KS (121) |
+| 3 | Madison, WI to Tampa, FL | 1,115 | Chattanooga, TN (130) | Hendersonville, TN (135) |
+| 4 | Chicago, IL to Philadelphia, PA | 665 | Akron, OH (130) | Parma, OH (141) |
+| 5 | Bakersfield, CA to Lubbock, TX | 984 | Surprise, AZ (81) | Flagstaff, AZ (133) |
 
 ## #270: 2027-09-23
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Sioux Falls, SD to Modesto, CA | 1,332 | West Jordan, UT (100) | Rock Springs, WY (132) |
-| 2 | Boston, MA to Richmond, VA | 474 | Edison, NJ (110) | Toms River, NJ (122) |
-| 3 | New Orleans, LA to Toledo, OH | 887 | Murfreesboro, TN (108) | Franklin, TN (122) |
-| 4 | El Paso, TX to Jacksonville, FL | 1,470 | Tyler, TX (106) | Lufkin, TX (126) |
-| 5 | Milwaukee, WI to Sacramento, CA | 1,771 | Fort Collins, CO (87) | Laramie, WY (123) |
+| 1 | San Diego, CA to Port St. Lucie, FL | 2,223 | Georgetown, TX (136) | Temple, TX (141) |
+| 2 | Spokane, WA to Dallas, TX | 1,488 | Boulder, CO (137) | Longmont, CO (140) |
+| 3 | Indianapolis, IN to Kansas City, MO | 452 | Springfield, IL (129) | Alton, IL (135) |
+| 4 | Virginia Beach, VA to Orlando, FL | 654 | Wilmington, NC (108) | Mount Pleasant, SC (111) |
+| 5 | Salt Lake City, UT to Toledo, OH | 1,468 | Omaha, NE (92) | Sioux City, IA (136) |
 
 ## #271: 2027-09-24
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Santa Clarita, CA to Cincinnati, OH | 1,900 | Pueblo, CO (101) | Garden City, KS (129) |
-| 2 | Fort Wayne, IN to Lincoln, NE | 602 | Davenport, IA (112) | Moline, IL (120) |
-| 3 | Bakersfield, CA to Dallas, TX | 1,281 | Rio Rancho, NM (104) | Los Lunas, NM (129) |
-| 4 | Minneapolis, MN to San Antonio, TX | 1,112 | Broken Arrow, OK (104) | Bartlesville, OK (128) |
-| 5 | Spokane, WA to Fresno, CA | 763 | Sparks, NV (69) | Burns, OR (121) |
+| 1 | Port St. Lucie, FL to Richmond, VA | 729 | North Charleston, SC (106) | Mount Pleasant, SC (116) |
+| 2 | Nashville, TN to Boston, MA | 942 | Pittsburgh, PA (92) | Columbia, MD (94) |
+| 3 | Charlotte, NC to New York City, NY | 531 | Alexandria, VA (119) | Silver Spring, MD (124) |
+| 4 | Baltimore, MD to Spokane, WA | 2,100 | Rochester, MN (112) | Bloomington, MN (134) |
+| 5 | Reno, NV to Wichita, KS | 1,217 | Centennial, CO (92) | Highlands Ranch, CO (95) |
 
 ## #272: 2027-09-25
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Lexington, KY to Sioux Falls, SD | 746 | Peoria, IL (116) | Moline, IL (120) |
-| 2 | Oklahoma City, OK to Cincinnati, OH | 757 | Springfield, MO (90) | Rolla, MO (120) |
-| 3 | Des Moines, IA to Raleigh, NC | 901 | Fishers, IN (97) | Bloomington, IN (120) |
-| 4 | Portland, OR to Chicago, IL | 1,754 | Billings, MT (90) | Sheridan, WY (120) |
-| 5 | Tulsa, OK to Port St. Lucie, FL | 1,102 | Tuscaloosa, AL (90) | Meridian, MS (126) |
+| 1 | Santa Clarita, CA to Indianapolis, IN | 1,813 | Pueblo, CO (131) | Security-Widefield, CO (141) |
+| 2 | Colorado Springs, CO to Cincinnati, OH | 1,089 | Independence, MO (136) | St. Joseph, MO (144) |
+| 3 | Fort Wayne, IN to Baton Rouge, LA | 812 | Clarksville, TN (115) | Jackson, TN (146) |
+| 4 | Boston, MA to Milwaukee, WI | 855 | Amherst, NY (137) | Cheektowaga, NY (146) |
+| 5 | Sacramento, CA to Austin, TX | 1,465 | Rio Rancho, NM (107) | Flagstaff, AZ (116) |
 
 ## #273: 2027-09-26
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Fayetteville, NC to Memphis, TN | 631 | Chattanooga, TN (109) | Cleveland, TN (126) |
-| 2 | Huntsville, AL to Austin, TX | 719 | Shreveport, LA (96) | Monroe, LA (127) |
-| 3 | Houston, TX to Tucson, AZ | 936 | Odessa, TX (103) | Fort Stockton, TX (141) |
-| 4 | Baltimore, MD to Bakersfield, CA | 2,324 | Topeka, KS (104) | Salina, KS (124) |
-| 5 | Wichita, KS to Reno, NV | 1,217 | Provo, UT (78) | Grand Junction, CO (125) |
+| 1 | New Orleans, LA to Lexington, KY | 641 | Tuscaloosa, AL (129) | Madison, AL (139) |
+| 2 | Orlando, FL to Riverside, CA | 2,149 | Abilene, TX (136) | Mansfield, TX (137) |
+| 3 | Jacksonville, FL to Winston-Salem, NC | 407 | Columbia, SC (121) | Sumter, SC (133) |
+| 4 | Indianapolis, IN to Rochester, NY | 500 | Cleveland, OH (117) | Parma, OH (144) |
+| 5 | Salt Lake City, UT to Santa Clarita, CA | 571 | Sunrise Manor, NV (79) | Whitney, NV (90) |
 
 ## #274: 2027-09-27
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Chicago, IL to Port St. Lucie, FL | 1,087 | Athens, GA (116) | Gainesville, GA (126) |
-| 2 | San Francisco, CA to Seattle, WA | 679 | Eugene, OR (90) | Klamath Falls, OR (124) |
-| 3 | Boise, ID to Richmond, VA | 2,056 | Des Moines, IA (102) | Sioux City, IA (122) |
-| 4 | Minneapolis, MN to Lincoln, NE | 336 | Omaha, NE (63) | Spencer, IA (137) |
-| 5 | Wichita, KS to Miami, FL | 1,297 | Mobile, AL (94) | Meridian, MS (130) |
+| 1 | Tallahassee, FL to Houston, TX | 664 | Metairie, LA (134) | Gulfport, MS (143) |
+| 2 | Cleveland, OH to New Orleans, LA | 925 | Murfreesboro, TN (133) | Franklin, TN (134) |
+| 3 | Pittsburgh, PA to New York City, NY | 315 | Allentown, PA (108) | Reading, PA (118) |
+| 4 | St. Louis, MO to Cape Coral, FL | 961 | Montgomery, AL (121) | Hoover, AL (131) |
+| 5 | Richmond, VA to San Jose, CA | 2,414 | Topeka, KS (106) | Manhattan, KS (130) |
 
 ## #275: 2027-09-28
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Raleigh, NC to Colorado Springs, CO | 1,449 | Columbia, MO (103) | Jefferson City, MO (122) |
-| 2 | Albuquerque, NM to Miami, FL | 1,696 | Lafayette, LA (110) | Alexandria, LA (128) |
-| 3 | Las Vegas, NV to Corpus Christi, TX | 1,187 | Las Cruces, NM (114) | Alamogordo, NM (125) |
-| 4 | Modesto, CA to Seattle, WA | 692 | Bend, OR (97) | Klamath Falls, OR (133) |
-| 5 | Salt Lake City, UT to Riverside, CA | 559 | Sunrise Manor, NV (93) | Enterprise, UT (122) |
+| 1 | Sioux Falls, SD to Fresno, CA | 1,299 | Provo, UT (110) | Orem, UT (112) |
+| 2 | Jacksonville, FL to St. Louis, MO | 751 | South Fulton, GA (123) | Mableton, GA (129) |
+| 3 | Los Angeles, CA to Denver, CO | 830 | St. George, UT (112) | Cedar City, UT (119) |
+| 4 | Seattle, WA to San Francisco, CA | 679 | Eugene, OR (102) | Medford, OR (138) |
+| 5 | Spokane, WA to Memphis, TN | 1,648 | Greeley, CO (70) | Rapid City, SD (110) |
 
 ## #276: 2027-09-29
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Wichita, KS to Boston, MA | 1,421 | Fort Wayne, IN (108) | Findlay, OH (126) |
-| 2 | Huntsville, AL to Tallahassee, FL | 326 | Columbus, GA (107) | Auburn, AL (123) |
-| 3 | Lexington, KY to Augusta, GA | 342 | Knoxville, TN (96) | Morristown, TN (125) |
-| 4 | Charlotte, NC to Seattle, WA | 2,281 | Sioux Falls, SD (94) | Mitchell, SD (127) |
-| 5 | Toledo, OH to New York City, NY | 501 | Pittsburgh, PA (69) | St. Marys, PA (139) |
+| 1 | Fort Worth, TX to El Paso, TX | 540 | Midland, TX (131) | West Odessa, TX (152) |
+| 2 | Buffalo, NY to Portland, OR | 2,150 | Fargo, ND (110) | Bismarck, ND (145) |
+| 3 | Laredo, TX to Baton Rouge, LA | 542 | League City, TX (130) | Texas City, TX (147) |
+| 4 | Sacramento, CA to Des Moines, IA | 1,482 | Fort Collins, CO (105) | Loveland, CO (113) |
+| 5 | Corpus Christi, TX to Columbus, OH | 1,175 | Memphis, TN (98) | Jonesboro, AR (102) |
 
 ## #277: 2027-09-30
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Virginia Beach, VA to El Paso, TX | 1,769 | Little Rock, AR (111) | North Little Rock, AR (121) |
-| 2 | Little Rock, AR to Lincoln, NE | 482 | Olathe, KS (97) | Pittsburg, KS (124) |
-| 3 | Worcester, MA to Port St. Lucie, FL | 1,141 | Wilmington, NC (96) | New Bern, NC (123) |
-| 4 | Houston, TX to Nashville, TN | 665 | Jackson, MS (76) | Greenville, MS (131) |
-| 5 | New Orleans, LA to Madison, WI | 907 | Memphis, TN (90) | Cape Girardeau, MO (123) |
+| 1 | Rochester, NY to Dallas, TX | 1,263 | Evansville, IN (134) | Cape Girardeau, MO (140) |
+| 2 | Laredo, TX to Oklahoma City, OK | 562 | Killeen, TX (104) | Leander, TX (106) |
+| 3 | Milwaukee, WI to Fort Worth, TX | 877 | Springfield, MO (126) | Jefferson City, MO (150) |
+| 4 | Seattle, WA to Richmond, VA | 2,350 | Sioux Falls, SD (113) | Mankato, MN (125) |
+| 5 | Reno, NV to Minneapolis, MN | 1,402 | West Jordan, UT (66) | Sandy, UT (68) |
 
 ## #278: 2027-10-01
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Albuquerque, NM to Houston, TX | 753 | Abilene, TX (107) | Big Spring, TX (122) |
-| 2 | Milwaukee, WI to Memphis, TN | 557 | Springfield, IL (98) | Mattoon, IL (123) |
-| 3 | Colorado Springs, CO to Lexington, KY | 1,101 | Lee's Summit, MO (121) | Lee's Summit, MO (121) |
-| 4 | Orlando, FL to Bakersfield, CA | 2,243 | Wichita Falls, TX (113) | Weatherford, TX (121) |
-| 5 | Omaha, NE to Fort Worth, TX | 594 | Wichita, KS (89) | Ponca City, OK (128) |
+| 1 | Columbus, GA to Sioux Falls, SD | 995 | St. Louis, MO (117) | O'Fallon, MO (138) |
+| 2 | Tucson, AZ to Tampa, FL | 1,722 | College Station, TX (138) | Temple, TX (140) |
+| 3 | Tulsa, OK to Chicago, IL | 596 | Columbia, MO (137) | Jefferson City, MO (151) |
+| 4 | Toledo, OH to Laredo, TX | 1,330 | Little Rock, AR (130) | North Little Rock, AR (151) |
+| 5 | Colorado Springs, CO to Boise, ID | 677 | Salt Lake City, UT (83) | Sandy, UT (86) |
 
 ## #279: 2027-10-02
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | San Antonio, TX to Albuquerque, NM | 616 | Midland, TX (116) | Hobbs, NM (124) |
-| 2 | Cleveland, OH to Madison, WI | 408 | Lansing, MI (95) | Kalamazoo, MI (124) |
-| 3 | Portland, OR to Atlanta, GA | 2,169 | Greeley, CO (86) | North Platte, NE (132) |
-| 4 | Austin, TX to Tampa, FL | 936 | Metairie, LA (106) | Marrero, LA (121) |
-| 5 | Sacramento, CA to Laredo, TX | 1,480 | Scottsdale, AZ (90) | Payson, AZ (127) |
+| 1 | Detroit, MI to Nashville, TN | 471 | Dayton, OH (120) | Hamilton, OH (146) |
+| 2 | Minneapolis, MN to Virginia Beach, VA | 1,060 | South Bend, IN (116) | Kalamazoo, MI (127) |
+| 3 | Jacksonville, FL to San Jose, CA | 2,341 | Amarillo, TX (126) | Yukon, OK (138) |
+| 4 | Cleveland, OH to Worcester, MA | 511 | Syracuse, NY (85) | Scranton, PA (113) |
+| 5 | Phoenix, AZ to Santa Clarita, CA | 377 | Rialto, CA (91) | Hesperia, CA (92) |
 
 ## #280: 2027-10-03
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Salt Lake City, UT to New York City, NY | 1,968 | Cedar Rapids, IA (114) | Waterloo, IA (124) |
-| 2 | Nashville, TN to Pittsburgh, PA | 472 | Lexington, KY (98) | Ashland, KY (123) |
-| 3 | Memphis, TN to Phoenix, AZ | 1,260 | Amarillo, TX (108) | Plainview, TX (126) |
-| 4 | Virginia Beach, VA to Augusta, GA | 411 | Fayetteville, NC (112) | Fuquay-Varina, NC (122) |
-| 5 | Fresno, CA to Tucson, AZ | 593 | Victorville, CA (73) | Needles, CA (133) |
+| 1 | Cape Coral, FL to Louisville, KY | 838 | Macon, GA (132) | Warner Robins, GA (145) |
+| 2 | Cincinnati, OH to Corpus Christi, TX | 1,077 | Shreveport, LA (92) | Jonesboro, AR (93) |
+| 3 | Boston, MA to Fayetteville, NC | 657 | Edison, NJ (95) | Trenton, NJ (106) |
+| 4 | Indianapolis, IN to Seattle, WA | 1,868 | Billings, MT (89) | Rapid City, SD (128) |
+| 5 | Nashville, TN to Philadelphia, PA | 684 | Roanoke, VA (88) | Harrisonburg, VA (113) |
 
 ## #281: 2027-10-04
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Lincoln, NE to Baton Rouge, LA | 779 | Fayetteville, AR (118) | Bella Vista, AR (123) |
-| 2 | New York City, NY to Stockton, CA | 2,504 | Lincoln, NE (96) | Fremont, NE (126) |
-| 3 | Louisville, KY to Detroit, MI | 316 | Dayton, OH (100) | Lima, OH (124) |
-| 4 | Indianapolis, IN to Minneapolis, MN | 511 | Rockford, IL (115) | Beloit, WI (123) |
-| 5 | Denver, CO to Boise, ID | 637 | Salt Lake City, UT (60) | Rock Springs, WY (122) |
+| 1 | Madison, WI to Charlotte, NC | 709 | Fishers, IN (125) | Noblesville, IN (130) |
+| 2 | San Jose, CA to Philadelphia, PA | 2,499 | Lincoln, NE (112) | Bellevue, NE (132) |
+| 3 | Los Angeles, CA to Austin, TX | 1,225 | Las Cruces, NM (134) | Alamogordo, NM (137) |
+| 4 | Rochester, NY to Des Moines, IA | 822 | Lansing, MI (133) | Kalamazoo, MI (142) |
+| 5 | Lubbock, TX to Riverside, CA | 892 | Tempe, AZ (94) | Avondale, AZ (95) |
 
 ## #282: 2027-10-05
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Boston, MA to Detroit, MI | 612 | Syracuse, NY (100) | Ithaca, NY (130) |
-| 2 | Dallas, TX to Cleveland, OH | 1,025 | Evansville, IN (95) | Cape Girardeau, MO (130) |
-| 3 | Riverside, CA to Charlotte, NC | 2,069 | Norman, OK (103) | Enid, OK (121) |
-| 4 | Santa Clarita, CA to Salt Lake City, UT | 571 | Spring Valley, NV (70) | Alamo, NV (144) |
-| 5 | Nashville, TN to Philadelphia, PA | 684 | Roanoke, VA (75) | Charleston, WV (123) |
+| 1 | Lexington, KY to Madison, WI | 436 | Carmel, IN (129) | Noblesville, IN (132) |
+| 2 | San Antonio, TX to Augusta, GA | 1,012 | Jackson, MS (125) | Hattiesburg, MS (136) |
+| 3 | Los Angeles, CA to Greensboro, NC | 2,165 | Broken Arrow, OK (107) | Edmond, OK (121) |
+| 4 | Buffalo, NY to Minneapolis, MN | 729 | Green Bay, WI (116) | Sheboygan, WI (122) |
+| 5 | Indianapolis, IN to Fort Worth, TX | 789 | Fayetteville, AR (97) | Fort Smith, AR (99) |
 
 ## #283: 2027-10-06
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Washington, DC to Lincoln, NE | 1,047 | Carmel, IN (118) | Noblesville, IN (121) |
-| 2 | Houston, TX to Richmond, VA | 1,159 | Birmingham, AL (111) | Vestavia Hills, AL (123) |
-| 3 | Oxnard, CA to Chicago, IL | 1,784 | Centennial, CO (114) | Castle Rock, CO (120) |
-| 4 | Riverside, CA to Colorado Springs, CO | 776 | St. George, UT (68) | Tuba City, AZ (137) |
-| 5 | New York City, NY to Cleveland, OH | 404 | Allentown, PA (73) | Williamsport, PA (123) |
+| 1 | Orlando, FL to Fort Worth, TX | 990 | Mobile, AL (123) | Gulfport, MS (141) |
+| 2 | San Antonio, TX to Wichita, KS | 575 | Wichita Falls, TX (126) | Keller, TX (128) |
+| 3 | Fort Wayne, IN to Augusta, GA | 557 | Lexington, KY (97) | Asheville, NC (100) |
+| 4 | New Orleans, LA to Austin, TX | 459 | Beaumont, TX (140) | Port Arthur, TX (147) |
+| 5 | Los Angeles, CA to Baton Rouge, LA | 1,596 | Odessa, TX (110) | Roswell, NM (153) |
 
 ## #284: 2027-10-07
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Cape Coral, FL to St. Louis, MO | 961 | Montgomery, AL (107) | Auburn, AL (122) |
-| 2 | Riverside, CA to Columbus, GA | 1,869 | Lubbock, TX (103) | Plainview, TX (135) |
-| 3 | Dallas, TX to Philadelphia, PA | 1,298 | Clarksville, TN (112) | Bowling Green, KY (124) |
-| 4 | Baton Rouge, LA to Madison, WI | 878 | St. Louis, MO (88) | Paragould, AR (129) |
-| 5 | Portland, OR to Modesto, CA | 552 | Chico, CA (82) | Klamath Falls, OR (129) |
+| 1 | Spokane, WA to Las Vegas, NV | 802 | Nampa, ID (114) | Caldwell, ID (117) |
+| 2 | Winston-Salem, NC to Huntsville, AL | 369 | Knoxville, TN (103) | Asheville, NC (131) |
+| 3 | Fayetteville, NC to San Diego, CA | 2,189 | Norman, OK (136) | Edmond, OK (143) |
+| 4 | Greensboro, NC to Columbus, GA | 388 | Athens, GA (120) | Greenville, SC (130) |
+| 5 | Tucson, AZ to Chicago, IL | 1,439 | Wichita, KS (88) | Manhattan, KS (104) |
 
 ## #285: 2027-10-08
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Tallahassee, FL to Raleigh, NC | 492 | Columbia, SC (102) | Aiken, SC (122) |
-| 2 | Greensboro, NC to Little Rock, AR | 709 | Murfreesboro, TN (112) | Columbia, TN (121) |
-| 3 | Chicago, IL to Atlanta, GA | 587 | Louisville, KY (99) | Jeffersonville, IN (121) |
-| 4 | Rochester, NY to Spokane, WA | 1,934 | Fargo, ND (117) | Moorhead, MN (128) |
-| 5 | Reno, NV to Des Moines, IA | 1,378 | Fort Collins, CO (94) | Laramie, WY (126) |
+| 1 | Minneapolis, MN to Los Angeles, CA | 1,522 | Boulder, CO (126) | Longmont, CO (128) |
+| 2 | Milwaukee, WI to Pittsburgh, PA | 445 | Toledo, OH (123) | Taylor, MI (125) |
+| 3 | Orlando, FL to Des Moines, IA | 1,135 | Huntsville, AL (126) | Franklin, TN (135) |
+| 4 | Lincoln, NE to Worcester, MA | 1,286 | Ann Arbor, MI (139) | Livonia, MI (140) |
+| 5 | Chicago, IL to Memphis, TN | 481 | Springfield, IL (86) | Champaign, IL (103) |
 
 ## #286: 2027-10-09
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Tulsa, OK to Riverside, CA | 1,218 | Rio Rancho, NM (118) | South Valley, NM (122) |
-| 2 | Little Rock, AR to Corpus Christi, TX | 567 | Conroe, TX (105) | Lufkin, TX (130) |
-| 3 | Tampa, FL to Lubbock, TX | 1,213 | Baton Rouge, LA (105) | Alexandria, LA (128) |
-| 4 | Stockton, CA to Nashville, TN | 1,896 | Pueblo, CO (119) | Security-Widefield, CO (127) |
-| 5 | Virginia Beach, VA to Fort Wayne, IN | 573 | Columbus, OH (63) | Fairmont, WV (125) |
+| 1 | Lubbock, TX to Chicago, IL | 962 | Lee's Summit, MO (125) | Shawnee, KS (126) |
+| 2 | Cape Coral, FL to Milwaukee, WI | 1,187 | Sandy Springs, GA (135) | Roswell, GA (139) |
+| 3 | Fort Wayne, IN to Minneapolis, MN | 489 | Madison, WI (121) | Kenosha, WI (123) |
+| 4 | Riverside, CA to Madison, WI | 1,630 | Centennial, CO (138) | Highlands Ranch, CO (140) |
+| 5 | Cleveland, OH to Richmond, VA | 354 | Pittsburgh, PA (99) | Harrisonburg, VA (116) |
 
 ## #287: 2027-10-10
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Miami, FL to Louisville, KY | 921 | Macon, GA (105) | Milledgeville, GA (127) |
-| 2 | Tampa, FL to Raleigh, NC | 585 | Savannah, GA (108) | Hilton Head Island, SC (127) |
-| 3 | Phoenix, AZ to Greensboro, NC | 1,833 | Broken Arrow, OK (119) | Midwest City, OK (121) |
-| 4 | Baltimore, MD to Lexington, KY | 434 | Arlington, VA (51) | South Charleston, WV (122) |
-| 5 | Spokane, WA to Los Angeles, CA | 941 | Sparks, NV (71) | Winnemucca, NV (145) |
+| 1 | San Jose, CA to Boise, ID | 526 | Sparks, NV (121) | Fernley, NV (142) |
+| 2 | Salt Lake City, UT to San Antonio, TX | 1,087 | Rio Rancho, NM (99) | Santa Fe, NM (132) |
+| 3 | Atlanta, GA to Virginia Beach, VA | 520 | Concord, NC (139) | Huntersville, NC (144) |
+| 4 | Baton Rouge, LA to Toledo, OH | 884 | Clarksville, TN (129) | Hendersonville, TN (132) |
+| 5 | Stockton, CA to Greensboro, NC | 2,274 | Pueblo, CO (100) | Castle Rock, CO (104) |
 
 ## #288: 2027-10-11
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Milwaukee, WI to Cleveland, OH | 335 | Ann Arbor, MI (105) | Battle Creek, MI (125) |
-| 2 | Omaha, NE to Modesto, CA | 1,355 | Provo, UT (93) | Steamboat Springs, CO (126) |
-| 3 | Salt Lake City, UT to Winston-Salem, NC | 1,733 | Topeka, KS (115) | St. Joseph, MO (121) |
-| 4 | Corpus Christi, TX to Virginia Beach, VA | 1,394 | Tuscaloosa, AL (115) | Prattville, AL (121) |
-| 5 | Wichita, KS to Huntsville, AL | 633 | Springfield, MO (89) | Harrison, AR (120) |
+| 1 | Pittsburgh, PA to Virginia Beach, VA | 329 | Alexandria, VA (100) | Germantown, MD (101) |
+| 2 | Washington, DC to Corpus Christi, TX | 1,398 | Tuscaloosa, AL (132) | Madison, AL (138) |
+| 3 | New York City, NY to Miami, FL | 1,092 | Wilmington, NC (119) | Jacksonville, NC (127) |
+| 4 | Tampa, FL to Bakersfield, CA | 2,197 | Abilene, TX (135) | Weatherford, TX (145) |
+| 5 | Toledo, OH to Worcester, MA | 605 | Amherst, NY (96) | Erie, PA (105) |
 
 ## #289: 2027-10-12
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Philadelphia, PA to Denver, CO | 1,575 | Peoria, IL (119) | Normal, IL (122) |
-| 2 | Dallas, TX to Fayetteville, NC | 1,038 | Huntsville, AL (102) | Decatur, AL (120) |
-| 3 | Cincinnati, OH to Orlando, FL | 753 | Athens, GA (112) | Anderson, SC (124) |
-| 4 | Tucson, AZ to Stockton, CA | 707 | Enterprise, NV (82) | Fort Irwin, CA (136) |
-| 5 | Minneapolis, MN to Worcester, MA | 1,086 | Amherst, NY (76) | Houghton Lake, MI (123) |
+| 1 | Lexington, KY to Buffalo, NY | 448 | Akron, OH (119) | Canton, OH (145) |
+| 2 | Jacksonville, FL to Laredo, TX | 1,096 | Metairie, LA (121) | Kenner, LA (132) |
+| 3 | Port St. Lucie, FL to Spokane, WA | 2,437 | Topeka, KS (137) | Lawrence, KS (139) |
+| 4 | Augusta, GA to Washington, DC | 465 | High Point, NC (137) | Burlington, NC (150) |
+| 5 | Pittsburgh, PA to Colorado Springs, CO | 1,321 | Peoria, IL (110) | St. Joseph, MO (124) |
 
 ## #290: 2027-10-13
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | New Orleans, LA to Columbus, GA | 347 | Mobile, AL (102) | Prichard, AL (123) |
-| 2 | Huntsville, AL to San Antonio, TX | 787 | Shreveport, LA (96) | Monroe, LA (125) |
-| 3 | Pittsburgh, PA to Miami, FL | 1,013 | North Charleston, SC (119) | Mount Pleasant, SC (120) |
-| 4 | Oklahoma City, OK to Fort Wayne, IN | 776 | Columbia, MO (100) | Wentzville, MO (124) |
-| 5 | Portland, OR to Indianapolis, IN | 1,881 | Billings, MT (72) | Rapid City, SD (124) |
+| 1 | Austin, TX to Tallahassee, FL | 802 | Lafayette, LA (128) | Kenner, LA (133) |
+| 2 | Little Rock, AR to Portland, OR | 1,756 | Greeley, CO (132) | Loveland, CO (140) |
+| 3 | Sioux Falls, SD to Cleveland, OH | 777 | Rockford, IL (125) | Kenosha, WI (133) |
+| 4 | Jacksonville, FL to El Paso, TX | 1,470 | Tyler, TX (125) | Longview, TX (128) |
+| 5 | Stockton, CA to Lubbock, TX | 1,129 | St. George, UT (110) | Flagstaff, AZ (119) |
 
 ## #291: 2027-10-14
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Richmond, VA to Baton Rouge, LA | 926 | Sandy Springs, GA (117) | Roswell, GA (120) |
-| 2 | San Antonio, TX to Oxnard, CA | 1,256 | Las Cruces, NM (103) | Deming, NM (135) |
-| 3 | Fort Wayne, IN to Tallahassee, FL | 740 | Knoxville, TN (101) | Cleveland, TN (122) |
-| 4 | Rochester, NY to Winston-Salem, NC | 507 | Pittsburgh, PA (72) | Cumberland, MD (135) |
-| 5 | Boise, ID to Indianapolis, IN | 1,564 | Sioux Falls, SD (68) | Chadron, NE (133) |
+| 1 | Seattle, WA to New York City, NY | 2,402 | Fargo, ND (137) | Moorhead, MN (160) |
+| 2 | San Francisco, CA to Denver, CO | 948 | Provo, UT (95) | Eagle Mountain, UT (103) |
+| 3 | Fayetteville, NC to Memphis, TN | 631 | Chattanooga, TN (124) | Cleveland, TN (154) |
+| 4 | Detroit, MI to Cape Coral, FL | 1,091 | Augusta, GA (119) | Asheville, NC (133) |
+| 5 | Indianapolis, IN to Huntsville, AL | 349 | Murfreesboro, TN (96) | Franklin, TN (101) |
 
 ## #292: 2027-10-15
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Baton Rouge, LA to San Antonio, TX | 443 | Beaumont, TX (113) | Atascocita, TX (124) |
-| 2 | Little Rock, AR to Nashville, TN | 325 | Memphis, TN (96) | Bartlett, TN (120) |
-| 3 | Denver, CO to Lexington, KY | 1,107 | Independence, MO (119) | Shawnee, KS (123) |
-| 4 | Tallahassee, FL to Wichita, KS | 898 | Little Rock, AR (95) | Clarksdale, MS (140) |
-| 5 | Des Moines, IA to San Jose, CA | 1,530 | Boulder, CO (93) | Steamboat Springs, CO (135) |
+| 1 | Denver, CO to Toledo, OH | 1,127 | Des Moines, IA (123) | Ankeny, IA (138) |
+| 2 | Pittsburgh, PA to Port St. Lucie, FL | 909 | North Charleston, SC (128) | Mount Pleasant, SC (130) |
+| 3 | Detroit, MI to Boise, ID | 1,668 | Sioux Falls, SD (107) | Rapid City, SD (114) |
+| 4 | Little Rock, AR to Columbus, OH | 624 | Evansville, IN (131) | Owensboro, KY (147) |
+| 5 | Spokane, WA to San Jose, CA | 748 | Bend, OR (74) | Redmond, OR (83) |
 
 ## #293: 2027-10-16
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Detroit, MI to Sioux Falls, SD | 696 | Madison, WI (111) | Sun Prairie, WI (128) |
-| 2 | Fresno, CA to Port St. Lucie, FL | 2,382 | Wichita Falls, TX (118) | Keller, TX (120) |
-| 3 | Charlotte, NC to Austin, TX | 1,039 | Jackson, MS (106) | Pearl, MS (120) |
-| 4 | Minneapolis, MN to Atlanta, GA | 908 | Springfield, IL (105) | Decatur, IL (122) |
-| 5 | Denver, CO to Little Rock, AR | 778 | Wichita, KS (92) | Winfield, KS (123) |
+| 1 | Denver, CO to Louisville, KY | 1,036 | Independence, MO (134) | Lawrence, KS (138) |
+| 2 | Tallahassee, FL to Wichita, KS | 898 | Little Rock, AR (107) | North Little Rock, AR (125) |
+| 3 | Lubbock, TX to Buffalo, NY | 1,397 | Columbia, MO (126) | O'Fallon, MO (143) |
+| 4 | Indianapolis, IN to Oklahoma City, OK | 688 | Springfield, MO (117) | Wentzville, MO (121) |
+| 5 | Sacramento, CA to Minneapolis, MN | 1,511 | West Valley City, UT (82) | Sandy, UT (85) |
 
 ## #294: 2027-10-17
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Memphis, TN to Charlotte, NC | 520 | Chattanooga, TN (113) | Cleveland, TN (124) |
-| 2 | San Jose, CA to Buffalo, NY | 2,280 | Greeley, CO (85) | Scottsbluff, NE (127) |
-| 3 | Kansas City, MO to Washington, DC | 941 | Fishers, IN (109) | Bloomington, IN (120) |
-| 4 | Sioux Falls, SD to Rochester, NY | 959 | Green Bay, WI (101) | Sheboygan, WI (127) |
-| 5 | Boston, MA to Virginia Beach, VA | 462 | Bridgeport, CT (76) | Ocean Acres, NJ (121) |
+| 1 | Charlotte, NC to New Orleans, LA | 649 | Montgomery, AL (125) | Auburn, AL (146) |
+| 2 | Phoenix, AZ to Louisville, KY | 1,505 | Amarillo, TX (95) | Edmond, OK (108) |
+| 3 | Atlanta, GA to Sioux Falls, SD | 947 | St. Louis, MO (123) | O'Fallon, MO (139) |
+| 4 | Tampa, FL to Winston-Salem, NC | 578 | Savannah, GA (132) | Hilton Head Island, SC (141) |
+| 5 | Buffalo, NY to Richmond, VA | 376 | Arlington, VA (81) | Columbia, MD (84) |
 
 ## #295: 2027-10-18
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Detroit, MI to Lincoln, NE | 711 | Davenport, IA (117) | DeKalb, IL (120) |
-| 2 | Bakersfield, CA to Columbus, GA | 1,952 | Amarillo, TX (115) | Plainview, TX (122) |
-| 3 | Port St. Lucie, FL to Austin, TX | 1,072 | Metairie, LA (97) | Belle Chasse, LA (121) |
-| 4 | Milwaukee, WI to Augusta, GA | 735 | Lexington, KY (109) | Georgetown, KY (130) |
-| 5 | Kansas City, MO to San Jose, CA | 1,482 | Arvada, CO (87) | Grand Junction, CO (125) |
+| 1 | Santa Clarita, CA to Tallahassee, FL | 2,008 | Lubbock, TX (124) | Clovis, NM (138) |
+| 2 | Austin, TX to Huntsville, AL | 719 | Shreveport, LA (109) | Bossier City, LA (126) |
+| 3 | Lincoln, NE to Spokane, WA | 1,127 | Billings, MT (114) | Gillette, WY (158) |
+| 4 | Toledo, OH to Fayetteville, NC | 522 | Roanoke, VA (110) | Charleston, WV (146) |
+| 5 | Reno, NV to Sioux Falls, SD | 1,222 | West Jordan, UT (88) | Sandy, UT (91) |
 
 ## #296: 2027-10-19
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Philadelphia, PA to Jacksonville, FL | 759 | Fayetteville, NC (114) | Wilson, NC (120) |
-| 2 | Salt Lake City, UT to Portland, OR | 635 | Nampa, ID (111) | Kuna, ID (122) |
-| 3 | Los Angeles, CA to New Orleans, LA | 1,669 | Midland, TX (103) | Roswell, NM (121) |
-| 4 | Milwaukee, WI to Albuquerque, NM | 1,142 | Lincoln, NE (88) | Hays, KS (123) |
-| 5 | Oklahoma City, OK to Nashville, TN | 603 | Fayetteville, AR (92) | Harrison, AR (126) |
+| 1 | Oxnard, CA to Corpus Christi, TX | 1,360 | Las Cruces, NM (110) | Catalina Foothills, AZ (114) |
+| 2 | Indianapolis, IN to Pittsburgh, PA | 329 | Dayton, OH (113) | Springfield, OH (141) |
+| 3 | Boston, MA to Los Angeles, CA | 2,591 | Lincoln, NE (122) | St. Joseph, MO (131) |
+| 4 | Lexington, KY to Houston, TX | 843 | Memphis, TN (86) | Jackson, TN (110) |
+| 5 | Wichita, KS to Portland, OR | 1,409 | Fort Collins, CO (82) | Ogden, UT (85) |
 
 ## #297: 2027-10-20
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Charlotte, NC to Des Moines, IA | 818 | Evansville, IN (100) | New Albany, IN (121) |
-| 2 | Orlando, FL to Riverside, CA | 2,149 | Abilene, TX (117) | Burleson, TX (120) |
-| 3 | Fort Worth, TX to Wichita, KS | 343 | Norman, OK (119) | Moore, OK (124) |
-| 4 | New York City, NY to Lincoln, NE | 1,183 | South Bend, IN (115) | Elkhart, IN (122) |
-| 5 | Fresno, CA to Albuquerque, NM | 743 | Sunrise Manor, NV (94) | Moapa Valley, NV (127) |
+| 1 | Minneapolis, MN to Pittsburgh, PA | 742 | Grand Rapids, MI (125) | Kalamazoo, MI (136) |
+| 2 | San Antonio, TX to Greensboro, NC | 1,177 | Jackson, MS (123) | Tupelo, MS (133) |
+| 3 | Philadelphia, PA to Milwaukee, WI | 692 | Cleveland, OH (116) | Parma, OH (141) |
+| 4 | Tucson, AZ to Richmond, VA | 1,922 | Fayetteville, AR (142) | Springdale, AR (144) |
+| 5 | San Francisco, CA to El Paso, TX | 994 | Spring Valley, NV (109) | Lake Havasu City, AZ (141) |
 
 ## #298: 2027-10-21
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Atlanta, GA to Laredo, TX | 996 | Lafayette, LA (108) | Alexandria, LA (121) |
-| 2 | Milwaukee, WI to Raleigh, NC | 704 | Dayton, OH (104) | Springfield, OH (120) |
-| 3 | Columbus, OH to Orlando, FL | 795 | Augusta, GA (109) | Greenville, SC (120) |
-| 4 | Louisville, KY to Richmond, VA | 455 | Roanoke, VA (82) | Beckley, WV (134) |
-| 5 | Fort Wayne, IN to Las Vegas, NV | 1,646 | Centennial, CO (80) | McCook, NE (139) |
+| 1 | Laredo, TX to Memphis, TN | 768 | Conroe, TX (118) | Bryan, TX (121) |
+| 2 | Nashville, TN to Miami, FL | 817 | Gainesville, FL (112) | Warner Robins, GA (113) |
+| 3 | Augusta, GA to Milwaukee, WI | 735 | Lexington, KY (120) | Hamilton, OH (125) |
+| 4 | Wichita, KS to New York City, NY | 1,263 | Fishers, IN (142) | Noblesville, IN (147) |
+| 5 | Lexington, KY to Phoenix, AZ | 1,573 | Broken Arrow, OK (103) | Edmond, OK (119) |
 
 ## #299: 2027-10-22
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Tallahassee, FL to Santa Clarita, CA | 2,008 | Lubbock, TX (111) | Plainview, TX (130) |
-| 2 | Augusta, GA to Richmond, VA | 379 | High Point, NC (106) | Asheboro, NC (132) |
-| 3 | San Jose, CA to Riverside, CA | 344 | Bakersfield, CA (101) | Delano, CA (120) |
-| 4 | Lincoln, NE to Orlando, FL | 1,210 | Birmingham, AL (95) | Jackson, TN (120) |
-| 5 | Portland, OR to Tucson, AZ | 1,113 | St. George, UT (76) | Battle Mountain, NV (122) |
+| 1 | Huntsville, AL to Detroit, MI | 559 | Cincinnati, OH (115) | Hamilton, OH (138) |
+| 2 | Chicago, IL to Jacksonville, FL | 863 | Knoxville, TN (126) | Cleveland, TN (130) |
+| 3 | Santa Clarita, CA to Richmond, VA | 2,289 | Wichita, KS (115) | Manhattan, KS (121) |
+| 4 | Laredo, TX to Des Moines, IA | 1,029 | Norman, OK (122) | Flower Mound, TX (124) |
+| 5 | Worcester, MA to Columbus, OH | 604 | Allentown, PA (84) | Scranton, PA (120) |
 
 ## #300: 2027-10-23
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Las Vegas, NV to Sioux Falls, SD | 1,098 | Fort Collins, CO (108) | Johnstown, CO (122) |
-| 2 | Louisville, KY to Wichita, KS | 631 | St. Louis, MO (91) | Arnold, MO (121) |
-| 3 | Laredo, TX to Boston, MA | 1,896 | Murfreesboro, TN (117) | Franklin, TN (122) |
-| 4 | Philadelphia, PA to Madison, WI | 766 | Dearborn, MI (108) | Parma, OH (120) |
-| 5 | Milwaukee, WI to Spokane, WA | 1,459 | Fargo, ND (61) | Mandan, ND (121) |
+| 1 | Cape Coral, FL to Huntsville, AL | 628 | Tallahassee, FL (128) | Albany, GA (132) |
+| 2 | San Diego, CA to Augusta, GA | 2,028 | Wichita Falls, TX (134) | Lawton, OK (138) |
+| 3 | Port St. Lucie, FL to Louisville, KY | 820 | Athens, GA (123) | Warner Robins, GA (128) |
+| 4 | Boston, MA to Jacksonville, FL | 1,017 | Suffolk, VA (142) | Hopewell, VA (143) |
+| 5 | Milwaukee, WI to Denver, CO | 912 | Omaha, NE (102) | Sioux City, IA (126) |
 
 ## #301: 2027-10-24
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Santa Clarita, CA to Little Rock, AR | 1,490 | Rio Rancho, NM (115) | South Valley, NM (123) |
-| 2 | Los Angeles, CA to Reno, NV | 388 | Visalia, CA (107) | Reedley, CA (121) |
-| 3 | Kansas City, MO to Boston, MA | 1,248 | Toledo, OH (108) | Lorain, OH (123) |
-| 4 | San Francisco, CA to Huntsville, AL | 1,995 | Pueblo, CO (115) | Pueblo West, CO (124) |
-| 5 | Indianapolis, IN to New Orleans, LA | 713 | Clarksville, TN (88) | Florence, AL (120) |
+| 1 | Milwaukee, WI to Memphis, TN | 557 | Springfield, IL (115) | Champaign, IL (119) |
+| 2 | Laredo, TX to Huntsville, AL | 912 | Beaumont, TX (114) | Lake Charles, LA (115) |
+| 3 | Oxnard, CA to Detroit, MI | 2,022 | Centennial, CO (120) | Highlands Ranch, CO (121) |
+| 4 | Charlotte, NC to Dallas, TX | 929 | Huntsville, AL (99) | Madison, AL (120) |
+| 5 | Philadelphia, PA to Louisville, KY | 580 | Pittsburgh, PA (75) | Frederick, MD (84) |
 
 ## #302: 2027-10-25
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Des Moines, IA to San Antonio, TX | 885 | Broken Arrow, OK (115) | Owasso, OK (123) |
-| 2 | Oxnard, CA to Spokane, WA | 935 | Sparks, NV (86) | Fallon, NV (123) |
-| 3 | Port St. Lucie, FL to Boston, MA | 1,165 | Wilmington, NC (89) | Havelock, NC (128) |
-| 4 | Miami, FL to Phoenix, AZ | 1,978 | Conroe, TX (119) | Bryan, TX (120) |
-| 5 | New Orleans, LA to Fort Worth, TX | 468 | Tyler, TX (82) | DeRidder, LA (129) |
+| 1 | Boise, ID to Modesto, CA | 483 | Sparks, NV (111) | Fernley, NV (142) |
+| 2 | Oklahoma City, OK to Virginia Beach, VA | 1,203 | Clarksville, TN (130) | Bowling Green, KY (144) |
+| 3 | Tucson, AZ to Wichita, KS | 856 | Rio Rancho, NM (94) | Santa Fe, NM (102) |
+| 4 | Phoenix, AZ to Riverside, CA | 308 | Buckeye, AZ (80) | Indio, CA (107) |
+| 5 | Greensboro, NC to San Francisco, CA | 2,337 | Pueblo, CO (108) | Castle Rock, CO (112) |
 
 ## #303: 2027-10-26
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Boise, ID to Augusta, GA | 1,961 | Topeka, KS (107) | Manhattan, KS (121) |
-| 2 | Sacramento, CA to Seattle, WA | 625 | Bend, OR (101) | Klamath Falls, OR (126) |
-| 3 | Sioux Falls, SD to Baton Rouge, LA | 955 | Springfield, MO (112) | Nixa, MO (130) |
-| 4 | Tallahassee, FL to Little Rock, AR | 553 | Tuscaloosa, AL (94) | Philadelphia, MS (131) |
-| 5 | Denver, CO to San Francisco, CA | 948 | Provo, UT (81) | Richfield, UT (122) |
+| 1 | New York City, NY to Boise, ID | 2,147 | Rochester, MN (130) | Bloomington, MN (132) |
+| 2 | Jacksonville, FL to Houston, TX | 820 | Mobile, AL (122) | Gulfport, MS (146) |
+| 3 | Sioux Falls, SD to Santa Clarita, CA | 1,326 | Boulder, CO (104) | Loveland, CO (107) |
+| 4 | St. Louis, MO to Toledo, OH | 409 | Carmel, IN (118) | Noblesville, IN (122) |
+| 5 | Lubbock, TX to Laredo, TX | 442 | Midland, TX (77) | San Angelo, TX (116) |
 
 ## #304: 2027-10-27
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Houston, TX to Washington, DC | 1,218 | Huntsville, AL (114) | Madison, AL (126) |
-| 2 | Miami, FL to Milwaukee, WI | 1,270 | Athens, GA (117) | Gainesville, GA (128) |
-| 3 | Worcester, MA to Denver, CO | 1,728 | Elgin, IL (119) | Waukegan, IL (121) |
-| 4 | Santa Clarita, CA to Phoenix, AZ | 377 | Rialto, CA (78) | Twentynine Palms, CA (124) |
-| 5 | Salt Lake City, UT to Oxnard, CA | 604 | Spring Valley, NV (66) | Alamo, NV (138) |
+| 1 | Cleveland, OH to Kansas City, MO | 698 | Peoria, IL (120) | Champaign, IL (139) |
+| 2 | Austin, TX to Fayetteville, NC | 1,144 | Tuscaloosa, AL (135) | Vestavia Hills, AL (141) |
+| 3 | San Francisco, CA to Richmond, VA | 2,435 | Topeka, KS (102) | St. Joseph, MO (104) |
+| 4 | New Orleans, LA to Winston-Salem, NC | 710 | South Fulton, GA (135) | Auburn, AL (138) |
+| 5 | Cape Coral, FL to Houston, TX | 846 | Metairie, LA (78) | Kenner, LA (85) |
 
 ## #305: 2027-10-28
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Nashville, TN to Omaha, NE | 606 | Columbia, MO (104) | St. Peters, MO (121) |
-| 2 | Jacksonville, FL to Albuquerque, NM | 1,486 | Shreveport, LA (104) | Texarkana, TX (131) |
-| 3 | Tulsa, OK to Buffalo, NY | 1,021 | Carmel, IN (104) | West Lafayette, IN (121) |
-| 4 | Portland, OR to Louisville, KY | 1,946 | Billings, MT (62) | Box Elder, SD (131) |
-| 5 | Detroit, MI to Winston-Salem, NC | 456 | Akron, OH (67) | Parkersburg, WV (133) |
+| 1 | Madison, WI to Miami, FL | 1,303 | Sandy Springs, GA (138) | Roswell, GA (142) |
+| 2 | Reno, NV to Indianapolis, IN | 1,780 | Greeley, CO (130) | Loveland, CO (132) |
+| 3 | Tallahassee, FL to Cape Coral, FL | 303 | Clearwater, FL (130) | Largo, FL (134) |
+| 4 | Augusta, GA to Laredo, TX | 1,120 | Lafayette, LA (130) | Hattiesburg, MS (137) |
+| 5 | Albuquerque, NM to Santa Clarita, CA | 677 | Surprise, AZ (80) | Flagstaff, AZ (135) |
 
 ## #306: 2027-10-29
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Toledo, OH to Tallahassee, FL | 777 | Knoxville, TN (116) | Oak Ridge, TN (129) |
-| 2 | New York City, NY to Minneapolis, MN | 1,016 | Sterling Heights, MI (108) | Flint, MI (120) |
-| 3 | San Antonio, TX to Las Vegas, NV | 1,071 | Las Cruces, NM (103) | Alamogordo, NM (131) |
-| 4 | Boise, ID to Washington, DC | 2,041 | Sioux Falls, SD (109) | Fort Dodge, IA (127) |
-| 5 | Greensboro, NC to Rochester, NY | 503 | Pittsburgh, PA (64) | Cumberland, MD (137) |
+| 1 | Reno, NV to Lincoln, NE | 1,222 | Provo, UT (101) | Orem, UT (104) |
+| 2 | Dallas, TX to Virginia Beach, VA | 1,212 | Murfreesboro, TN (125) | Franklin, TN (132) |
+| 3 | Bakersfield, CA to Colorado Springs, CO | 817 | St. George, UT (126) | Cedar City, UT (140) |
+| 4 | Santa Clarita, CA to Port St. Lucie, FL | 2,304 | Abilene, TX (136) | Burleson, TX (145) |
+| 5 | Boise, ID to Portland, OR | 345 | Gresham, OR (68) | Caldwell, ID (77) |
 
 ## #307: 2027-10-30
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Columbus, OH to Laredo, TX | 1,277 | Little Rock, AR (101) | Pine Bluff, AR (129) |
-| 2 | San Diego, CA to Port St. Lucie, FL | 2,223 | Killeen, TX (116) | Temple, TX (120) |
-| 3 | Des Moines, IA to Cincinnati, OH | 508 | Peoria, IL (116) | Bloomington, IL (124) |
-| 4 | Louisville, KY to Tallahassee, FL | 547 | South Fulton, GA (111) | Douglasville, GA (124) |
-| 5 | Greensboro, NC to Toledo, OH | 436 | Columbus, OH (69) | Parkersburg, WV (127) |
+| 1 | Spokane, WA to Lexington, KY | 1,782 | Sioux Falls, SD (108) | Sioux City, IA (111) |
+| 2 | Lincoln, NE to Fayetteville, NC | 1,045 | Evansville, IN (137) | Owensboro, KY (147) |
+| 3 | New York City, NY to Sioux Falls, SD | 1,177 | Lansing, MI (140) | Kalamazoo, MI (141) |
+| 4 | Milwaukee, WI to Buffalo, NY | 456 | Sterling Heights, MI (121) | Clinton Township, MI (125) |
+| 5 | Baton Rouge, LA to Dallas, TX | 368 | Tyler, TX (106) | Longview, TX (109) |
 
 ## #308: 2027-10-31
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Winston-Salem, NC to Laredo, TX | 1,274 | Jackson, MS (117) | Pearl, MS (134) |
-| 2 | Lincoln, NE to Lexington, KY | 679 | Springfield, IL (110) | Quincy, IL (121) |
-| 3 | Philadelphia, PA to Charlotte, NC | 451 | Richmond, VA (102) | Tuckahoe, VA (120) |
-| 4 | Toledo, OH to Tucson, AZ | 1,637 | Wichita, KS (106) | Hutchinson, KS (128) |
-| 5 | Indianapolis, IN to Houston, TX | 865 | Memphis, TN (94) | West Memphis, AR (125) |
+| 1 | Denver, CO to Orlando, FL | 1,549 | Little Rock, AR (130) | North Little Rock, AR (151) |
+| 2 | Buffalo, NY to Tampa, FL | 1,051 | Concord, NC (140) | Gastonia, NC (144) |
+| 3 | Indianapolis, IN to Wichita, KS | 619 | Columbia, MO (135) | St. Peters, MO (136) |
+| 4 | Omaha, NE to Chicago, IL | 431 | Cedar Rapids, IA (127) | Iowa City, IA (148) |
+| 5 | Cincinnati, OH to Oklahoma City, OK | 757 | Springfield, MO (103) | Florissant, MO (105) |
 
 ## #309: 2027-11-01
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Augusta, GA to Baton Rouge, LA | 579 | Montgomery, AL (111) | Prattville, AL (122) |
-| 2 | Tallahassee, FL to Cape Coral, FL | 303 | Clearwater, FL (111) | Dunedin, FL (122) |
-| 3 | Sioux Falls, SD to Cleveland, OH | 777 | Madison, WI (109) | Janesville, WI (126) |
-| 4 | Indianapolis, IN to Reno, NV | 1,780 | Greeley, CO (110) | North Platte, NE (120) |
-| 5 | Oklahoma City, OK to Portland, OR | 1,485 | Boulder, CO (81) | Rock Springs, WY (132) |
+| 1 | San Francisco, CA to Laredo, TX | 1,504 | Tempe, AZ (120) | Avondale, AZ (122) |
+| 2 | Buffalo, NY to Sioux Falls, SD | 898 | Green Bay, WI (111) | Racine, WI (122) |
+| 3 | Cape Coral, FL to Baltimore, MD | 932 | North Charleston, SC (133) | Mount Pleasant, SC (141) |
+| 4 | Lexington, KY to Wichita, KS | 701 | St. Louis, MO (106) | O'Fallon, MO (115) |
+| 5 | Tucson, AZ to Modesto, CA | 682 | Victorville, CA (89) | Apple Valley, CA (99) |
 
 ## #310: 2027-11-02
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Port St. Lucie, FL to San Jose, CA | 2,501 | Wichita Falls, TX (116) | Plainview, TX (128) |
-| 2 | Little Rock, AR to Phoenix, AZ | 1,134 | Amarillo, TX (102) | Clovis, NM (126) |
-| 3 | San Francisco, CA to El Paso, TX | 994 | Enterprise, NV (96) | Bullhead City, AZ (129) |
-| 4 | Charlotte, NC to Louisville, KY | 343 | Lexington, KY (70) | Greeneville, TN (122) |
-| 5 | Oxnard, CA to Albuquerque, NM | 714 | Surprise, AZ (74) | Prescott Valley, AZ (122) |
+| 1 | Buffalo, NY to Worcester, MA | 363 | Syracuse, NY (116) | Schenectady, NY (120) |
+| 2 | Madison, WI to Washington, DC | 706 | Toledo, OH (117) | Parma, OH (121) |
+| 3 | Nashville, TN to Riverside, CA | 1,731 | Amarillo, TX (117) | Liberal, KS (146) |
+| 4 | Raleigh, NC to Lexington, KY | 357 | Winston-Salem, NC (92) | Johnson City, TN (95) |
+| 5 | Virginia Beach, VA to Fort Wayne, IN | 573 | Roanoke, VA (69) | Lynchburg, VA (84) |
 
 ## #311: 2027-11-03
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Tampa, FL to Fayetteville, NC | 534 | Savannah, GA (102) | Hilton Head Island, SC (120) |
-| 2 | Des Moines, IA to Houston, TX | 824 | Fayetteville, AR (117) | Fort Smith, AR (121) |
-| 3 | Fresno, CA to Baltimore, MD | 2,334 | Lincoln, NE (100) | Kearney, NE (125) |
-| 4 | Boston, MA to Lincoln, NE | 1,323 | Ann Arbor, MI (120) | Ann Arbor, MI (120) |
-| 5 | Jacksonville, FL to New Orleans, LA | 504 | Tallahassee, FL (90) | Panama City, FL (130) |
+| 1 | Rochester, NY to Santa Clarita, CA | 2,262 | Lincoln, NE (108) | Bellevue, NE (124) |
+| 2 | Toledo, OH to Orlando, FL | 915 | Augusta, GA (107) | Asheville, NC (141) |
+| 3 | Houston, TX to Los Angeles, CA | 1,371 | Las Cruces, NM (140) | Socorro, TX (146) |
+| 4 | Fayetteville, NC to Milwaukee, WI | 733 | Dayton, OH (124) | Springfield, OH (141) |
+| 5 | Atlanta, GA to Tulsa, OK | 677 | Memphis, TN (108) | Jonesboro, AR (123) |
 
 ## #312: 2027-11-04
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | El Paso, TX to Orlando, FL | 1,513 | Beaumont, TX (110) | Lufkin, TX (122) |
-| 2 | Memphis, TN to Detroit, MI | 623 | Evansville, IN (107) | Bloomington, IN (121) |
-| 3 | Huntsville, AL to Albuquerque, NM | 1,135 | Norman, OK (116) | Moore, OK (123) |
-| 4 | Minneapolis, MN to Toledo, OH | 539 | Milwaukee, WI (100) | West Allis, WI (120) |
-| 5 | Atlanta, GA to Indianapolis, IN | 427 | Louisville, KY (75) | Glasgow, KY (120) |
+| 1 | Baltimore, MD to Seattle, WA | 2,328 | Fargo, ND (116) | Bismarck, ND (126) |
+| 2 | San Diego, CA to Modesto, CA | 403 | Bakersfield, CA (115) | Tulare, CA (120) |
+| 3 | Omaha, NE to Baton Rouge, LA | 793 | Fayetteville, AR (129) | Springdale, AR (133) |
+| 4 | Tallahassee, FL to Oklahoma City, OK | 841 | Jackson, MS (117) | Pine Bluff, AR (127) |
+| 5 | Washington, DC to Miami, FL | 925 | Wilmington, NC (107) | Mount Pleasant, SC (109) |
 
 ## #313: 2027-11-05
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Orlando, FL to Austin, TX | 991 | Metairie, LA (114) | Marrero, LA (128) |
-| 2 | Cincinnati, OH to Port St. Lucie, FL | 852 | Augusta, GA (111) | Martinez, GA (128) |
-| 3 | Los Angeles, CA to Omaha, NE | 1,313 | Centennial, CO (87) | Montrose, CO (133) |
-| 4 | Worcester, MA to Richmond, VA | 442 | Edison, NJ (112) | Camden, NJ (120) |
-| 5 | San Francisco, CA to Kansas City, MO | 1,504 | Arvada, CO (87) | Grand Junction, CO (124) |
+| 1 | Baton Rouge, LA to Washington, DC | 992 | Chattanooga, TN (121) | Roswell, GA (124) |
+| 2 | Austin, TX to Memphis, TN | 560 | Shreveport, LA (125) | Longview, TX (138) |
+| 3 | Cincinnati, OH to El Paso, TX | 1,333 | Broken Arrow, OK (139) | Moore, OK (140) |
+| 4 | Portland, OR to Toledo, OH | 1,956 | Billings, MT (85) | Bismarck, ND (104) |
+| 5 | Indianapolis, IN to Winston-Salem, NC | 410 | Lexington, KY (87) | Hamilton, OH (92) |
 
 ## #314: 2027-11-06
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Tampa, FL to Los Angeles, CA | 2,150 | Abilene, TX (119) | Big Spring, TX (126) |
-| 2 | Buffalo, NY to Miami, FL | 1,185 | North Charleston, SC (105) | Florence, SC (130) |
-| 3 | Tulsa, OK to Boston, MA | 1,395 | Dayton, OH (118) | Hamilton, OH (121) |
-| 4 | Raleigh, NC to Atlanta, GA | 355 | Concord, NC (98) | Rock Hill, SC (120) |
-| 5 | Charlotte, NC to Baltimore, MD | 365 | Roanoke, VA (84) | Timberlake, VA (130) |
+| 1 | El Paso, TX to Chicago, IL | 1,249 | Wichita, KS (114) | Enid, OK (143) |
+| 2 | Austin, TX to Omaha, NE | 766 | Norman, OK (129) | Edmond, OK (135) |
+| 3 | Cape Coral, FL to San Diego, CA | 2,147 | Georgetown, TX (137) | Leander, TX (141) |
+| 4 | Fayetteville, NC to Minneapolis, MN | 1,022 | Fishers, IN (135) | Noblesville, IN (143) |
+| 5 | Augusta, GA to Columbus, OH | 452 | Knoxville, TN (64) | Asheville, NC (119) |
 
 ## #315: 2027-11-07
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Atlanta, GA to San Diego, CA | 1,888 | Lubbock, TX (103) | Plainview, TX (134) |
-| 2 | Albuquerque, NM to San Francisco, CA | 895 | St. George, UT (109) | Mesquite, NV (134) |
-| 3 | Tulsa, OK to Fayetteville, NC | 963 | Murfreesboro, TN (112) | Franklin, TN (121) |
-| 4 | Washington, DC to Charlotte, NC | 329 | High Point, NC (86) | Danville, VA (121) |
-| 5 | Wichita, KS to Seattle, WA | 1,434 | Fort Collins, CO (62) | Riverton, WY (141) |
+| 1 | Jacksonville, FL to Cincinnati, OH | 629 | Athens, GA (120) | Greenville, SC (133) |
+| 2 | Des Moines, IA to Worcester, MA | 1,119 | Dearborn, MI (141) | Clinton Township, MI (143) |
+| 3 | Omaha, NE to Laredo, TX | 971 | Wichita Falls, TX (133) | Lawton, OK (136) |
+| 4 | Virginia Beach, VA to Buffalo, NY | 444 | Alexandria, VA (112) | Columbia, MD (130) |
+| 5 | Bakersfield, CA to Minneapolis, MN | 1,504 | Fort Collins, CO (108) | Loveland, CO (116) |
 
 ## #316: 2027-11-08
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Oxnard, CA to Indianapolis, IN | 1,852 | Pueblo, CO (115) | Pueblo West, CO (124) |
-| 2 | Pittsburgh, PA to Tampa, FL | 875 | Columbia, SC (116) | Fort Mill, SC (123) |
-| 3 | Sioux Falls, SD to Columbus, GA | 995 | St. Louis, MO (106) | St. Peters, MO (120) |
-| 4 | Huntsville, AL to St. Louis, MO | 335 | Clarksville, TN (88) | Paducah, KY (129) |
-| 5 | Phoenix, AZ to Oklahoma City, OK | 840 | Rio Rancho, NM (88) | Belen, NM (120) |
+| 1 | Milwaukee, WI to Las Vegas, NV | 1,517 | Centennial, CO (116) | Castle Rock, CO (117) |
+| 2 | Omaha, NE to Orlando, FL | 1,202 | Huntsville, AL (110) | Hoover, AL (117) |
+| 3 | Kansas City, MO to Corpus Christi, TX | 797 | Allen, TX (131) | Rowlett, TX (142) |
+| 4 | Madison, WI to Detroit, MI | 327 | Grand Rapids, MI (120) | Kalamazoo, MI (126) |
+| 5 | Worcester, MA to Memphis, TN | 1,097 | Pittsburgh, PA (94) | Huntington, WV (146) |
 
 ## #317: 2027-11-09
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Houston, TX to Lincoln, NE | 766 | Broken Arrow, OK (112) | Bixby, OK (127) |
-| 2 | Cincinnati, OH to Columbus, GA | 461 | Chattanooga, TN (98) | Cleveland, TN (121) |
-| 3 | Lubbock, TX to Boston, MA | 1,772 | Fishers, IN (109) | Bloomington, IN (121) |
-| 4 | Des Moines, IA to Cleveland, OH | 616 | Naperville, IL (116) | Cicero, IL (122) |
-| 5 | Colorado Springs, CO to Seattle, WA | 1,066 | Boise, ID (68) | Pocatello, ID (120) |
+| 1 | Fayetteville, NC to Wichita, KS | 1,041 | Clarksville, TN (129) | Hendersonville, TN (138) |
+| 2 | Portland, OR to Colorado Springs, CO | 1,021 | Meridian, ID (96) | Ogden, UT (114) |
+| 3 | Toledo, OH to Tulsa, OK | 768 | Springfield, IL (126) | O'Fallon, MO (140) |
+| 4 | Denver, CO to Oklahoma City, OK | 504 | Pueblo, CO (55) | Castle Rock, CO (57) |
+| 5 | Houston, TX to San Jose, CA | 1,609 | Rio Rancho, NM (108) | Roswell, NM (112) |
 
 ## #318: 2027-11-10
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Fayetteville, NC to Colorado Springs, CO | 1,451 | Springfield, MO (100) | Rolla, MO (135) |
-| 2 | Cape Coral, FL to Sioux Falls, SD | 1,436 | Tuscaloosa, AL (95) | Jackson, TN (125) |
-| 3 | New York City, NY to Santa Clarita, CA | 2,452 | Topeka, KS (107) | Manhattan, KS (121) |
-| 4 | St. Louis, MO to Wichita, KS | 393 | Lee's Summit, MO (84) | Clinton, MO (142) |
-| 5 | Cleveland, OH to Worcester, MA | 511 | Syracuse, NY (74) | Binghamton, NY (122) |
+| 1 | Sioux Falls, SD to Pittsburgh, PA | 884 | Elgin, IL (138) | Waukegan, IL (145) |
+| 2 | Corpus Christi, TX to Wichita, KS | 684 | Lewisville, TX (131) | Mansfield, TX (145) |
+| 3 | Columbus, GA to New Orleans, LA | 347 | Mobile, AL (117) | Daphne, AL (139) |
+| 4 | Fresno, CA to Omaha, NE | 1,313 | Boulder, CO (110) | Broomfield, CO (112) |
+| 5 | Kansas City, MO to San Francisco, CA | 1,504 | Arvada, CO (102) | Highlands Ranch, CO (105) |
 
 ## #319: 2027-11-11
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Little Rock, AR to San Antonio, TX | 517 | Tyler, TX (120) | Tyler, TX (120) |
-| 2 | El Paso, TX to Austin, TX | 528 | Odessa, TX (94) | Fort Stockton, TX (131) |
-| 3 | Buffalo, NY to Madison, WI | 532 | Lansing, MI (111) | Flint, MI (122) |
-| 4 | Minneapolis, MN to Louisville, KY | 605 | Rockford, IL (104) | Clinton, IA (122) |
-| 5 | Laredo, TX to Seattle, WA | 1,855 | Provo, UT (93) | Durango, CO (126) |
+| 1 | Raleigh, NC to Austin, TX | 1,168 | Tuscaloosa, AL (132) | Vestavia Hills, AL (141) |
+| 2 | New Orleans, LA to Santa Clarita, CA | 1,687 | Odessa, TX (116) | Roswell, NM (153) |
+| 3 | Boston, MA to Lincoln, NE | 1,323 | Ann Arbor, MI (140) | Livonia, MI (143) |
+| 4 | Portland, OR to Las Vegas, NV | 756 | Sparks, NV (78) | Fernley, NV (113) |
+| 5 | Colorado Springs, CO to Kansas City, MO | 550 | Topeka, KS (62) | Manhattan, KS (88) |
 
 ## #320: 2027-11-12
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Baltimore, MD to Spokane, WA | 2,100 | St. Paul, MN (101) | Richfield, MN (120) |
-| 2 | Memphis, TN to Augusta, GA | 475 | Huntsville, AL (106) | Rome, GA (123) |
-| 3 | Milwaukee, WI to Oklahoma City, OK | 733 | Columbia, MO (103) | Sedalia, MO (127) |
-| 4 | Baton Rouge, LA to Wichita, KS | 612 | Shreveport, LA (81) | Texarkana, TX (120) |
-| 5 | Lincoln, NE to Portland, OR | 1,344 | Billings, MT (68) | Riverton, WY (126) |
+| 1 | Denver, CO to Cincinnati, OH | 1,091 | Independence, MO (121) | St. Joseph, MO (148) |
+| 2 | Tulsa, OK to El Paso, TX | 673 | Lubbock, TX (119) | Plainview, TX (169) |
+| 3 | Augusta, GA to New York City, NY | 665 | Richmond, VA (121) | Burlington, NC (125) |
+| 4 | Chicago, IL to Modesto, CA | 1,784 | Greeley, CO (136) | Loveland, CO (142) |
+| 5 | Orlando, FL to Detroit, MI | 958 | Columbia, SC (102) | Asheville, NC (140) |
 
 ## #321: 2027-11-13
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Cape Coral, FL to Tucson, AZ | 1,782 | Conroe, TX (119) | The Woodlands, TX (121) |
-| 2 | Memphis, TN to Raleigh, NC | 643 | Knoxville, TN (108) | Oak Ridge, TN (123) |
-| 3 | San Antonio, TX to Riverside, CA | 1,153 | Las Cruces, NM (111) | Horizon City, TX (122) |
-| 4 | Jacksonville, FL to Worcester, MA | 989 | Suffolk, VA (118) | Rocky Mount, NC (122) |
-| 5 | Minneapolis, MN to Denver, CO | 698 | Sioux Falls, SD (78) | O'Neill, NE (142) |
+| 1 | San Antonio, TX to Tallahassee, FL | 853 | Lafayette, LA (136) | Kenner, LA (138) |
+| 2 | Omaha, NE to San Francisco, CA | 1,426 | Provo, UT (123) | Orem, UT (126) |
+| 3 | Salt Lake City, UT to San Diego, CA | 628 | Sunrise Manor, NV (126) | Whitney, NV (152) |
+| 4 | Oxnard, CA to Port St. Lucie, FL | 2,340 | Abilene, TX (138) | Burleson, TX (140) |
+| 5 | Corpus Christi, TX to Tampa, FL | 912 | Metairie, LA (65) | Kenner, LA (71) |
 
 ## #322: 2027-11-14
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | New Orleans, LA to Baltimore, MD | 999 | Sandy Springs, GA (111) | Gainesville, GA (124) |
-| 2 | Cape Coral, FL to Little Rock, AR | 834 | Mobile, AL (96) | Pensacola, FL (120) |
-| 3 | Cincinnati, OH to Austin, TX | 967 | Little Rock, AR (109) | Pine Bluff, AR (124) |
-| 4 | Raleigh, NC to Buffalo, NY | 492 | Pittsburgh, PA (67) | Winchester, VA (120) |
-| 5 | Los Angeles, CA to Baton Rouge, LA | 1,596 | Midland, TX (94) | Roswell, NM (125) |
+| 1 | Washington, DC to Omaha, NE | 1,011 | Carmel, IN (135) | Noblesville, IN (143) |
+| 2 | Portland, OR to Greensboro, NC | 2,306 | Sioux Falls, SD (99) | Sioux City, IA (123) |
+| 3 | Richmond, VA to Little Rock, AR | 849 | Murfreesboro, TN (117) | Franklin, TN (121) |
+| 4 | Toledo, OH to Memphis, TN | 571 | Evansville, IN (132) | Bloomington, IN (135) |
+| 5 | Phoenix, AZ to Salt Lake City, UT | 505 | St. George, UT (75) | Flagstaff, AZ (96) |
 
 ## #323: 2027-11-15
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Fort Worth, TX to Columbus, GA | 718 | Jackson, MS (104) | Madison, MS (122) |
-| 2 | Cleveland, OH to Houston, TX | 1,114 | Memphis, TN (97) | Jackson, TN (123) |
-| 3 | Milwaukee, WI to Kansas City, MO | 441 | Davenport, IA (113) | Bettendorf, IA (120) |
-| 4 | Bakersfield, CA to Raleigh, NC | 2,253 | Wichita, KS (102) | Hutchinson, KS (120) |
-| 5 | Pittsburgh, PA to Louisville, KY | 343 | Columbus, OH (81) | Lancaster, OH (123) |
+| 1 | Oklahoma City, OK to St. Louis, MO | 459 | Springfield, MO (127) | Joplin, MO (148) |
+| 2 | Tampa, FL to Las Vegas, NV | 1,986 | Richardson, TX (135) | Mansfield, TX (142) |
+| 3 | Greensboro, NC to Sioux Falls, SD | 1,034 | Peoria, IL (122) | Champaign, IL (144) |
+| 4 | Lubbock, TX to Raleigh, NC | 1,325 | Little Rock, AR (113) | Jonesboro, AR (135) |
+| 5 | Lincoln, NE to Columbus, GA | 865 | Columbia, MO (83) | Jonesboro, AR (120) |
 
 ## #324: 2027-11-16
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Corpus Christi, TX to Tulsa, OK | 583 | Waco, TX (111) | DeSoto, TX (121) |
-| 2 | Fresno, CA to Cleveland, OH | 2,050 | Greeley, CO (99) | North Platte, NE (132) |
-| 3 | Port St. Lucie, FL to St. Louis, MO | 968 | South Fulton, GA (112) | Newnan, GA (126) |
-| 4 | Minneapolis, MN to Riverside, CA | 1,487 | Boulder, CO (114) | Windsor, CO (122) |
-| 5 | Modesto, CA to Spokane, WA | 716 | Sparks, NV (59) | Burns, OR (138) |
+| 1 | Virginia Beach, VA to Las Vegas, NV | 2,160 | Lee's Summit, MO (129) | Lawrence, KS (133) |
+| 2 | New York City, NY to Chicago, IL | 712 | Akron, OH (118) | Erie, PA (119) |
+| 3 | St. Louis, MO to Laredo, TX | 937 | Tyler, TX (133) | Forney, TX (134) |
+| 4 | Fayetteville, NC to Huntsville, AL | 437 | Concord, NC (88) | Asheville, NC (114) |
+| 5 | Toledo, OH to Fort Worth, TX | 975 | St. Louis, MO (102) | O'Fallon, MO (106) |
 
 ## #325: 2027-11-17
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Jacksonville, FL to Virginia Beach, VA | 556 | Wilmington, NC (104) | Myrtle Beach, SC (130) |
-| 2 | Columbus, OH to Nashville, TN | 333 | Lexington, KY (100) | Georgetown, KY (126) |
-| 3 | Chicago, IL to Rochester, NY | 519 | Warren, MI (118) | Clinton Township, MI (121) |
-| 4 | Los Angeles, CA to Lubbock, TX | 940 | Scottsdale, AZ (88) | Payson, AZ (128) |
-| 5 | Cincinnati, OH to San Diego, CA | 1,869 | Amarillo, TX (79) | Dodge City, KS (123) |
+| 1 | Riverside, CA to Port St. Lucie, FL | 2,238 | Waco, TX (132) | Temple, TX (133) |
+| 2 | Huntsville, AL to Boston, MA | 989 | Roanoke, VA (103) | Columbia, MD (107) |
+| 3 | Sioux Falls, SD to Fort Wayne, IN | 615 | Cedar Rapids, IA (115) | Waterloo, IA (129) |
+| 4 | Lexington, KY to Tallahassee, FL | 522 | Sandy Springs, GA (141) | Roswell, GA (144) |
+| 5 | Las Vegas, NV to Memphis, TN | 1,406 | Amarillo, TX (105) | Liberal, KS (144) |
 
 ## #326: 2027-11-18
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Tampa, FL to Nashville, TN | 622 | Columbus, GA (110) | Albany, GA (121) |
-| 2 | Fort Worth, TX to St. Louis, MO | 571 | Fayetteville, AR (113) | Van Buren, AR (132) |
-| 3 | Richmond, VA to Omaha, NE | 1,017 | Carmel, IN (119) | Noblesville, IN (120) |
-| 4 | Port St. Lucie, FL to Tallahassee, FL | 322 | Lakeland, FL (93) | Clermont, FL (120) |
-| 5 | Seattle, WA to Jacksonville, FL | 2,452 | Lincoln, NE (91) | Grand Island, NE (123) |
+| 1 | Raleigh, NC to Milwaukee, WI | 704 | Dayton, OH (120) | Springfield, OH (145) |
+| 2 | Fayetteville, NC to Tampa, FL | 534 | Savannah, GA (118) | Hilton Head Island, SC (147) |
+| 3 | Rochester, NY to Las Vegas, NV | 2,035 | Lincoln, NE (118) | Sioux City, IA (123) |
+| 4 | Oxnard, CA to Reno, NV | 370 | Clovis, CA (136) | Tulare, CA (138) |
+| 5 | Laredo, TX to Fresno, CA | 1,343 | Las Cruces, NM (108) | Queen Creek, AZ (115) |
 
 ## #327: 2027-11-19
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Laredo, TX to Minneapolis, MN | 1,256 | Norman, OK (109) | Stillwater, OK (127) |
-| 2 | Austin, TX to Buffalo, NY | 1,357 | Evansville, IN (106) | Cape Girardeau, MO (124) |
-| 3 | Washington, DC to Salt Lake City, UT | 1,842 | Des Moines, IA (110) | West Des Moines, IA (120) |
-| 4 | Omaha, NE to Lexington, KY | 650 | Springfield, IL (118) | Jacksonville, IL (137) |
-| 5 | Cape Coral, FL to Memphis, TN | 763 | Montgomery, AL (89) | Panama City, FL (120) |
+| 1 | Des Moines, IA to Fort Wayne, IN | 441 | Davenport, IA (126) | Plainfield, IL (136) |
+| 2 | Boston, MA to Las Vegas, NV | 2,369 | Des Moines, IA (128) | Ankeny, IA (147) |
+| 3 | Memphis, TN to Jacksonville, FL | 590 | Columbus, GA (122) | Hoover, AL (129) |
+| 4 | Lubbock, TX to Lexington, KY | 1,019 | Fayetteville, AR (139) | Springdale, AR (140) |
+| 5 | Boise, ID to Santa Clarita, CA | 649 | Visalia, CA (60) | Tulare, CA (63) |
 
 ## #328: 2027-11-20
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Cleveland, OH to Cape Coral, FL | 1,032 | Augusta, GA (112) | Spartanburg, SC (124) |
-| 2 | Fresno, CA to Tampa, FL | 2,246 | Wichita Falls, TX (111) | Plainview, TX (129) |
-| 3 | Columbus, GA to Orlando, FL | 346 | Gainesville, FL (94) | Valdosta, GA (123) |
-| 4 | Tallahassee, FL to Laredo, TX | 942 | Metairie, LA (93) | Bayou Cane, LA (124) |
-| 5 | Louisville, KY to Fayetteville, NC | 441 | Winston-Salem, NC (75) | Kingsport, TN (122) |
+| 1 | St. Louis, MO to Raleigh, NC | 666 | Lexington, KY (106) | Kingsport, TN (119) |
+| 2 | Madison, WI to New Orleans, LA | 907 | Memphis, TN (94) | Jonesboro, AR (122) |
+| 3 | Charlotte, NC to Austin, TX | 1,039 | Jackson, MS (122) | Tupelo, MS (125) |
+| 4 | Baltimore, MD to Port St. Lucie, FL | 856 | Wilmington, NC (126) | Myrtle Beach, SC (154) |
+| 5 | Chicago, IL to Seattle, WA | 1,733 | Billings, MT (95) | Bismarck, ND (103) |
 
 ## #329: 2027-11-21
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Columbus, OH to Des Moines, IA | 566 | Peoria, IL (101) | Kankakee, IL (130) |
-| 2 | Santa Clarita, CA to Lubbock, TX | 957 | Surprise, AZ (85) | Payson, AZ (130) |
-| 3 | Louisville, KY to Sacramento, CA | 1,922 | Centennial, CO (116) | Commerce City, CO (120) |
-| 4 | Cape Coral, FL to Nashville, TN | 722 | Tallahassee, FL (102) | Albany, GA (124) |
-| 5 | Huntsville, AL to Baltimore, MD | 634 | Roanoke, VA (91) | Bristol, TN (126) |
+| 1 | Tucson, AZ to Fort Wayne, IN | 1,549 | Wichita, KS (110) | Enid, OK (124) |
+| 2 | Colorado Springs, CO to Baton Rouge, LA | 966 | Norman, OK (132) | Moore, OK (143) |
+| 3 | Fayetteville, NC to Jacksonville, FL | 364 | North Charleston, SC (134) | Goose Creek, SC (152) |
+| 4 | Atlanta, GA to Pittsburgh, PA | 522 | Knoxville, TN (83) | Asheville, NC (102) |
+| 5 | Albuquerque, NM to Louisville, KY | 1,176 | Broken Arrow, OK (106) | Bentonville, AR (108) |
 
 ## #330: 2027-11-22
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Virginia Beach, VA to Dallas, TX | 1,212 | Murfreesboro, TN (110) | Columbia, TN (123) |
-| 2 | Colorado Springs, CO to Bakersfield, CA | 817 | St. George, UT (107) | Hurricane, UT (124) |
-| 3 | El Paso, TX to Port St. Lucie, FL | 1,597 | Beaumont, TX (116) | Lake Charles, LA (124) |
-| 4 | Cleveland, OH to Chicago, IL | 308 | Toledo, OH (97) | Adrian, MI (125) |
-| 5 | Richmond, VA to Indianapolis, IN | 493 | Dayton, OH (69) | Charleston, WV (120) |
+| 1 | Washington, DC to Kansas City, MO | 941 | Fishers, IN (128) | Bloomington, IN (142) |
+| 2 | Fort Wayne, IN to Miami, FL | 1,098 | Augusta, GA (126) | Greenville, SC (130) |
+| 3 | Fayetteville, NC to Cape Coral, FL | 614 | Palm Coast, FL (115) | Ormond Beach, FL (124) |
+| 4 | Milwaukee, WI to Worcester, MA | 819 | Amherst, NY (133) | Cheektowaga, NY (142) |
+| 5 | Madison, WI to Reno, NV | 1,589 | Fort Collins, CO (88) | Loveland, CO (91) |
 
 ## #331: 2027-11-23
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Tulsa, OK to Winston-Salem, NC | 878 | Clarksville, TN (112) | Hopkinsville, KY (121) |
-| 2 | Baton Rouge, LA to Las Vegas, NV | 1,434 | Lubbock, TX (109) | Clovis, NM (125) |
-| 3 | Huntsville, AL to Stockton, CA | 1,933 | Pueblo, CO (113) | Pueblo West, CO (122) |
-| 4 | Minneapolis, MN to Detroit, MI | 542 | Green Bay, WI (96) | Oshkosh, WI (122) |
-| 5 | Fort Worth, TX to Reno, NV | 1,336 | Rio Rancho, NM (93) | Farmington, NM (130) |
+| 1 | Indianapolis, IN to Jacksonville, FL | 700 | Athens, GA (122) | Cleveland, TN (123) |
+| 2 | Nashville, TN to Reno, NV | 1,807 | Centennial, CO (127) | Highlands Ranch, CO (128) |
+| 3 | Dallas, TX to Raleigh, NC | 1,056 | Huntsville, AL (120) | Madison, AL (143) |
+| 4 | Tucson, AZ to Huntsville, AL | 1,410 | Wichita Falls, TX (141) | Ardmore, OK (153) |
+| 5 | Philadelphia, PA to Detroit, MI | 442 | Pittsburgh, PA (75) | Erie, PA (104) |
 
 ## #332: 2027-11-24
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Baltimore, MD to Fayetteville, NC | 318 | Richmond, VA (109) | Tuckahoe, VA (124) |
-| 2 | Omaha, NE to Houston, TX | 795 | Broken Arrow, OK (116) | Owasso, OK (122) |
-| 3 | Madison, WI to Stockton, CA | 1,701 | Fort Collins, CO (95) | Laramie, WY (129) |
-| 4 | Toledo, OH to Fort Worth, TX | 975 | St. Louis, MO (92) | Farmington, MO (135) |
-| 5 | Tucson, AZ to Santa Clarita, CA | 465 | Buckeye, AZ (74) | Blythe, CA (133) |
+| 1 | El Paso, TX to Denver, CO | 558 | Rio Rancho, NM (113) | Santa Fe, NM (145) |
+| 2 | Madison, WI to Buffalo, NY | 532 | Lansing, MI (130) | Flint, MI (145) |
+| 3 | Omaha, NE to Louisville, KY | 579 | Springfield, IL (127) | Quincy, IL (155) |
+| 4 | San Francisco, CA to Winston-Salem, NC | 2,312 | Pueblo, CO (110) | Castle Rock, CO (115) |
+| 5 | St. Louis, MO to Huntsville, AL | 335 | Clarksville, TN (100) | Columbia, TN (104) |
 
 ## #333: 2027-11-25
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Los Angeles, CA to Baltimore, MD | 2,315 | Topeka, KS (106) | Salina, KS (127) |
-| 2 | Washington, DC to Tampa, FL | 818 | North Charleston, SC (115) | Goose Creek, SC (125) |
-| 3 | Pittsburgh, PA to Minneapolis, MN | 742 | Grand Rapids, MI (110) | Wyoming, MI (120) |
-| 4 | Jacksonville, FL to Tulsa, OK | 920 | Tuscaloosa, AL (113) | Northport, AL (125) |
-| 5 | Memphis, TN to Kansas City, MO | 370 | Springfield, MO (89) | Fort Leonard Wood, MO (120) |
+| 1 | Rochester, NY to Port St. Lucie, FL | 1,107 | Fayetteville, NC (128) | Apex, NC (145) |
+| 2 | Portland, OR to New York City, NY | 2,439 | Fargo, ND (120) | Maple Grove, MN (123) |
+| 3 | Corpus Christi, TX to St. Louis, MO | 855 | Shreveport, LA (117) | Longview, TX (136) |
+| 4 | Sioux Falls, SD to Bakersfield, CA | 1,311 | Boulder, CO (95) | Longmont, CO (96) |
+| 5 | San Francisco, CA to Tucson, AZ | 754 | Victorville, CA (107) | Hesperia, CA (108) |
 
 ## #334: 2027-11-26
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Tampa, FL to Rochester, NY | 1,085 | Concord, NC (119) | Huntersville, NC (120) |
-| 2 | Stockton, CA to Laredo, TX | 1,452 | Tempe, AZ (95) | Payson, AZ (122) |
-| 3 | Philadelphia, PA to Columbus, GA | 753 | High Point, NC (113) | Danville, VA (120) |
-| 4 | Winston-Salem, NC to Orlando, FL | 527 | Savannah, GA (115) | Hilton Head Island, SC (129) |
-| 5 | Dallas, TX to Portland, OR | 1,631 | Provo, UT (88) | Clifton, CO (128) |
+| 1 | Jacksonville, FL to Seattle, WA | 2,452 | Topeka, KS (106) | Manhattan, KS (128) |
+| 2 | Sacramento, CA to Boise, ID | 443 | Sparks, NV (90) | Fernley, NV (103) |
+| 3 | Cape Coral, FL to Omaha, NE | 1,290 | Tuscaloosa, AL (133) | Collierville, TN (140) |
+| 4 | Rochester, NY to St. Louis, MO | 727 | Toledo, OH (115) | Muncie, IN (125) |
+| 5 | Los Angeles, CA to San Francisco, CA | 347 | Salinas, CA (95) | Tulare, CA (102) |
 
 ## #335: 2027-11-27
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Corpus Christi, TX to Fort Worth, TX | 340 | Round Rock, TX (111) | Pflugerville, TX (120) |
-| 2 | Indianapolis, IN to Wichita, KS | 619 | Columbia, MO (116) | Jefferson City, MO (126) |
-| 3 | Orlando, FL to Omaha, NE | 1,202 | Huntsville, AL (98) | Jackson, TN (121) |
-| 4 | Pittsburgh, PA to Cape Coral, FL | 965 | Columbia, SC (116) | Aiken, SC (122) |
-| 5 | Seattle, WA to Louisville, KY | 1,939 | Billings, MT (71) | Rapid City, SD (121) |
+| 1 | Memphis, TN to Columbus, GA | 345 | Birmingham, AL (121) | Hoover, AL (133) |
+| 2 | Columbus, OH to Denver, CO | 1,163 | Independence, MO (101) | St. Joseph, MO (134) |
+| 3 | Detroit, MI to San Francisco, CA | 2,087 | Greeley, CO (116) | Loveland, CO (120) |
+| 4 | Orlando, FL to Worcester, MA | 1,089 | Suffolk, VA (127) | Greenville, NC (142) |
+| 5 | Las Vegas, NV to Seattle, WA | 871 | Bend, OR (73) | Redmond, OR (85) |
 
 ## #336: 2027-11-28
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Seattle, WA to Rochester, NY | 2,161 | Fargo, ND (107) | Jamestown, ND (132) |
-| 2 | Huntsville, AL to Richmond, VA | 545 | Knoxville, TN (88) | Johnson City, TN (123) |
-| 3 | Minneapolis, MN to Winston-Salem, NC | 917 | Fishers, IN (112) | Kokomo, IN (126) |
-| 4 | Fort Worth, TX to Riverside, CA | 1,160 | Las Cruces, NM (81) | Socorro, NM (140) |
-| 5 | New Orleans, LA to Dallas, TX | 443 | Tyler, TX (78) | Natchitoches, LA (123) |
+| 1 | Miami, FL to Columbus, GA | 545 | Gainesville, FL (124) | Spring Hill, FL (130) |
+| 2 | Oklahoma City, OK to El Paso, TX | 576 | Lubbock, TX (124) | Plainview, TX (161) |
+| 3 | Sioux Falls, SD to Modesto, CA | 1,332 | West Jordan, UT (117) | Orem, UT (119) |
+| 4 | Laredo, TX to Seattle, WA | 1,855 | Provo, UT (109) | Orem, UT (111) |
+| 5 | Boise, ID to Denver, CO | 637 | Salt Lake City, UT (68) | Sandy, UT (70) |
 
 ## #337: 2027-11-29
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Baltimore, MD to Fort Wayne, IN | 467 | Pittsburgh, PA (101) | Mount Lebanon, PA (123) |
-| 2 | Raleigh, NC to Portland, OR | 2,372 | Sioux Falls, SD (94) | Norfolk, NE (127) |
-| 3 | Corpus Christi, TX to Louisville, KY | 986 | Shreveport, LA (89) | Monroe, LA (122) |
-| 4 | Lubbock, TX to Atlanta, GA | 1,003 | Little Rock, AR (96) | Pine Bluff, AR (121) |
-| 5 | Charlotte, NC to Huntsville, AL | 327 | Chattanooga, TN (84) | Toccoa, GA (120) |
+| 1 | Boise, ID to Pittsburgh, PA | 1,856 | Sioux Falls, SD (127) | Sioux City, IA (128) |
+| 2 | Reno, NV to Lubbock, TX | 1,076 | St. George, UT (95) | Farmington, NM (125) |
+| 3 | Jacksonville, FL to Austin, TX | 959 | Metairie, LA (125) | Gulfport, MS (145) |
+| 4 | New Orleans, LA to Tampa, FL | 481 | Clearwater, FL (57) | Largo, FL (59) |
+| 5 | Little Rock, AR to Louisville, KY | 436 | Evansville, IN (83) | Jonesboro, AR (108) |
 
 ## #338: 2027-11-30
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Louisville, KY to Orlando, FL | 717 | Athens, GA (114) | Duluth, GA (120) |
-| 2 | San Diego, CA to Richmond, VA | 2,252 | Wichita, KS (100) | Enid, OK (125) |
-| 3 | Toledo, OH to Houston, TX | 1,054 | Memphis, TN (99) | Paragould, AR (125) |
-| 4 | Wichita, KS to Tampa, FL | 1,093 | Jackson, MS (96) | Meridian, MS (125) |
-| 5 | Albuquerque, NM to Bakersfield, CA | 698 | Henderson, NV (75) | Chino Valley, AZ (121) |
+| 1 | Worcester, MA to San Antonio, TX | 1,727 | Murfreesboro, TN (126) | Franklin, TN (140) |
+| 2 | Richmond, VA to Boston, MA | 474 | Edison, NJ (129) | Trenton, NJ (136) |
+| 3 | Kansas City, MO to Chicago, IL | 411 | Peoria, IL (105) | Moline, IL (113) |
+| 4 | Colorado Springs, CO to Augusta, GA | 1,323 | Springfield, MO (128) | Rogers, AR (134) |
+| 5 | Huntsville, AL to Lubbock, TX | 876 | Little Rock, AR (105) | Fort Smith, AR (111) |
 
 ## #339: 2027-12-01
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | San Francisco, CA to Cleveland, OH | 2,162 | Greeley, CO (103) | North Platte, NE (124) |
-| 2 | Lincoln, NE to Rochester, NY | 990 | Elgin, IL (115) | Waukegan, IL (122) |
-| 3 | Austin, TX to Albuquerque, NM | 615 | Midland, TX (99) | Big Spring, TX (127) |
-| 4 | Jacksonville, FL to Baltimore, MD | 682 | Fayetteville, NC (112) | Fuquay-Varina, NC (120) |
-| 5 | Tucson, AZ to Sacramento, CA | 739 | Enterprise, NV (92) | Fort Irwin, CA (130) |
+| 1 | Worcester, MA to Boise, ID | 2,221 | St. Paul, MN (121) | Bloomington, MN (144) |
+| 2 | Tucson, AZ to Fort Worth, TX | 793 | Odessa, TX (97) | Roswell, NM (130) |
+| 3 | Kansas City, MO to Lexington, KY | 551 | St. Louis, MO (119) | O'Fallon, MO (129) |
+| 4 | Tallahassee, FL to Indianapolis, IN | 653 | Chattanooga, TN (131) | Cleveland, TN (153) |
+| 5 | Omaha, NE to St. Louis, MO | 354 | Columbia, MO (94) | Quincy, IL (106) |
 
 ## #340: 2027-12-02
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Port St. Lucie, FL to Washington, DC | 824 | Wilmington, NC (101) | Myrtle Beach, SC (125) |
-| 2 | Huntsville, AL to Buffalo, NY | 699 | Lexington, KY (86) | Athens, OH (124) |
-| 3 | Richmond, VA to Minneapolis, MN | 965 | South Bend, IN (110) | Elkhart, IN (120) |
-| 4 | Modesto, CA to Indianapolis, IN | 1,872 | Thornton, CO (116) | Broomfield, CO (120) |
-| 5 | Tulsa, OK to Phoenix, AZ | 930 | Amarillo, TX (90) | Edgewood, NM (120) |
+| 1 | Pittsburgh, PA to Charlotte, NC | 363 | Roanoke, VA (118) | Blacksburg, VA (148) |
+| 2 | Little Rock, AR to Austin, TX | 443 | Tyler, TX (141) | Longview, TX (142) |
+| 3 | Chicago, IL to Atlanta, GA | 587 | Louisville, KY (104) | Bloomington, IN (118) |
+| 4 | Columbus, GA to Oxnard, CA | 1,968 | Amarillo, TX (122) | Clovis, NM (154) |
+| 5 | Baton Rouge, LA to Jacksonville, FL | 568 | Mobile, AL (105) | Dothan, AL (109) |
 
 ## #341: 2027-12-03
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | San Jose, CA to San Diego, CA | 417 | Simi Valley, CA (103) | Shafter, CA (121) |
-| 2 | New York City, NY to San Francisco, CA | 2,566 | Lincoln, NE (93) | Fremont, NE (122) |
-| 3 | Baton Rouge, LA to Omaha, NE | 793 | Fayetteville, AR (110) | Russellville, AR (129) |
-| 4 | Spokane, WA to Santa Clarita, CA | 919 | Sparks, NV (74) | Winnemucca, NV (143) |
-| 5 | Little Rock, AR to Tampa, FL | 746 | Mobile, AL (83) | Crestview, FL (123) |
+| 1 | Lubbock, TX to Tucson, AZ | 534 | Las Cruces, NM (116) | Alamogordo, NM (161) |
+| 2 | Cape Coral, FL to Fresno, CA | 2,316 | Abilene, TX (133) | Burleson, TX (135) |
+| 3 | Milwaukee, WI to Greensboro, NC | 646 | Dayton, OH (133) | Springfield, OH (151) |
+| 4 | San Diego, CA to Laredo, TX | 1,113 | Tucson, AZ (64) | Casas Adobes, AZ (83) |
+| 5 | Albuquerque, NM to Madison, WI | 1,074 | Lincoln, NE (94) | Bellevue, NE (101) |
 
 ## #342: 2027-12-04
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Madison, WI to Memphis, TN | 549 | Springfield, IL (113) | Belleville, IL (123) |
-| 2 | Winston-Salem, NC to Kansas City, MO | 811 | Evansville, IN (119) | Owensboro, KY (127) |
-| 3 | San Diego, CA to Jacksonville, FL | 2,088 | Abilene, TX (117) | Weatherford, TX (125) |
-| 4 | Washington, DC to Milwaukee, WI | 635 | Akron, OH (109) | Elyria, OH (122) |
-| 5 | Denver, CO to Salt Lake City, UT | 371 | Boulder, CO (57) | Vernal, UT (125) |
+| 1 | Virginia Beach, VA to Baton Rouge, LA | 979 | Sandy Springs, GA (139) | Roswell, GA (140) |
+| 2 | Wichita, KS to Memphis, TN | 442 | Fayetteville, AR (119) | Springdale, AR (130) |
+| 3 | Phoenix, AZ to New York City, NY | 2,140 | Lee's Summit, MO (140) | Shawnee, KS (145) |
+| 4 | Buffalo, NY to Louisville, KY | 482 | Akron, OH (118) | Parma, OH (128) |
+| 5 | Columbus, GA to Cape Coral, FL | 447 | Tallahassee, FL (103) | Spring Hill, FL (110) |
 
 ## #343: 2027-12-05
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Wichita, KS to Austin, TX | 514 | Denton, TX (101) | Ardmore, OK (127) |
-| 2 | Jacksonville, FL to Bakersfield, CA | 2,183 | Wichita Falls, TX (116) | Duncan, OK (124) |
-| 3 | Tallahassee, FL to San Antonio, TX | 853 | Lafayette, LA (117) | Laplace, LA (126) |
-| 4 | Huntsville, AL to Phoenix, AZ | 1,457 | Norman, OK (103) | Duncan, OK (125) |
-| 5 | San Francisco, CA to Santa Clarita, CA | 319 | Salinas, CA (87) | Coalinga, CA (138) |
+| 1 | San Antonio, TX to Winston-Salem, NC | 1,154 | Jackson, MS (122) | Tupelo, MS (133) |
+| 2 | Madison, WI to Seattle, WA | 1,617 | Billings, MT (99) | Williston, ND (107) |
+| 3 | Columbus, GA to Detroit, MI | 690 | Lexington, KY (111) | Covington, KY (114) |
+| 4 | Tulsa, OK to Huntsville, AL | 538 | Memphis, TN (94) | Jonesboro, AR (134) |
+| 5 | Raleigh, NC to Louisville, KY | 429 | High Point, NC (82) | Johnson City, TN (108) |
 
 ## #344: 2027-12-06
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Cape Coral, FL to Dallas, TX | 989 | Metairie, LA (111) | Marrero, LA (123) |
-| 2 | Salt Lake City, UT to Wichita, KS | 806 | Centennial, CO (120) | Centennial, CO (120) |
-| 3 | Pittsburgh, PA to Fayetteville, NC | 377 | Roanoke, VA (101) | Staunton, VA (122) |
-| 4 | Corpus Christi, TX to Tucson, AZ | 864 | El Paso, TX (61) | Alpine, TX (144) |
-| 5 | Modesto, CA to Minneapolis, MN | 1,517 | West Jordan, UT (78) | Rock Springs, WY (127) |
+| 1 | Minneapolis, MN to Raleigh, NC | 996 | South Bend, IN (125) | Noblesville, IN (131) |
+| 2 | Omaha, NE to Dallas, TX | 587 | Broken Arrow, OK (111) | Stillwater, OK (130) |
+| 3 | St. Louis, MO to El Paso, TX | 1,033 | Norman, OK (119) | Edmond, OK (134) |
+| 4 | Nashville, TN to Fayetteville, NC | 451 | Knoxville, TN (114) | Asheville, NC (143) |
+| 5 | Reno, NV to Augusta, GA | 2,127 | Wichita, KS (101) | Enid, OK (117) |
 
 ## #345: 2027-12-07
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Cleveland, OH to New Orleans, LA | 925 | Murfreesboro, TN (116) | Smyrna, TN (123) |
-| 2 | Riverside, CA to Miami, FL | 2,286 | Georgetown, TX (118) | Temple, TX (121) |
-| 3 | Port St. Lucie, FL to Nashville, TN | 720 | Macon, GA (101) | Perry, GA (128) |
-| 4 | San Diego, CA to Modesto, CA | 403 | Bakersfield, CA (107) | Oildale, CA (130) |
-| 5 | Las Vegas, NV to Denver, CO | 605 | St. George, UT (62) | Moab, UT (138) |
+| 1 | Minneapolis, MN to St. Louis, MO | 466 | Cedar Rapids, IA (137) | Iowa City, IA (148) |
+| 2 | Oxnard, CA to El Paso, TX | 754 | Buckeye, AZ (138) | Maricopa, AZ (144) |
+| 3 | Salt Lake City, UT to Pittsburgh, PA | 1,664 | Des Moines, IA (115) | Sioux City, IA (133) |
+| 4 | Richmond, VA to Omaha, NE | 1,017 | Carmel, IN (140) | Noblesville, IN (143) |
+| 5 | Columbus, GA to Houston, TX | 641 | Baton Rouge, LA (105) | Hattiesburg, MS (146) |
 
 ## #346: 2027-12-08
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Cleveland, OH to Louisville, KY | 311 | Dayton, OH (114) | Springfield, OH (126) |
-| 2 | San Francisco, CA to Fort Worth, TX | 1,454 | Rio Rancho, NM (95) | Gallup, NM (133) |
-| 3 | Winston-Salem, NC to Oklahoma City, OK | 968 | Clarksville, TN (100) | Paragould, AR (120) |
-| 4 | Huntsville, AL to Reno, NV | 1,849 | Pueblo, CO (110) | Pueblo West, CO (120) |
-| 5 | Indianapolis, IN to Lincoln, NE | 558 | Peoria, IL (91) | Burlington, IA (123) |
+| 1 | San Jose, CA to Madison, WI | 1,748 | Fort Collins, CO (114) | Loveland, CO (121) |
+| 2 | Colorado Springs, CO to Houston, TX | 826 | Wichita Falls, TX (119) | Altus, OK (162) |
+| 3 | Toledo, OH to Philadelphia, PA | 454 | Pittsburgh, PA (101) | Youngstown, OH (130) |
+| 4 | Oklahoma City, OK to Worcester, MA | 1,454 | Fishers, IN (134) | Bloomington, IN (139) |
+| 5 | Denver, CO to Wichita, KS | 436 | Centennial, CO (57) | Castle Rock, CO (60) |
 
 ## #347: 2027-12-09
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Denver, CO to Laredo, TX | 902 | Lubbock, TX (112) | Plainview, TX (127) |
-| 2 | Buffalo, NY to Boston, MA | 399 | Albany, NY (107) | Niskayuna, NY (121) |
-| 3 | Chicago, IL to Reno, NV | 1,683 | Fort Collins, CO (93) | Laramie, WY (122) |
-| 4 | Las Vegas, NV to Seattle, WA | 871 | Bend, OR (62) | Winnemucca, NV (133) |
-| 5 | Toledo, OH to Dallas, TX | 951 | St. Louis, MO (91) | Carbondale, IL (120) |
+| 1 | New Orleans, LA to San Jose, CA | 1,890 | Rio Rancho, NM (133) | South Valley, NM (152) |
+| 2 | Port St. Lucie, FL to Greensboro, NC | 607 | North Charleston, SC (120) | Mount Pleasant, SC (125) |
+| 3 | Oklahoma City, OK to Buffalo, NY | 1,119 | Springfield, IL (129) | Champaign, IL (139) |
+| 4 | Houston, TX to Rochester, NY | 1,347 | Clarksville, TN (131) | Bowling Green, KY (142) |
+| 5 | Albuquerque, NM to Sioux Falls, SD | 788 | Pueblo, CO (86) | Kearney, NE (95) |
 
 ## #348: 2027-12-10
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Phoenix, AZ to Baltimore, MD | 2,001 | Springfield, MO (103) | Joplin, MO (120) |
-| 2 | Los Angeles, CA to Sacramento, CA | 361 | Clovis, CA (107) | Hanford, CA (126) |
-| 3 | Tulsa, OK to Sioux Falls, SD | 512 | Topeka, KS (99) | Beatrice, NE (132) |
-| 4 | Winston-Salem, NC to Austin, TX | 1,087 | Tuscaloosa, AL (96) | Starkville, MS (133) |
-| 5 | Little Rock, AR to Colorado Springs, CO | 748 | Broken Arrow, OK (81) | Ponca City, OK (121) |
+| 1 | Charlotte, NC to Columbus, GA | 305 | Athens, GA (127) | Anderson, SC (139) |
+| 2 | Tampa, FL to Worcester, MA | 1,156 | Wilmington, NC (131) | Greenville, NC (144) |
+| 3 | Rochester, NY to Spokane, WA | 1,934 | Fargo, ND (136) | Grand Forks, ND (143) |
+| 4 | Virginia Beach, VA to Augusta, GA | 411 | Fayetteville, NC (127) | Apex, NC (133) |
+| 5 | Denver, CO to Salt Lake City, UT | 371 | Boulder, CO (67) | Grand Junction, CO (70) |
 
 ## #349: 2027-12-11
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Minneapolis, MN to Fort Wayne, IN | 489 | Madison, WI (110) | Sun Prairie, WI (130) |
-| 2 | Albuquerque, NM to Rochester, NY | 1,643 | Independence, MO (107) | Liberty, MO (122) |
-| 3 | Colorado Springs, CO to Reno, NV | 804 | Provo, UT (96) | Santaquin, UT (122) |
-| 4 | Richmond, VA to Columbus, GA | 552 | Concord, NC (113) | Gastonia, NC (122) |
-| 5 | San Jose, CA to San Antonio, TX | 1,452 | Scottsdale, AZ (84) | Payson, AZ (126) |
+| 1 | Lincoln, NE to Little Rock, AR | 482 | Olathe, KS (112) | Lawrence, KS (114) |
+| 2 | Riverside, CA to Pittsburgh, PA | 2,090 | Topeka, KS (106) | Manhattan, KS (130) |
+| 3 | Corpus Christi, TX to Baltimore, MD | 1,431 | Tuscaloosa, AL (128) | Madison, AL (143) |
+| 4 | Reno, NV to Las Vegas, NV | 345 | Sparks, NV (64) | Carson City, NV (75) |
+| 5 | Fort Worth, TX to Charlotte, NC | 959 | Huntsville, AL (95) | Jackson, TN (101) |
 
 ## #350: 2027-12-12
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Greensboro, NC to Cape Coral, FL | 669 | Savannah, GA (108) | Hilton Head Island, SC (120) |
-| 2 | Louisville, KY to Milwaukee, WI | 349 | Carmel, IN (102) | Lafayette, IN (122) |
-| 3 | New York City, NY to Winston-Salem, NC | 464 | Alexandria, VA (113) | Waldorf, MD (124) |
-| 4 | Tulsa, OK to Madison, WI | 593 | Columbia, MO (93) | Kirksville, MO (132) |
-| 5 | Seattle, WA to Fort Wayne, IN | 1,872 | Billings, MT (70) | Dickinson, ND (120) |
+| 1 | Lexington, KY to Minneapolis, MN | 663 | Joliet, IL (131) | Bolingbrook, IL (139) |
+| 2 | Cleveland, OH to Fresno, CA | 2,050 | Greeley, CO (116) | Loveland, CO (117) |
+| 3 | Bakersfield, CA to El Paso, TX | 763 | Goodyear, AZ (137) | Avondale, AZ (141) |
+| 4 | Corpus Christi, TX to Oklahoma City, OK | 530 | Waco, TX (131) | Temple, TX (138) |
+| 5 | Virginia Beach, VA to Columbus, OH | 436 | Richmond, VA (85) | Lynchburg, VA (99) |
 
 ## #351: 2027-12-13
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Tallahassee, FL to Detroit, MI | 825 | Knoxville, TN (113) | Oak Ridge, TN (123) |
-| 2 | Omaha, NE to Chicago, IL | 431 | Cedar Rapids, IA (109) | Iowa City, IA (124) |
-| 3 | Portland, OR to Buffalo, NY | 2,150 | Fargo, ND (95) | Bismarck, ND (121) |
-| 4 | Sacramento, CA to San Antonio, TX | 1,456 | Las Cruces, NM (75) | Show Low, AZ (134) |
-| 5 | Worcester, MA to Fayetteville, NC | 627 | Hampton, VA (82) | Dover, DE (125) |
+| 1 | Lincoln, NE to Rochester, NY | 990 | Elgin, IL (134) | Kenosha, WI (140) |
+| 2 | San Francisco, CA to Cincinnati, OH | 2,038 | Westminster, CO (135) | Highlands Ranch, CO (136) |
+| 3 | Boston, MA to Cleveland, OH | 550 | Syracuse, NY (92) | Scranton, PA (116) |
+| 4 | Albuquerque, NM to Austin, TX | 615 | Midland, TX (115) | Hobbs, NM (137) |
+| 5 | Richmond, VA to Miami, FL | 830 | Charleston, SC (93) | Mount Pleasant, SC (102) |
 
 ## #352: 2027-12-14
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Orlando, FL to Boston, MA | 1,116 | Suffolk, VA (106) | New Bern, NC (129) |
-| 2 | Virginia Beach, VA to Omaha, NE | 1,111 | Fishers, IN (116) | Greenwood, IN (124) |
-| 3 | Lexington, KY to Fort Worth, TX | 809 | Little Rock, AR (100) | Jonesboro, AR (121) |
-| 4 | Spokane, WA to Fayetteville, NC | 2,153 | Sioux Falls, SD (112) | Sioux City, IA (120) |
-| 5 | Worcester, MA to Cincinnati, OH | 700 | Pittsburgh, PA (94) | Altoona, PA (124) |
+| 1 | Salt Lake City, UT to Portland, OR | 635 | Nampa, ID (130) | Caldwell, ID (136) |
+| 2 | Madison, WI to Nashville, TN | 497 | Evansville, IN (100) | Champaign, IL (141) |
+| 3 | San Francisco, CA to Albuquerque, NM | 895 | St. George, UT (128) | Whitney, NV (140) |
+| 4 | Spokane, WA to Indianapolis, IN | 1,641 | Sioux Falls, SD (91) | Bismarck, ND (92) |
+| 5 | Boise, ID to Seattle, WA | 405 | Kent, WA (61) | Federal Way, WA (62) |
 
 ## #353: 2027-12-15
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Oklahoma City, OK to Baton Rouge, LA | 505 | Shreveport, LA (110) | Marshall, TX (124) |
-| 2 | Richmond, VA to Oxnard, CA | 2,328 | Wichita, KS (104) | Hutchinson, KS (127) |
-| 3 | Winston-Salem, NC to Dallas, TX | 970 | Huntsville, AL (92) | Florence, AL (124) |
-| 4 | Laredo, TX to Fayetteville, NC | 1,322 | Jackson, MS (105) | Hattiesburg, MS (124) |
-| 5 | Huntsville, AL to Port St. Lucie, FL | 632 | Gainesville, FL (91) | Valdosta, GA (126) |
+| 1 | Fort Wayne, IN to Lubbock, TX | 1,054 | Springfield, MO (121) | Joplin, MO (149) |
+| 2 | Virginia Beach, VA to Spokane, WA | 2,217 | Rochester, MN (125) | Bloomington, MN (127) |
+| 3 | Oklahoma City, OK to Atlanta, GA | 755 | Little Rock, AR (115) | North Little Rock, AR (134) |
+| 4 | Washington, DC to Austin, TX | 1,316 | Murfreesboro, TN (119) | Franklin, TN (131) |
+| 5 | El Paso, TX to Las Vegas, NV | 582 | Scottsdale, AZ (85) | Queen Creek, AZ (94) |
 
 ## #354: 2027-12-16
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Orlando, FL to Lexington, KY | 677 | Athens, GA (110) | Grovetown, GA (122) |
-| 2 | Cleveland, OH to Omaha, NE | 738 | Aurora, IL (114) | Bolingbrook, IL (120) |
-| 3 | Columbus, OH to Corpus Christi, TX | 1,175 | Memphis, TN (94) | Greenville, MS (128) |
-| 4 | Miami, FL to Jacksonville, FL | 327 | Palm Bay, FL (111) | Merritt Island, FL (123) |
-| 5 | Tallahassee, FL to Seattle, WA | 2,329 | Greeley, CO (81) | North Platte, NE (131) |
+| 1 | Chicago, IL to Charlotte, NC | 587 | Cincinnati, OH (116) | Hamilton, OH (137) |
+| 2 | Fort Worth, TX to Portland, OR | 1,611 | Provo, UT (108) | Orem, UT (111) |
+| 3 | Huntsville, AL to Sioux Falls, SD | 815 | Columbia, MO (114) | O'Fallon, MO (139) |
+| 4 | Kansas City, MO to Detroit, MI | 643 | Peoria, IL (137) | Bloomington, IL (141) |
+| 5 | San Antonio, TX to Miami, FL | 1,147 | Metairie, LA (71) | Kenner, LA (78) |
 
 ## #355: 2027-12-17
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Houston, TX to Salt Lake City, UT | 1,199 | Amarillo, TX (106) | Canyon, TX (129) |
-| 2 | El Paso, TX to Baton Rouge, LA | 909 | Killeen, TX (110) | Copperas Cove, TX (124) |
-| 3 | Phoenix, AZ to New York City, NY | 2,140 | Lee's Summit, MO (119) | Shawnee, KS (121) |
-| 4 | Winston-Salem, NC to Indianapolis, IN | 410 | Lexington, KY (79) | Maysville, KY (127) |
-| 5 | Chicago, IL to Virginia Beach, VA | 712 | Columbus, OH (89) | Lancaster, OH (122) |
+| 1 | Baltimore, MD to Huntsville, AL | 634 | Roanoke, VA (107) | Johnson City, TN (128) |
+| 2 | Buffalo, NY to Boston, MA | 399 | Albany, NY (126) | Schenectady, NY (135) |
+| 3 | Greensboro, NC to Tampa, FL | 583 | Savannah, GA (136) | Hilton Head Island, SC (152) |
+| 4 | Sioux Falls, SD to Sacramento, CA | 1,330 | West Jordan, UT (110) | Sandy, UT (114) |
+| 5 | Charlotte, NC to Oxnard, CA | 2,165 | Amarillo, TX (110) | Edmond, OK (121) |
 
 ## #356: 2027-12-18
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Reno, NV to Baltimore, MD | 2,284 | Lincoln, NE (102) | Grand Island, NE (123) |
-| 2 | Milwaukee, WI to Cincinnati, OH | 323 | South Bend, IN (108) | Marion, IN (122) |
-| 3 | Tallahassee, FL to Denver, CO | 1,331 | Fayetteville, AR (116) | Fort Smith, AR (121) |
-| 4 | Fort Wayne, IN to Sioux Falls, SD | 615 | Rockford, IL (99) | Dubuque, IA (126) |
-| 5 | Oxnard, CA to Laredo, TX | 1,252 | Tucson, AZ (86) | Sierra Vista, AZ (120) |
+| 1 | Santa Clarita, CA to Orlando, FL | 2,215 | Abilene, TX (136) | Burleson, TX (141) |
+| 2 | San Antonio, TX to Bakersfield, CA | 1,263 | Las Cruces, NM (126) | Horizon City, TX (131) |
+| 3 | San Diego, CA to San Jose, CA | 417 | Simi Valley, CA (120) | Camarillo, CA (129) |
+| 4 | Greensboro, NC to Fort Wayne, IN | 453 | Dayton, OH (88) | Springfield, OH (106) |
+| 5 | Indianapolis, IN to Denver, CO | 998 | Lincoln, NE (105) | St. Joseph, MO (140) |
 
 ## #357: 2027-12-19
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Oxnard, CA to Tampa, FL | 2,203 | Abilene, TX (119) | Big Spring, TX (129) |
-| 2 | Madison, WI to Atlanta, GA | 699 | Evansville, IN (97) | Radcliff, KY (123) |
-| 3 | Baton Rouge, LA to Laredo, TX | 542 | League City, TX (111) | Texas City, TX (121) |
-| 4 | Buffalo, NY to Oklahoma City, OK | 1,119 | Springfield, IL (110) | Decatur, IL (121) |
-| 5 | Portland, OR to Phoenix, AZ | 1,006 | Sparks, NV (59) | Winnemucca, NV (125) |
+| 1 | Charlotte, NC to Baton Rouge, LA | 685 | Montgomery, AL (119) | Hoover, AL (123) |
+| 2 | Cincinnati, OH to Rochester, NY | 454 | Akron, OH (129) | Parma, OH (132) |
+| 3 | Houston, TX to Minneapolis, MN | 1,058 | Fayetteville, AR (125) | Springdale, AR (130) |
+| 4 | Port St. Lucie, FL to El Paso, TX | 1,597 | Beaumont, TX (135) | Lake Charles, LA (149) |
+| 5 | Miami, FL to Wichita, KS | 1,297 | Mobile, AL (107) | Pensacola, FL (124) |
 
 ## #358: 2027-12-20
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Modesto, CA to Port St. Lucie, FL | 2,454 | Wichita Falls, TX (119) | Duncan, OK (124) |
-| 2 | Tampa, FL to Columbus, GA | 347 | Tallahassee, FL (101) | Thomasville, GA (126) |
-| 3 | Washington, DC to Chicago, IL | 594 | Akron, OH (91) | Mansfield, OH (126) |
-| 4 | Greensboro, NC to Tallahassee, FL | 468 | Augusta, GA (114) | Martinez, GA (130) |
-| 5 | Spokane, WA to San Diego, CA | 1,033 | Nampa, ID (65) | Winnemucca, NV (136) |
+| 1 | San Antonio, TX to Kansas City, MO | 705 | Allen, TX (120) | Flower Mound, TX (126) |
+| 2 | Little Rock, AR to Huntsville, AL | 324 | Memphis, TN (92) | Bartlett, TN (129) |
+| 3 | Chicago, IL to Augusta, GA | 657 | Lexington, KY (118) | Jeffersonville, IN (131) |
+| 4 | Cape Coral, FL to Wichita, KS | 1,181 | Jackson, MS (122) | Hattiesburg, MS (132) |
+| 5 | Seattle, WA to Nashville, TN | 1,970 | Billings, MT (76) | Rapid City, SD (140) |
 
 ## #359: 2027-12-21
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Washington, DC to Boston, MA | 394 | Edison, NJ (120) | Edison, NJ (120) |
-| 2 | San Diego, CA to Greensboro, NC | 2,130 | Norman, OK (107) | Enid, OK (122) |
-| 3 | Charlotte, NC to Pittsburgh, PA | 363 | Roanoke, VA (100) | Blacksburg, VA (120) |
-| 4 | Des Moines, IA to Los Angeles, CA | 1,436 | Centennial, CO (102) | Montrose, CO (127) |
-| 5 | Modesto, CA to Laredo, TX | 1,429 | Tempe, AZ (94) | Deming, NM (121) |
+| 1 | Jacksonville, FL to Milwaukee, WI | 943 | Knoxville, TN (123) | Georgetown, KY (132) |
+| 2 | Charlotte, NC to Los Angeles, CA | 2,115 | Norman, OK (114) | Edmond, OK (128) |
+| 3 | Fort Worth, TX to Kansas City, MO | 466 | Broken Arrow, OK (138) | Owasso, OK (156) |
+| 4 | El Paso, TX to Sacramento, CA | 968 | Sunrise Manor, NV (115) | Lake Havasu City, AZ (116) |
+| 5 | Dallas, TX to Sioux Falls, SD | 744 | Wichita, KS (107) | Manhattan, KS (140) |
 
 ## #360: 2027-12-22
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Tampa, FL to Chicago, IL | 1,004 | Chattanooga, TN (112) | Cleveland, TN (128) |
-| 2 | Philadelphia, PA to San Antonio, TX | 1,505 | Murfreesboro, TN (110) | Spring Hill, TN (123) |
-| 3 | Oxnard, CA to Colorado Springs, CO | 858 | St. George, UT (97) | Page, AZ (141) |
-| 4 | Seattle, WA to Boise, ID | 405 | Kent, WA (52) | Hermiston, OR (136) |
-| 5 | Tucson, AZ to Laredo, TX | 757 | El Paso, TX (59) | Presidio, TX (142) |
+| 1 | Chicago, IL to Worcester, MA | 812 | Amherst, NY (118) | Erie, PA (141) |
+| 2 | Milwaukee, WI to Tampa, FL | 1,086 | Chattanooga, TN (125) | Alpharetta, GA (132) |
+| 3 | Boise, ID to Boston, MA | 2,255 | St. Paul, MN (121) | Bloomington, MN (143) |
+| 4 | Philadelphia, PA to Madison, WI | 766 | Dearborn, MI (127) | Canton, MI (128) |
+| 5 | Omaha, NE to Bakersfield, CA | 1,311 | Arvada, CO (107) | Highlands Ranch, CO (110) |
 
 ## #361: 2027-12-23
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Stockton, CA to Atlanta, GA | 2,073 | Pueblo, CO (102) | Liberal, KS (131) |
-| 2 | Dallas, TX to Minneapolis, MN | 864 | Olathe, KS (115) | Lawrence, KS (122) |
-| 3 | Fayetteville, NC to Wichita, KS | 1,041 | Clarksville, TN (114) | Hopkinsville, KY (130) |
-| 4 | St. Louis, MO to Philadelphia, PA | 808 | Dayton, OH (104) | Grove City, OH (123) |
-| 5 | Oklahoma City, OK to Fresno, CA | 1,243 | Rio Rancho, NM (80) | Farmington, NM (129) |
+| 1 | San Jose, CA to Port St. Lucie, FL | 2,501 | Wichita Falls, TX (137) | Southlake, TX (139) |
+| 2 | Las Vegas, NV to Lincoln, NE | 1,046 | Centennial, CO (125) | Highlands Ranch, CO (128) |
+| 3 | Tallahassee, FL to Nashville, TN | 421 | Columbus, GA (112) | Auburn, AL (133) |
+| 4 | Colorado Springs, CO to Rochester, NY | 1,443 | Cedar Rapids, IA (137) | Iowa City, IA (148) |
+| 5 | Augusta, GA to Madison, WI | 775 | Fishers, IN (109) | Bloomington, IN (128) |
 
 ## #362: 2027-12-24
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Fort Worth, TX to Orlando, FL | 990 | Mobile, AL (108) | Hattiesburg, MS (123) |
-| 2 | St. Louis, MO to Madison, WI | 310 | Peoria, IL (116) | Pekin, IL (127) |
-| 3 | San Antonio, TX to New Orleans, LA | 507 | Beaumont, TX (114) | Port Arthur, TX (125) |
-| 4 | Tucson, AZ to Jacksonville, FL | 1,728 | Tyler, TX (118) | Burleson, TX (120) |
-| 5 | Las Vegas, NV to Houston, TX | 1,226 | Odessa, TX (83) | Roswell, NM (127) |
+| 1 | Las Vegas, NV to St. Louis, MO | 1,375 | Pueblo, CO (127) | Security-Widefield, CO (132) |
+| 2 | Tulsa, OK to Cleveland, OH | 852 | St. Louis, MO (116) | O'Fallon, MO (125) |
+| 3 | Virginia Beach, VA to Lubbock, TX | 1,474 | Clarksville, TN (115) | Franklin, TN (124) |
+| 4 | San Francisco, CA to New Orleans, LA | 1,922 | Rio Rancho, NM (136) | Santa Fe, NM (137) |
+| 5 | Columbus, OH to New York City, NY | 476 | Pittsburgh, PA (103) | Harrisburg, PA (124) |
 
 ## #363: 2027-12-25
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Columbus, OH to Oklahoma City, OK | 851 | St. Louis, MO (100) | Belleville, IL (120) |
-| 2 | Fort Worth, TX to Augusta, GA | 889 | Tuscaloosa, AL (96) | Greenville, MS (121) |
-| 3 | Houston, TX to Madison, WI | 977 | Springfield, MO (99) | Russellville, AR (120) |
-| 4 | Orlando, FL to Seattle, WA | 2,546 | Topeka, KS (96) | Salina, KS (121) |
-| 5 | Reno, NV to Minneapolis, MN | 1,402 | Salt Lake City, UT (56) | Casper, WY (122) |
+| 1 | Des Moines, IA to Cleveland, OH | 616 | Naperville, IL (134) | Cicero, IL (145) |
+| 2 | Albuquerque, NM to Worcester, MA | 1,930 | Springfield, IL (139) | Bloomington, IL (142) |
+| 3 | Miami, FL to Pittsburgh, PA | 1,013 | North Charleston, SC (138) | Mount Pleasant, SC (142) |
+| 4 | New Orleans, LA to Wichita, KS | 677 | Shreveport, LA (89) | Fort Smith, AR (110) |
+| 5 | Laredo, TX to Santa Clarita, CA | 1,222 | Tucson, AZ (89) | Casa Grande, AZ (96) |
 
 ## #364: 2027-12-26
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Orlando, FL to Philadelphia, PA | 864 | Wilmington, NC (114) | Myrtle Beach, SC (125) |
-| 2 | Colorado Springs, CO to Toledo, OH | 1,135 | Des Moines, IA (98) | Indianola, IA (127) |
-| 3 | Phoenix, AZ to Richmond, VA | 1,956 | Broken Arrow, OK (112) | Bentonville, AR (120) |
-| 4 | Spokane, WA to Wichita, KS | 1,225 | Fort Collins, CO (65) | Casper, WY (126) |
-| 5 | Salt Lake City, UT to Albuquerque, NM | 485 | Provo, UT (52) | Cortez, CO (134) |
+| 1 | Tulsa, OK to Houston, TX | 443 | Tyler, TX (129) | Greenville, TX (151) |
+| 2 | St. Louis, MO to Reno, NV | 1,583 | Boulder, CO (142) | Longmont, CO (144) |
+| 3 | Little Rock, AR to Columbus, GA | 449 | Tuscaloosa, AL (123) | Tupelo, MS (137) |
+| 4 | Minneapolis, MN to Oklahoma City, OK | 694 | Topeka, KS (119) | St. Joseph, MO (126) |
+| 5 | Portland, OR to Phoenix, AZ | 1,006 | Sparks, NV (69) | Whitney, NV (77) |
 
 ## #365: 2027-12-27
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Fort Wayne, IN to Wichita, KS | 693 | Columbia, MO (106) | Quincy, IL (124) |
-| 2 | Tallahassee, FL to Oxnard, CA | 2,044 | Lubbock, TX (112) | Plainview, TX (130) |
-| 3 | Miami, FL to Winston-Salem, NC | 713 | Savannah, GA (88) | Tybee Island, GA (123) |
-| 4 | Orlando, FL to Baltimore, MD | 791 | Fayetteville, NC (103) | Myrtle Beach, SC (126) |
-| 5 | Boise, ID to Sioux Falls, SD | 973 | Billings, MT (58) | Gillette, WY (125) |
+| 1 | Miami, FL to Charlotte, NC | 654 | Palm Coast, FL (112) | Daytona Beach, FL (114) |
+| 2 | Fresno, CA to Madison, WI | 1,658 | Greeley, CO (133) | Loveland, CO (142) |
+| 3 | Detroit, MI to Tampa, FL | 994 | Athens, GA (117) | Asheville, NC (141) |
+| 4 | Stockton, CA to Seattle, WA | 669 | Bend, OR (115) | Redmond, OR (121) |
+| 5 | New Orleans, LA to New York City, NY | 1,168 | Sandy Springs, GA (108) | Asheville, NC (144) |
 
 ## #366: 2027-12-28
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Seattle, WA to Philadelphia, PA | 2,373 | Fargo, ND (113) | Moorhead, MN (124) |
-| 2 | Chicago, IL to Orlando, FL | 985 | Knoxville, TN (105) | Cleveland, TN (120) |
-| 3 | San Antonio, TX to Fresno, CA | 1,328 | Las Cruces, NM (96) | Show Low, AZ (128) |
-| 4 | Minneapolis, MN to Cincinnati, OH | 604 | Elgin, IL (119) | Wheaton, IL (124) |
-| 5 | St. Louis, MO to Fort Wayne, IN | 320 | Carmel, IN (78) | Danville, IL (130) |
+| 1 | Atlanta, GA to Corpus Christi, TX | 874 | Lafayette, LA (126) | Hattiesburg, MS (128) |
+| 2 | Austin, TX to Richmond, VA | 1,264 | Huntsville, AL (118) | Madison, AL (142) |
+| 3 | Pittsburgh, PA to Des Moines, IA | 713 | South Bend, IN (129) | Hammond, IN (138) |
+| 4 | San Francisco, CA to Portland, OR | 536 | Chico, CA (89) | Redding, CA (126) |
+| 5 | Toledo, OH to Seattle, WA | 1,929 | Fargo, ND (82) | Bismarck, ND (138) |
 
 ## #367: 2027-12-29
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Spokane, WA to Raleigh, NC | 2,135 | Sioux Falls, SD (114) | Fort Dodge, IA (123) |
-| 2 | Corpus Christi, TX to Detroit, MI | 1,287 | Little Rock, AR (100) | Jonesboro, AR (120) |
-| 3 | New York City, NY to Fayetteville, NC | 473 | Richmond, VA (97) | Hopewell, VA (122) |
-| 4 | Indianapolis, IN to Cape Coral, FL | 944 | Macon, GA (116) | Warner Robins, GA (120) |
-| 5 | Cincinnati, OH to Philadelphia, PA | 501 | Pittsburgh, PA (81) | Morgantown, WV (133) |
+| 1 | Boston, MA to Winston-Salem, NC | 654 | Alexandria, VA (118) | Columbia, MD (127) |
+| 2 | Toledo, OH to Little Rock, AR | 673 | Evansville, IN (125) | Cape Girardeau, MO (131) |
+| 3 | Baltimore, MD to Jacksonville, FL | 682 | Fayetteville, NC (127) | Apex, NC (136) |
+| 4 | Denver, CO to San Diego, CA | 833 | St. George, UT (72) | Flagstaff, AZ (115) |
+| 5 | Spokane, WA to Columbus, OH | 1,781 | Sioux Falls, SD (99) | Bismarck, ND (110) |
 
 ## #368: 2027-12-30
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Tallahassee, FL to Oklahoma City, OK | 841 | Jackson, MS (102) | Greenville, MS (132) |
-| 2 | Phoenix, AZ to Jacksonville, FL | 1,791 | Richardson, TX (120) | Richardson, TX (120) |
-| 3 | Cincinnati, OH to New Orleans, LA | 708 | Huntsville, AL (100) | Decatur, AL (122) |
-| 4 | El Paso, TX to Milwaukee, WI | 1,279 | Wichita, KS (106) | Hutchinson, KS (128) |
-| 5 | Winston-Salem, NC to Des Moines, IA | 812 | Louisville, KY (93) | Bloomington, IN (122) |
+| 1 | Chicago, IL to Dallas, TX | 803 | Springfield, MO (124) | Jefferson City, MO (133) |
+| 2 | Madison, WI to Modesto, CA | 1,695 | Fort Collins, CO (115) | Loveland, CO (122) |
+| 3 | Philadelphia, PA to Austin, TX | 1,435 | Murfreesboro, TN (131) | Franklin, TN (144) |
+| 4 | Nashville, TN to Fort Worth, TX | 645 | Little Rock, AR (128) | North Little Rock, AR (148) |
+| 5 | Augusta, GA to Cleveland, OH | 555 | Concord, NC (67) | Asheville, NC (91) |
 
 ## #369: 2027-12-31
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Kansas City, MO to Philadelphia, PA | 1,034 | Fishers, IN (116) | Muncie, IN (122) |
-| 2 | Detroit, MI to Worcester, MA | 574 | Amherst, NY (95) | Ithaca, NY (126) |
-| 3 | Minneapolis, MN to Buffalo, NY | 729 | Green Bay, WI (99) | Mount Pleasant, MI (120) |
-| 4 | Fort Wayne, IN to San Jose, CA | 1,970 | Greeley, CO (119) | Loveland, CO (121) |
-| 5 | Lincoln, NE to Columbus, GA | 865 | Memphis, TN (72) | Paragould, AR (121) |
+| 1 | San Antonio, TX to Orlando, FL | 1,035 | Metairie, LA (120) | Kenner, LA (132) |
+| 2 | Des Moines, IA to San Francisco, CA | 1,547 | Provo, UT (110) | Orem, UT (112) |
+| 3 | Columbus, OH to Sioux Falls, SD | 749 | Rockford, IL (126) | Bolingbrook, IL (130) |
+| 4 | Little Rock, AR to Corpus Christi, TX | 567 | Conroe, TX (122) | Spring, TX (125) |
+| 5 | Modesto, CA to Phoenix, AZ | 579 | Enterprise, NV (93) | Lake Havasu City, AZ (101) |
 
 ## #370: 2028-01-01
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | San Jose, CA to Albuquerque, NM | 863 | Sunrise Manor, NV (107) | Winchester, NV (121) |
-| 2 | Jacksonville, FL to Fresno, CA | 2,224 | Amarillo, TX (107) | Duncan, OK (123) |
-| 3 | Fort Worth, TX to Miami, FL | 1,137 | Metairie, LA (103) | Terrytown, LA (120) |
-| 4 | Laredo, TX to Nashville, TN | 955 | Shreveport, LA (106) | Ruston, LA (129) |
-| 5 | Cincinnati, OH to Winston-Salem, NC | 314 | Lexington, KY (52) | Pikeville, KY (141) |
+| 1 | Tulsa, OK to Milwaukee, WI | 641 | Columbia, MO (126) | Quincy, IL (151) |
+| 2 | Raleigh, NC to Sioux Falls, SD | 1,099 | Carmel, IN (134) | Champaign, IL (138) |
+| 3 | Charlotte, NC to Buffalo, NY | 540 | Roanoke, VA (99) | Harrisonburg, VA (106) |
+| 4 | Boston, MA to Virginia Beach, VA | 462 | Stamford, CT (89) | Toms River, NJ (123) |
+| 5 | Nashville, TN to Oxnard, CA | 1,826 | Amarillo, TX (106) | Santa Fe, NM (120) |
 
 ## #371: 2028-01-02
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | San Diego, CA to Albuquerque, NM | 624 | Surprise, AZ (111) | Sun City, AZ (123) |
-| 2 | Des Moines, IA to Chicago, IL | 308 | Davenport, IA (115) | Moline, IL (122) |
-| 3 | Laredo, TX to Madison, WI | 1,215 | Fayetteville, AR (115) | Muskogee, OK (124) |
-| 4 | Worcester, MA to Kansas City, MO | 1,210 | Toledo, OH (108) | Elyria, OH (120) |
-| 5 | Los Angeles, CA to Buffalo, NY | 2,193 | Lincoln, NE (93) | Kearney, NE (128) |
+| 1 | Madison, WI to Winston-Salem, NC | 685 | Dayton, OH (133) | Muncie, IN (141) |
+| 2 | Orlando, FL to Nashville, TN | 614 | Macon, GA (121) | Warner Robins, GA (138) |
+| 3 | Bakersfield, CA to Laredo, TX | 1,269 | Las Cruces, NM (98) | Queen Creek, AZ (102) |
+| 4 | Baton Rouge, LA to Las Vegas, NV | 1,434 | Lubbock, TX (122) | Roswell, NM (128) |
+| 5 | Fayetteville, NC to Portland, OR | 2,386 | Lincoln, NE (99) | Sioux City, IA (128) |
 
 ## #372: 2028-01-03
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Oxnard, CA to Port St. Lucie, FL | 2,340 | Abilene, TX (118) | Weatherford, TX (120) |
-| 2 | Huntsville, AL to Virginia Beach, VA | 612 | High Point, NC (105) | Hickory, NC (128) |
-| 3 | Detroit, MI to Tampa, FL | 994 | Athens, GA (101) | Asheville, NC (120) |
-| 4 | Colorado Springs, CO to Buffalo, NY | 1,379 | Cedar Rapids, IA (115) | Iowa City, IA (123) |
-| 5 | Fort Wayne, IN to Little Rock, AR | 589 | Evansville, IN (89) | Cape Girardeau, MO (120) |
+| 1 | Colorado Springs, CO to Columbus, OH | 1,165 | Independence, MO (121) | St. Joseph, MO (144) |
+| 2 | Tallahassee, FL to San Diego, CA | 1,934 | Abilene, TX (137) | West Odessa, TX (141) |
+| 3 | New York City, NY to Tampa, FL | 1,004 | Wilmington, NC (131) | Wilson, NC (137) |
+| 4 | San Francisco, CA to Riverside, CA | 386 | Visalia, CA (106) | Tulare, CA (126) |
+| 5 | Spokane, WA to Salt Lake City, UT | 550 | Boise, ID (65) | Idaho Falls, ID (75) |
 
 ## #373: 2028-01-04
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Des Moines, IA to Worcester, MA | 1,119 | Dearborn, MI (120) | Dearborn, MI (120) |
-| 2 | Toledo, OH to Miami, FL | 1,115 | Augusta, GA (113) | Spartanburg, SC (120) |
-| 3 | Las Vegas, NV to Orlando, FL | 2,029 | Wichita Falls, TX (118) | Flower Mound, TX (121) |
-| 4 | Winston-Salem, NC to Port St. Lucie, FL | 609 | North Charleston, SC (101) | Port Royal, SC (126) |
-| 5 | Indianapolis, IN to Baltimore, MD | 510 | Columbus, OH (80) | Parkersburg, WV (123) |
+| 1 | Lubbock, TX to Nashville, TN | 872 | Fayetteville, AR (113) | Fort Smith, AR (142) |
+| 2 | Fayetteville, NC to Laredo, TX | 1,322 | Jackson, MS (121) | Hattiesburg, MS (151) |
+| 3 | Columbus, OH to Omaha, NE | 684 | Peoria, IL (140) | Bloomington, IL (142) |
+| 4 | Tucson, AZ to Columbus, GA | 1,511 | Richardson, TX (135) | Mansfield, TX (139) |
+| 5 | Winston-Salem, NC to St. Louis, MO | 574 | Lexington, KY (99) | Bowling Green, KY (108) |
 
 ## #374: 2028-01-05
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Washington, DC to Colorado Springs, CO | 1,489 | Springfield, IL (115) | Quincy, IL (128) |
-| 2 | Corpus Christi, TX to Omaha, NE | 933 | Norman, OK (104) | Sherman, TX (120) |
-| 3 | San Francisco, CA to Lexington, KY | 2,055 | Centennial, CO (116) | Parker, CO (122) |
-| 4 | Portland, OR to Las Vegas, NV | 756 | Sparks, NV (66) | Winnemucca, NV (127) |
-| 5 | Cleveland, OH to Charlotte, NC | 436 | Roanoke, VA (69) | Charleston, WV (122) |
+| 1 | Spokane, WA to Omaha, NE | 1,144 | Billings, MT (115) | Gillette, WY (153) |
+| 2 | Fort Wayne, IN to Tallahassee, FL | 740 | Knoxville, TN (114) | Alpharetta, GA (117) |
+| 3 | Nashville, TN to Albuquerque, NM | 1,116 | Broken Arrow, OK (134) | Edmond, OK (138) |
+| 4 | Orlando, FL to Reno, NV | 2,308 | Norman, OK (129) | Lawton, OK (133) |
+| 5 | Denver, CO to Tulsa, OK | 549 | Wichita, KS (59) | Enid, OK (80) |
 
 ## #375: 2028-01-06
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Stockton, CA to Albuquerque, NM | 836 | St. George, UT (115) | Washington, UT (123) |
-| 2 | Richmond, VA to Dallas, TX | 1,139 | Murfreesboro, TN (112) | Smyrna, TN (120) |
-| 3 | Raleigh, NC to Salt Lake City, UT | 1,825 | Independence, MO (118) | St. Joseph, MO (123) |
-| 4 | Oklahoma City, OK to Houston, TX | 414 | Mesquite, TX (117) | Rowlett, TX (123) |
-| 5 | Lubbock, TX to Spokane, WA | 1,265 | Boulder, CO (65) | Rock Springs, WY (130) |
+| 1 | Laredo, TX to Fort Worth, TX | 384 | New Braunfels, TX (124) | Leander, TX (128) |
+| 2 | St. Louis, MO to Sacramento, CA | 1,682 | Westminster, CO (138) | Highlands Ranch, CO (141) |
+| 3 | Detroit, MI to Port St. Lucie, FL | 1,050 | Columbia, SC (127) | Gastonia, NC (140) |
+| 4 | Colorado Springs, CO to Cleveland, OH | 1,231 | Des Moines, IA (111) | St. Joseph, MO (121) |
+| 5 | Tucson, AZ to Santa Clarita, CA | 465 | Buckeye, AZ (87) | Yuma, AZ (119) |
 
 ## #376: 2028-01-07
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Philadelphia, PA to Tallahassee, FL | 834 | Concord, NC (112) | Indian Trail, NC (123) |
-| 2 | San Jose, CA to Fort Worth, TX | 1,422 | Rio Rancho, NM (98) | Gallup, NM (135) |
-| 3 | Dallas, TX to Baltimore, MD | 1,211 | Clarksville, TN (115) | Hendersonville, TN (123) |
-| 4 | St. Louis, MO to Riverside, CA | 1,543 | Pueblo, CO (95) | Alamosa, CO (125) |
-| 5 | Winston-Salem, NC to Fort Wayne, IN | 436 | Dayton, OH (80) | Huntington, WV (127) |
+| 1 | Oxnard, CA to Madison, WI | 1,709 | Centennial, CO (141) | Highlands Ranch, CO (144) |
+| 2 | Wichita, KS to Philadelphia, PA | 1,201 | Fishers, IN (132) | Bloomington, IN (146) |
+| 3 | Las Vegas, NV to San Francisco, CA | 417 | Clovis, CA (117) | Madera, CA (122) |
+| 4 | St. Louis, MO to Buffalo, NY | 661 | Fort Wayne, IN (119) | Noblesville, IN (123) |
+| 5 | Corpus Christi, TX to Cleveland, OH | 1,297 | Memphis, TN (108) | Jonesboro, AR (123) |
 
 ## #377: 2028-01-08
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Miami, FL to Detroit, MI | 1,155 | Columbia, SC (115) | Spartanburg, SC (123) |
-| 2 | Dallas, TX to El Paso, TX | 570 | Midland, TX (111) | Big Spring, TX (134) |
-| 3 | Washington, DC to Spokane, WA | 2,094 | St. Paul, MN (98) | Savage, MN (121) |
-| 4 | Lincoln, NE to Pittsburgh, PA | 873 | Peoria, IL (110) | St. John, IN (120) |
-| 5 | San Diego, CA to Corpus Christi, TX | 1,226 | El Paso, TX (78) | Tornillo, TX (120) |
+| 1 | Fort Wayne, IN to Baltimore, MD | 467 | Pittsburgh, PA (111) | Canton, OH (133) |
+| 2 | Little Rock, AR to El Paso, TX | 845 | Wichita Falls, TX (131) | Mineral Wells, TX (133) |
+| 3 | Santa Clarita, CA to Wichita, KS | 1,204 | Rio Rancho, NM (91) | Santa Fe, NM (101) |
+| 4 | Tulsa, OK to Greensboro, NC | 903 | Clarksville, TN (129) | Franklin, TN (130) |
+| 5 | San Diego, CA to Indianapolis, IN | 1,785 | Pueblo, CO (100) | Hutchinson, KS (106) |
 
 ## #378: 2028-01-09
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Dallas, TX to Chicago, IL | 803 | Springfield, MO (109) | Nixa, MO (126) |
-| 2 | Phoenix, AZ to Houston, TX | 1,015 | Odessa, TX (112) | Carlsbad, NM (124) |
-| 3 | Port St. Lucie, FL to Wichita, KS | 1,220 | Tuscaloosa, AL (107) | Meridian, MS (125) |
-| 4 | Fresno, CA to Virginia Beach, VA | 2,401 | Topeka, KS (110) | Manhattan, KS (122) |
-| 5 | Rochester, NY to Raleigh, NC | 513 | Arlington, VA (79) | Hagerstown, MD (123) |
+| 1 | Nashville, TN to Laredo, TX | 955 | Shreveport, LA (120) | Bossier City, LA (138) |
+| 2 | Minneapolis, MN to Huntsville, AL | 791 | Springfield, IL (141) | Pekin, IL (154) |
+| 3 | Riverside, CA to New Orleans, LA | 1,620 | Midland, TX (125) | Roswell, NM (144) |
+| 4 | Tampa, FL to Washington, DC | 818 | North Charleston, SC (134) | Mount Pleasant, SC (136) |
+| 5 | Madison, WI to Baton Rouge, LA | 878 | St. Louis, MO (97) | O'Fallon, MO (104) |
 
 ## #379: 2028-01-10
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | Los Angeles, CA to Miami, FL | 2,335 | Killeen, TX (116) | Hutto, TX (122) |
-| 2 | Baton Rouge, LA to Baltimore, MD | 1,026 | Chattanooga, TN (106) | Cleveland, TN (123) |
-| 3 | Austin, TX to Kansas City, MO | 636 | Broken Arrow, OK (98) | Denison, TX (122) |
-| 4 | Salt Lake City, UT to Colorado Springs, CO | 398 | Provo, UT (53) | Rifle, CO (135) |
-| 5 | Tulsa, OK to Cincinnati, OH | 660 | St. Louis, MO (89) | Carbondale, IL (121) |
+| 1 | Tallahassee, FL to Albuquerque, NM | 1,336 | Allen, TX (126) | Longview, TX (133) |
+| 2 | Augusta, GA to Dallas, TX | 859 | Tuscaloosa, AL (117) | Tupelo, MS (127) |
+| 3 | Milwaukee, WI to Sioux Falls, SD | 445 | Rochester, MN (111) | La Crosse, WI (126) |
+| 4 | Oklahoma City, OK to Boise, ID | 1,140 | Boulder, CO (131) | Highlands Ranch, CO (133) |
+| 5 | Reno, NV to Greensboro, NC | 2,180 | Topeka, KS (110) | Manhattan, KS (134) |
 
 ## #380: 2028-01-11
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
-| 1 | New York City, NY to Port St. Lucie, FL | 995 | Wilmington, NC (113) | Jacksonville, NC (120) |
-| 2 | Seattle, WA to Madison, WI | 1,617 | Billings, MT (85) | Miles City, MT (142) |
-| 3 | Tulsa, OK to Cape Coral, FL | 1,059 | Mobile, AL (107) | Daphne, AL (120) |
-| 4 | Phoenix, AZ to Fort Worth, TX | 855 | Lubbock, TX (75) | Roswell, NM (128) |
-| 5 | Lincoln, NE to Atlanta, GA | 831 | Columbia, MO (83) | Cape Girardeau, MO (125) |
+| 1 | Indianapolis, IN to San Francisco, CA | 1,945 | Greeley, CO (141) | Longmont, CO (144) |
+| 2 | Albuquerque, NM to San Jose, CA | 863 | Sunrise Manor, NV (122) | Whitney, NV (146) |
+| 3 | Denver, CO to Charlotte, NC | 1,355 | Lee's Summit, MO (121) | Shawnee, KS (122) |
+| 4 | Orlando, FL to Winston-Salem, NC | 527 | Savannah, GA (132) | Hilton Head Island, SC (159) |
+| 5 | Santa Clarita, CA to Spokane, WA | 919 | Sparks, NV (86) | Carson City, NV (89) |

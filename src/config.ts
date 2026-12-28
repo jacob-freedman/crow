@@ -19,8 +19,8 @@ export const config = {
     rarityZeroPopulation: 1_000_000,
     /** Rarity reaches 1 at rarityZeroPopulation / rarityRange (5,000). */
     rarityRange: 200,
-    rarityBonus: 0.5,
-    /** Matching a pair's best big city earns at least this, however hard the pair. Anything better is an eagle. */
+    rarityBonus: 1,
+    /** Matching a pair's best big city earns this, however hard the pair. Anything better is an eagle. */
     matchScore: 110,
   },
 
@@ -35,7 +35,7 @@ export const config = {
     { id: 'pigeon', name: 'Pigeon', min: 0, symbol: '🩶', cheer: 0 },
     { id: 'turkey', name: 'Turkey', min: 20, symbol: '🤎', cheer: 0.15 },
     { id: 'cardinal', name: 'Cardinal', min: 50, symbol: '❤️', cheer: 0.45 },
-    { id: 'bluejay', name: 'Blue jay', min: 75, symbol: '💙', cheer: 0.7 },
+    { id: 'bluejay', name: 'Blue jay', min: 80, symbol: '💙', cheer: 0.7 },
     { id: 'eagle', name: 'Eagle', min: 120, symbol: '💛', cheer: 1 },
   ],
 
@@ -86,11 +86,9 @@ export const config = {
     seed: 20261228,
     minRouteMiles: 300,
     /** Range allowed for the best big-city score in each round. */
-    rounds: [{ min: 100 }, { min: 85 }, { min: 85 }, { min: 50 }, { min: 50 }],
+    rounds: [{ min: 100 }, { min: 90 }, { min: 90 }, { min: 55 }, { min: 55 }],
     /** At least one of rounds 4 and 5 must have a best big-city score below this. */
-    hardBelow: 95,
-    /** Some town must be able to reach this score. */
-    townScore: 120,
+    hardBelow: 111,
     shortRouteMiles: 900,
     minShortRoutes: 2,
     /** Each day has exactly one route longer than this. */

@@ -29,7 +29,8 @@ export function buildRoute(a: City, b: City, cities: City[]): PuzzleRound | unde
     if (!isBig && topTown) break;
     const { score } = scoreGuess(route, city);
     if (isBig && score > (best?.score ?? -1)) best = { ...plain(city), score };
-    if (!topTown && score >= config.puzzles.townScore) topTown = { ...plain(city), score };
+    // Big cities come first in the list, so the best of them is settled by now.
+    if (!isBig && score > (best?.score ?? Infinity)) topTown = { ...plain(city), score };
   }
   const lowest = Math.min(...config.puzzles.rounds.map((r) => r.min));
   if (!best || best.score < lowest || !topTown) return undefined;

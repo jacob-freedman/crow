@@ -23,7 +23,7 @@ export interface PuzzleRound {
   miles: number;
   /** Highest-scoring city over the big-city threshold. */
   best: ScoredCity;
-  /** The largest place that would have earned an eagle. */
+  /** The largest smaller town that beats it, and so earns an eagle. */
   topTown: ScoredCity;
 }
 

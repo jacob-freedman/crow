@@ -49,15 +49,15 @@ describe('puzzles', () => {
       const best = rounds.map((r) => r.best.score);
       expect(rounds, date).toHaveLength(5);
       expect(best[0], date).toBeGreaterThanOrEqual(100);
-      expect(Math.min(best[1]!, best[2]!), date).toBeGreaterThanOrEqual(85);
-      expect(Math.min(best[3]!, best[4]!), date).toBeGreaterThanOrEqual(50);
-      expect(Math.min(best[3]!, best[4]!), date).toBeLessThan(95);
+      expect(Math.min(best[1]!, best[2]!), date).toBeGreaterThanOrEqual(90);
+      expect(Math.min(best[3]!, best[4]!), date).toBeGreaterThanOrEqual(55);
+      expect(Math.min(best[3]!, best[4]!), date).toBeLessThan(111);
       expect(new Set(rounds.flatMap((r) => [r.a.id, r.b.id])).size, date).toBe(10);
       expect(rounds.filter((r) => r.miles < 900).length, date).toBeGreaterThanOrEqual(2);
       expect(rounds.filter((r) => r.miles > 1500).length, date).toBeGreaterThanOrEqual(1);
       for (const r of rounds) {
         expect(distanceMiles(r.a, r.b), date).toBeGreaterThanOrEqual(300);
-        expect(r.topTown.score, date).toBeGreaterThanOrEqual(120);
+        expect(r.topTown.score, date).toBeGreaterThan(r.best.score);
       }
     }
   });
