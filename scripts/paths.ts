@@ -15,4 +15,5 @@ export const paths = {
   cityReport: root('data/city-report.md'),
   puzzles: root('public/puzzles/'),
   puzzleSummary: root('data/puzzle-summary.md'),
+  thumbnail: root('public/thumbnail.jpg'),
 };
