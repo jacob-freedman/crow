@@ -80,7 +80,9 @@ describe('allowing for hard pairs', () => {
   it.each([55, 69, 104, 110, 143])('with a best city worth %i', (best) => {
     const grades = Array.from({ length: 201 }, (_, raw) => gradeFor(best, raw));
     expect(grades[0]).toBe(0);
-    expect(grades[best]).toBe(110);
+    expect(grades[best]).toBe(120);
+    expect(levelFor(grades[best]!).name).toBe('Eagle');
+    expect(grades[best - 1]).toBeLessThan(110);
     expect(grades[200]).toBe(200);
     grades.forEach((grade, raw) => {
       if (raw) expect(grade).toBeGreaterThanOrEqual(grades[raw - 1]!);

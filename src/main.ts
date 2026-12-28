@@ -76,7 +76,7 @@ const header = (where: string) => `
   <dialog id="help-box">
     <h2>Rules</h2>
     <p>Name a place as close to the midpoint between the two cities as possible. Rarer places earn up to 100% extra.</p>
-    <p>Beat the best city over 100,000 people and you always get an eagle.</p>
+    <p>Match or beat the best city over 100,000 people and you always get an eagle.</p>
     <ul>${config.levels.map((l) => `<li>${bird(l)} <span>${range(l)}</span></li>`).join('')}</ul>
     <form method="dialog"><button>Got it</button></form>
   </dialog>`;

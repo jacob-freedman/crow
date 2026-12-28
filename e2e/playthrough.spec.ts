@@ -309,7 +309,7 @@ test('carries over rounds saved before scoring changed, but not for days that we
   }, { city, perp: 1, par: 1, score: 3 });
   await page.reload();
   await expect(page.getByText('Round 2 of 5', { exact: true })).toBeAttached();
-  await expect(page.locator('.tracker .slot').first()).toHaveCSS('border-top-color', hexToRgb(birdColors.bluejay));
+  await expect(page.locator('.tracker .slot').first()).toHaveCSS('border-top-color', hexToRgb(birdColors.eagle));
   await page.goto('/?day=7');
   await expect(page.getByText('Round 1 of 5')).toBeAttached();
 });

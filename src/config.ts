@@ -20,9 +20,11 @@ export const config = {
     /** Rarity reaches 1 at rarityZeroPopulation / rarityRange (5,000). */
     rarityRange: 200,
     rarityBonus: 1,
-    /** Matching a pair's best big city earns this, however hard the pair. Anything better is an eagle. */
-    matchScore: 110,
-    /** On an easy pair, raw scores up to this are kept as they are. Higher ones are squeezed in below matchScore. */
+    /** Matching a pair's best big city earns this, however hard the pair. It is the lowest eagle, and beating it earns more. */
+    matchScore: 120,
+    /** Guesses short of the best big city stay below this. */
+    nearScore: 110,
+    /** On an easy pair, raw scores up to this are kept as they are. Higher ones are squeezed in below nearScore. */
     keepBelow: 90,
   },
 
