@@ -112,6 +112,8 @@ export interface Play {
   guess: SavedGuess;
 }
 
+/** The landed bird's size on the map, in pixels. */
+export const BIRD_SIZE = 46;
 /** How long the best city takes to appear, in milliseconds. */
 const BEST_FADE = 900;
 /** The path to the guess, before the bird shows how good it was. */
@@ -225,6 +227,18 @@ export class Globe {
 
   get left(): Left {
     return { camera: this.camera, lines: this.lines };
+  }
+
+  /** Where the landed bird's middle is on the page, or undefined if it is out of sight. */
+  get birdSpot(): XY | undefined {
+    const city = this.landed ? this.current?.guess.city : undefined;
+    if (!city || !this.faces(at(city))) return undefined;
+    this.aim(this.camera);
+    const [x, y] = this.projection(at(city))!;
+    if (x < 0 || x > this.width || y < 0 || y > this.height) return undefined;
+    const box = this.canvas.getBoundingClientRect();
+    const top = box.top + y - BIRD_SIZE / 2;
+    return top > 0 && top < innerHeight ? [box.left + x, top] : undefined;
   }
 
   /** Flies the crows, then the scoring bird. Resolves when it lands, or at once if skipped. */
@@ -830,7 +844,7 @@ export class Globe {
         ctx.globalAlpha = 1;
         labels.push([round.best, round.best.name, '#7a5a05', false, best]);
       }
-      this.perch(guess, 46, clamp01(since / 450));
+      this.perch(guess, BIRD_SIZE, clamp01(since / 450));
     }
     if (arrived && flagInFront) this.flag(middle, now);
     this.label(labels, landed ? middle : undefined);

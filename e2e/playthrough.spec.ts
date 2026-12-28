@@ -51,7 +51,8 @@ test('plays five rounds, keeps progress, and shows results', async ({ page }, in
     await page.locator('canvas').click();
     await expect(page.locator('.flying')).toHaveCount(0, { timeout: 1000 });
     await expect(page.locator('.score strong')).toHaveText(String(score));
-    await expect(page.locator('.slot svg')).toHaveCount(i + 1);
+    // The square waits for the bird, which flies up from the map when the next round starts.
+    await expect(page.locator('.slot svg')).toHaveCount(i === 4 ? 5 : i);
     await expect(page.locator('.slot').nth(i)).toHaveCSS('border-top-color', hexToRgb(birdColors[levelFor(score).id]));
     await expect(page.locator('.rare-banner')).toHaveCount(i === 0 ? 1 : 0);
     if (i === 0) {
@@ -190,7 +191,7 @@ test('typing on a phone keeps the map full size, with everything needed above th
   expect([after.width, after.height]).toEqual([width, height]);
   const edges = (selector: string) => page.locator(selector).evaluate((el) => [el.getBoundingClientRect().top, el.getBoundingClientRect().bottom] as const);
   // A roomy keyboard, then one about as tall as an iPhone's with its extra bar.
-  for (const visible of [420, 385]) {
+  for (const visible of [420, 385, 330]) {
     await keyboard(visible);
     await page.waitForTimeout(500);
     const [inputTop, inputBottom] = await edges('main input');
@@ -200,8 +201,9 @@ test('typing on a phone keeps the map full size, with everything needed above th
     expect((await edges('.clock'))[1]).toBeLessThanOrEqual((await edges('canvas'))[0] + 8);
     const [listTop, listBottom] = await edges('#options');
     expect(listBottom).toBeLessThanOrEqual(inputTop);
-    expect(listTop).toBeGreaterThan((await edges('canvas'))[0] + 150);
-    expect(inputTop).toBeGreaterThanOrEqual((await edges('canvas'))[1]);
+    expect(listTop).toBeGreaterThan((await edges('canvas'))[0] + (visible > 380 ? 150 : 90));
+    // Only a very short screen needs the text box to overlap the map.
+    if (visible > 380) expect(inputTop).toBeGreaterThanOrEqual((await edges('canvas'))[1]);
   }
   await page.screenshot({ path: info.outputPath('keyboard.png') });
 
@@ -283,4 +285,34 @@ test('carries over rounds saved before scoring changed, but not for days that we
   await expect(page.locator('.slot').first()).toHaveCSS('border-top-color', hexToRgb(birdColors.bluejay));
   await page.goto('/?day=7');
   await expect(page.getByText('Round 1 of 5')).toBeAttached();
+});
+
+test('the bird flies from the map to its square without holding up the next round', async ({ page }) => {
+  await guess(page, rounds[0]!.best);
+  await page.waitForTimeout(250);
+  await page.locator('canvas').click();
+  await expect(page.locator('.flying')).toHaveCount(0);
+  await page.waitForTimeout(500);
+  const map = (await page.locator('canvas').boundingBox())!;
+  // Read in the page, right after the press, before any time can pass.
+  const start = await page.evaluate(() => {
+    document.querySelector<HTMLElement>('#next')!.click();
+    const box = document.querySelector('.flyer')!.getBoundingClientRect();
+    return {
+      x: box.left + box.width / 2, y: box.top + box.height / 2,
+      round: document.querySelector('.tracker .sr')!.textContent,
+      ready: !document.querySelector<HTMLInputElement>('main input')!.disabled,
+      hidden: getComputedStyle(document.querySelector('.slot svg')!).visibility,
+    };
+  });
+  expect(start).toMatchObject({ round: 'Round 2 of 5', ready: true, hidden: 'hidden' });
+  expect(start.x).toBeGreaterThan(map.x);
+  expect(start.x).toBeLessThan(map.x + map.width);
+  expect(start.y).toBeGreaterThan(map.y - 25);
+  expect(start.y).toBeLessThan(map.y + map.height);
+  // Typing works while it is still in the air.
+  await page.getByRole('combobox').fill('spring');
+  await expect(page.getByRole('option').first()).toBeVisible();
+  await expect(page.locator('.flyer')).toHaveCount(0, { timeout: 1500 });
+  await expect(page.locator('.slot svg')).toBeVisible();
 });

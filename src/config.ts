@@ -76,6 +76,8 @@ export const config = {
      * The reveal, step by step, in milliseconds. The crows crouch, fly to the middle and meet. The view zooms in and stops, the path is traced to the guess, and the bird appears. After hold,
      * the view pulls back.
      */
+    /** The landed bird's flight to its square. The next round doesn't wait for it. */
+    flyHomeMs: 700,
     reveal: { crouch: 280, fly: 1_300, meet: 300, zoom: 1_300, trace: 1_500, hold: 1_600, pullBack: 1_300 },
   },
 

@@ -8,7 +8,7 @@
   --go: #1f5f7a;
   --you: #b3311f;
   --keyboard: 0px;
-  --pan: 0px;
+  --lift: 0px;
   color: var(--ink);
   background: var(--paper);
   font: 17px/1.4 ui-rounded, 'SF Pro Rounded', 'Nunito', system-ui, sans-serif;
@@ -59,7 +59,7 @@ button:not(:disabled):active, .button:active { transform: scale(0.96); }
 @keyframes hop { 40% { transform: translateY(-12px) rotate(-7deg); } 75% { transform: scale(1.05, 0.93); } }
 
 /* Time left: a line that shortens under a bird walking back along it. */
-.clock { --left: 1; position: sticky; top: calc(24px + var(--pan)); height: 5px; margin: 10px 0 -6px; z-index: 1; border-radius: 9px; background: rgb(34 49 58 / 0.1); }
+.clock { --left: 1; position: relative; height: 5px; margin: 10px 0 -6px; z-index: 1; border-radius: 9px; background: rgb(34 49 58 / 0.1); }
 .time {
   position: absolute; inset: 0 auto 0 0; width: calc(var(--left) * 100%); border-radius: 9px;
   background: var(--ink); transition: width 0.1s linear, background 0.6s;
@@ -77,6 +77,8 @@ button:not(:disabled):active, .button:active { transform: scale(0.96); }
 /* With a phone keyboard open there is no room below the text box, so these sit on top of it instead. */
 .keyboard .below .status, .keyboard #options { inset: auto 0 calc(100% + 62px); }
 .keyboard #options { max-height: 100px; }
+.keyboard .guess form, .keyboard .below { translate: 0 var(--lift); }
+.flyer { position: fixed; z-index: 5; pointer-events: none; }
 #options:not(:empty) { box-shadow: 0 8px 24px rgb(20 35 50 / 0.3); }
 .scene {
   display: block; width: 100%; height: clamp(220px, calc(100svh - 330px), min(72vw, 420px)); cursor: pointer;

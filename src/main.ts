@@ -1,6 +1,6 @@
 import { birdColors, birdSvg } from './birds.ts';
 import { config, type Level } from './config.ts';
-import { Globe, type Left } from './globe.ts';
+import { BIRD_SIZE, Globe, type Left } from './globe.ts';
 import { bestScore, dayLevel, isRareFind, levelFor, scoreRound } from './scoring.ts';
 import { createSearch } from './search.ts';
 import { loadDay, saveDay, type SavedGuess } from './storage.ts';
@@ -177,6 +177,12 @@ function guessScreen() {
     } else return;
     event.preventDefault();
   };
+  // Safari scrolls the page its own way when a text box is tapped, which cuts off the map. Focusing it here avoids that.
+  input.addEventListener('touchend', (event) => {
+    if (document.activeElement === input) return;
+    event.preventDefault();
+    input.focus({ preventScroll: true });
+  });
   // Keep the phone keyboard open while a suggestion is tapped.
   list.onmousedown = (event) => event.preventDefault();
   list.onclick = (event) => {
@@ -318,7 +324,11 @@ function reveal(index: number, globe: Globe) {
   $('#next').onclick = () => {
     enter.abort();
     left = globe.left;
-    (last ? finalScreen : guessScreen)();
+    if (last) return finalScreen();
+    const icon = $('.big-bird').getBoundingClientRect();
+    const from = globe.birdSpot ?? ([icon.left + icon.width / 2, icon.top + icon.height / 2] as const);
+    guessScreen();
+    flyHome(from, index, level);
   };
   $('.big-bird').onclick = () => {
     const icon = $('.big-bird');
@@ -336,8 +346,11 @@ function reveal(index: number, globe: Globe) {
     const square = app.querySelectorAll<HTMLElement>('.slot')[index]!;
     square.style.setProperty('--bird', birdColors[level.id]);
     square.classList.add('earned');
-    square.innerHTML = slot(guess.score);
-    square.classList.add(mood(level) ? 'quiet-fill' : 'filled');
+    // The bird itself flies up when the next round starts. The last one has no next round to do that in.
+    if (last) {
+      square.innerHTML = slot(guess.score);
+      square.classList.add(mood(level) ? 'quiet-fill' : 'filled');
+    }
     $('#earned').textContent = `. This round: ${level.name}`;
     // Counting up suits a win. A poor score just appears.
     if (!mood(level)) countUp($('.score strong'), guess.score);
@@ -350,6 +363,38 @@ function reveal(index: number, globe: Globe) {
       $('#next').click();
     }, { signal: enter.signal });
   });
+}
+
+/** The bird leaves the map for its square. It flies over the new round, which is already under way. */
+function flyHome([x, y]: readonly [number, number], index: number, level: Level) {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const icon = app.querySelectorAll<SVGElement>('.slot svg')[index]!;
+  const end = icon.getBoundingClientRect();
+  const dx = end.left + end.width / 2 - x;
+  const dy = end.top + end.height / 2 - y;
+  const small = end.width / BIRD_SIZE;
+  const flyer = document.createElement('div');
+  flyer.className = 'flyer';
+  flyer.ariaHidden = 'true';
+  flyer.style.cssText = `left:${x - BIRD_SIZE / 2}px;top:${y - BIRD_SIZE / 2}px`;
+  flyer.innerHTML = birdSvg(level.id, BIRD_SIZE);
+  document.body.append(flyer);
+  icon.style.visibility = 'hidden';
+  // Birds are drawn facing right, so one heading left turns around, and turns back as it lands.
+  const facing = dx < 0 ? -1 : 1;
+  const steps = 16;
+  const frames = Array.from({ length: steps + 1 }, (_, i) => {
+    const t = i / steps;
+    const bob = Math.sin(t * Math.PI * 6) * 5 * (1 - t);
+    const sway = Math.sin(t * Math.PI) * 28 * facing;
+    const size = 1 + (small - 1) * t;
+    return { transform: `translate(${dx * t + sway}px, ${dy * t + bob}px) scale(${size * (t < 0.9 ? facing : 1)}, ${size})` };
+  });
+  flyer.animate(frames, { duration: config.globe.flyHomeMs, easing: 'cubic-bezier(0.45, 0, 0.3, 1)' }).onfinish = () => {
+    flyer.remove();
+    icon.style.visibility = '';
+    icon.closest('.slot')!.classList.add('filled');
+  };
 }
 
 function finalScreen() {
@@ -414,34 +459,48 @@ function finalScreen() {
 // ---------- Start ----------
 
 /**
- * A phone keyboard covers the bottom of the page. The map keeps its size, and the page scrolls only until the text
- * box sits just above the keyboard, which leaves the timer and the whole map in view. Suggestions open upward.
+ * A phone keyboard covers the bottom of the page. The map keeps its size, and the page scrolls until the text box
+ * sits just above the keyboard, but never so far that the timer leaves the top. If that is not enough on a short
+ * phone, the text box moves up over the bottom edge of the map. Suggestions open upward.
  */
 const viewport = window.visualViewport;
+/** The most height seen at this width. Safari shrinks innerHeight along with the keyboard, so that can't be used. */
+let tallest = { width: 0, height: 0 };
 let keyboard = 0;
 function fit() {
   if (!viewport || viewport.scale > 1.01) return;
-  const covered = innerHeight - viewport.height;
+  if (viewport.width !== tallest.width) tallest = { width: viewport.width, height: 0 };
+  tallest.height = Math.max(tallest.height, viewport.height);
+  const covered = tallest.height - viewport.height;
   const before = keyboard;
   keyboard = covered > 120 ? covered : 0;
-  const { style } = document.documentElement;
-  document.documentElement.classList.toggle('keyboard', keyboard > 0);
+  const { style, classList } = document.documentElement;
+  classList.toggle('keyboard', keyboard > 0);
   style.setProperty('--keyboard', `${keyboard}px`);
   if (keyboard) {
-    clearView();
-    // Safari does some scrolling of its own as the keyboard rises.
-    for (const wait of [150, 400]) setTimeout(clearView, wait);
-  } else if (before) scrollTo(0, 0);
+    makeRoom();
+    // Safari may still be settling as the keyboard rises.
+    setTimeout(makeRoom, 350);
+  } else if (before) {
+    style.setProperty('--lift', '0px');
+    scrollTo(0, 0);
+  }
 }
-function clearView() {
+function makeRoom() {
   const input = document.querySelector<HTMLInputElement>('main input');
   if (!viewport || !keyboard || !input || document.activeElement !== input) return;
-  const bottom = input.getBoundingClientRect().bottom + scrollY + 10;
-  scrollBy(0, Math.max(0, bottom - viewport.height) - viewport.pageTop);
+  const { style } = document.documentElement;
+  const top = (el: HTMLElement) => el.getBoundingClientRect().top + scrollY;
+  // Measured from the map, because the form itself may already be lifted.
+  const bottom = top($('canvas')) + $('canvas').offsetHeight + 8 + input.offsetHeight + 10;
+  const needed = Math.max(0, bottom - viewport.height);
+  // Room for the bird that walks along the timer.
+  const most = Math.max(0, top($('.clock')) - 32);
+  const target = Math.min(needed, most);
+  style.setProperty('--lift', `${target - needed}px`);
+  if (Math.abs(viewport.pageTop - target) > 1) scrollTo(0, scrollY + target - viewport.pageTop);
 }
-const pan = () => document.documentElement.style.setProperty('--pan', `${viewport?.offsetTop ?? 0}px`);
 viewport?.addEventListener('resize', fit);
-viewport?.addEventListener('scroll', pan);
 fit();
 
 try {
