@@ -214,9 +214,17 @@ test('typing on a phone keeps the map full size, with everything needed above th
   }
   await page.screenshot({ path: info.outputPath('keyboard.png') });
 
-  // Closing it puts the page back.
+  // Pressing Go slides the page back to the top from exactly where it was, with no jump.
   await page.getByRole('option').first().tap();
-  await page.getByRole('button', { name: 'Go' }).tap();
+  const jump = await page.evaluate(() => {
+    const top = () => document.querySelector('canvas')!.getBoundingClientRect().top;
+    const [before, scrolled] = [top(), scrollY];
+    document.querySelector<HTMLElement>('main form button')!.click();
+    return { scrolled, scrollNow: scrollY, moved: Math.abs(top() - before) };
+  });
+  expect(jump.scrolled).toBeGreaterThan(40);
+  expect(jump.scrollNow).toBe(0);
+  expect(jump.moved).toBeLessThan(1);
   await keyboard(844);
   await expect.poll(() => page.evaluate(() => scrollY)).toBe(0);
 });

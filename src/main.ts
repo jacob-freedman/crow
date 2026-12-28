@@ -318,6 +318,8 @@ function reveal(index: number, globe: Globe) {
   const isBest = city?.id === round.best.id;
   const main = $('main');
   const map = $('canvas');
+  // Before the text box goes, while the page is still tall enough to stay where it is.
+  glideToTop();
   $('main form').remove();
   $('.below').remove();
   // Hidden rather than removed, so the map stays put.
@@ -506,8 +508,18 @@ function fit() {
     setTimeout(makeRoom, 350);
   } else if (before) {
     style.setProperty('--lift', '0px');
-    scrollTo(0, 0);
+    glideToTop();
   }
+}
+/** Returns to the top of the page. Everything starts from where it was on screen and slides, rather than jumping. */
+function glideToTop() {
+  if (scrollY < 1) return;
+  const before = app.getBoundingClientRect().top;
+  for (const old of app.getAnimations()) old.cancel();
+  scrollTo(0, 0);
+  const moved = before - app.getBoundingClientRect().top;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  app.animate({ transform: [`translateY(${moved}px)`, 'none'] }, { duration: 550, easing: 'cubic-bezier(0.4, 0, 0.2, 1)' });
 }
 function makeRoom() {
   const input = document.querySelector<HTMLInputElement>('main input');
