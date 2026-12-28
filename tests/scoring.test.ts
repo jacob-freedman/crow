@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { dayLevel, distanceMiles, gradeFor, levelFor, makeRoute, midpoint, rarity, scoreGuess } from '../src/scoring.ts';
+import { dayLevel, distanceMiles, gradeFor, levelFor, makeRoute, midpoint, rarity, scoreGuess, scoreRound } from '../src/scoring.ts';
 
 const at = (lat: number, lon: number) => ({ lat, lon });
 const seattle = at(47.60621, -122.33207);
@@ -89,5 +89,19 @@ describe('allowing for hard pairs', () => {
         expect(grade).toBeGreaterThan(grades[best]!);
       }
     });
+  });
+
+  it('never marks a guess down below 90 because the best city is excellent', () => {
+    for (const best of [110, 120, 139, 143]) {
+      for (let raw = 0; raw <= 90; raw++) expect(gradeFor(best, raw)).toBeGreaterThanOrEqual(raw);
+      expect(gradeFor(best, best - 1)).toBeLessThan(110);
+    }
+  });
+
+  it('gives Louisville a blue jay between Oklahoma City and Baltimore, where Evansville is worth 139', () => {
+    const round = { a: at(35.46756, -97.51643), b: at(39.29038, -76.61219), best: { score: 139 } };
+    const { score } = scoreRound(round, { ...at(38.2542, -85.7594), population: 624444 });
+    expect(score).toBe(94);
+    expect(levelFor(score).name).toBe('Blue jay');
   });
 });

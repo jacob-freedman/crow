@@ -91,11 +91,19 @@ export function scoreGuess(route: Route, city: LatLon & { population: number }):
 type Round = { a: LatLon; b: LatLon; best: { score: number } };
 
 /**
- * Grades a raw score against what its pair allows. Matching the best big city always earns matchScore, and lesser
- * guesses earn their share of that. Beating it always lands in eagle range, up to the maximum for a perfect guess.
+ * Grades a raw score against what its pair allows. Matching the best big city always earns matchScore. On a hard
+ * pair, lesser guesses are raised in proportion. On an easy one, where the best city is worth more than matchScore,
+ * a good guess isn't marked down for that: only scores near the top are squeezed to stay below it. Beating it always lands in eagle range, up to the maximum for a perfect guess.
  */
 export function gradeFor(best: number, raw: number): number {
-  if (raw <= best) return Math.round((raw / best) * config.scoring.matchScore);
+  const { matchScore, keepBelow } = config.scoring;
+  if (raw === best) return matchScore;
+  if (raw < best) {
+    const grade = best <= matchScore ? (raw / best) * matchScore
+      : raw <= keepBelow ? raw
+      : keepBelow + ((raw - keepBelow) * (matchScore - keepBelow)) / (best - keepBelow);
+    return Math.min(Math.round(grade), matchScore - 1);
+  }
   const max = 100 * (1 + config.scoring.rarityBonus);
   const lowest = config.levels.at(-1)!.min;
   return Math.round(lowest + ((max - lowest) * (raw - best)) / (max - best));

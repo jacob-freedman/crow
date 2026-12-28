@@ -22,6 +22,8 @@ export const config = {
     rarityBonus: 1,
     /** Matching a pair's best big city earns this, however hard the pair. Anything better is an eagle. */
     matchScore: 110,
+    /** On an easy pair, raw scores up to this are kept as they are. Higher ones are squeezed in below matchScore. */
+    keepBelow: 90,
   },
 
   /** Seconds to guess, counted from when the crows land. The bar turns red for the last warnAt seconds. */
