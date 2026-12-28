@@ -400,7 +400,7 @@ function finalScreen() {
 
   $('#copy').onclick = async () => {
     const birds = scores.map((s) => levelFor(s).symbol).join('');
-    const text = `${config.gameName} #${number}\n${birds} ${total}/${max}\n${location.origin}${base}`;
+    const text = `${config.gameName} #${number}\n\n${total} ${dayLevel(scores).symbol}\n\n${birds}`;
     try {
       await navigator.clipboard.writeText(text);
       $('.status').textContent = 'Copied.';

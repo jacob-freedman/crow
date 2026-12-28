@@ -90,9 +90,10 @@ test('plays five rounds, keeps progress, and shows results', async ({ page }, in
   });
   await page.getByRole('button', { name: 'Copy' }).click();
   await expect(page.getByText('Copied.')).toBeVisible();
-  expect(await page.evaluate(() => document.body.dataset.copied)).toContain(`${total}/1000`);
-  // One heart per round, in the color of its bird.
-  expect(await page.evaluate(() => document.body.dataset.copied)).toContain(`\n${hearts} `);
+  // The day's score and heart, then one heart per round.
+  expect(await page.evaluate(() => document.body.dataset.copied)).toBe(
+    `Avio #1\n\n${total} ${levelFor(Math.round(total / 5)).symbol}\n\n${hearts}`,
+  );
   await page.locator('.replay').nth(1).click();
   await page.reload();
   await expect(page.locator('tbody tr')).toHaveCount(5);
