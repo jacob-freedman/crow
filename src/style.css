@@ -57,6 +57,10 @@ button:not(:disabled):active, .button:active { transform: scale(0.96); }
 .guess { gap: 8px; padding-top: 18px; }
 /* As tall as the question usually is, so the map stays put when the round starts. */
 .start .intro { min-height: 2.8em; }
+.ranking { list-style: none; margin: 14px 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); font-size: 14px; line-height: 1.35; text-align: center; }
+.ranking li { display: grid; justify-items: center; }
+.ranking .slot { width: 52px; height: 52px; border-radius: 13px; margin-bottom: 6px; }
+.ranking small { font-size: 13px; opacity: 0.75; white-space: nowrap; }
 .intro strong { white-space: nowrap; }
 @keyframes hop { 40% { transform: translateY(-12px) rotate(-7deg); } 75% { transform: scale(1.05, 0.93); } }
 
@@ -191,6 +195,7 @@ dialog::backdrop { background: rgb(0 0 0 / 0.4); }
 dialog p, dialog ul { margin: 10px 0; }
 dialog ul { padding: 0; list-style: none; }
 dialog li { display: flex; align-items: center; gap: 6px; margin: 6px 0; }
+dialog li .bird { width: 124px; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }

@@ -61,6 +61,12 @@ function tracker(done: number) {
     ${config.puzzles.rounds.map((_, i) => `<span class="slot ${i === current ? 'current' : ''} ${i < done ? 'earned' : ''}" ${i < done ? `style="--bird:${birdColors[levelFor(guesses[i]!.score).id]}"` : ''} aria-hidden="true">${i < done ? slot(guesses[i]!.score) : ''}</span>`).join('')}</div>`;
 }
 
+/** The scores that earn a bird, such as "20 – 49". */
+const range = (level: Level) => {
+  const above = config.levels[config.levels.findIndex((l) => l.id === level.id) + 1];
+  return `${level.min} – ${above ? above.min - 1 : maxScore}`;
+};
+
 const header = (where: string) => `
   <header>
     <h1>${config.gameName}</h1>
@@ -71,7 +77,7 @@ const header = (where: string) => `
     <h2>Rules</h2>
     <p>Name a place as close to the midpoint between the two cities as possible. Rarer places earn up to 100% extra.</p>
     <p>Beat the best city over 100,000 people and you always get an eagle.</p>
-    <ul>${config.levels.map((l) => `<li>${bird(l)} <span>from ${l.min}</span></li>`).join('')}</ul>
+    <ul>${config.levels.map((l) => `<li>${bird(l)} <span>${range(l)}</span></li>`).join('')}</ul>
     <form method="dialog"><button>Got it</button></form>
   </dialog>`;
 
@@ -101,6 +107,8 @@ function startScreen() {
       <div class="clock" style="visibility:hidden"></div>
       <canvas class="scene" role="img" aria-label="Map of the United States with two crows flying around"></canvas>
       <button type="button" id="start">${done ? 'Continue' : 'Start'}</button>
+      <ol class="ranking" aria-label="Birds you can earn, from lowest to highest score">${config.levels.map((l) =>
+        `<li><span class="slot earned" style="--bird:${birdColors[l.id]}">${birdSvg(l.id, 42)}</span>${l.name}<small>${range(l)}</small></li>`).join('')}</ol>
     </main>`, tracker(done));
   const globe = new Globe($<HTMLCanvasElement>('canvas'));
   $('#start').onclick = () => {

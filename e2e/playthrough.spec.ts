@@ -43,7 +43,7 @@ test('plays five rounds, keeps progress, and shows results', async ({ page }, in
     total += score;
     hearts += levelFor(score).symbol;
     await expect(page.getByText(`Round ${i + 1} of 5`)).toBeVisible();
-    await expect(page.locator('.slot svg')).toHaveCount(i);
+    await expect(page.locator('.tracker .slot svg')).toHaveCount(i);
     // The last bird earned walks along the timer, starting with a pigeon.
     const drawing = (svg: string) => [...svg.matchAll(/ d="([^"]+)"/g)].map((m) => m[1]);
     expect(drawing(await page.locator('.clock svg').evaluate((el) => el.outerHTML))).toEqual(drawing(birdSvg(levelFor(last).id)));
@@ -55,8 +55,8 @@ test('plays five rounds, keeps progress, and shows results', async ({ page }, in
     await expect(page.locator('.flying')).toHaveCount(0, { timeout: 1000 });
     await expect(page.locator('.score strong')).toHaveText(String(score));
     // The square waits for the bird, which flies up from the map when the next round starts.
-    await expect(page.locator('.slot svg')).toHaveCount(i === 4 ? 5 : i);
-    await expect(page.locator('.slot').nth(i)).toHaveCSS('border-top-color', hexToRgb(birdColors[levelFor(score).id]));
+    await expect(page.locator('.tracker .slot svg')).toHaveCount(i === 4 ? 5 : i);
+    await expect(page.locator('.tracker .slot').nth(i)).toHaveCSS('border-top-color', hexToRgb(birdColors[levelFor(score).id]));
     await expect(page.locator('.rare-banner')).toHaveCount(i === 0 ? 1 : 0);
     if (i === 0) {
       await page.waitForTimeout(500);
@@ -122,7 +122,7 @@ test('plays the whole flight before showing the score', async ({ page }, info) =
   expect(await page.locator('canvas').evaluate((el, old) => el === old, map)).toBe(true);
   expect(await map!.boundingBox()).toEqual(before);
   // The square must not give the bird away before it lands.
-  await expect(page.locator('.slot svg')).toHaveCount(0);
+  await expect(page.locator('.tracker .slot svg')).toHaveCount(0);
   await expect(page.locator('.landed')).toBeHidden();
   await page.waitForTimeout(2000);
   await shot('1-flight');
@@ -301,7 +301,7 @@ test('carries over rounds saved before scoring changed, but not for days that we
   }, { city, perp: 1, par: 1, score: 3 });
   await page.reload();
   await expect(page.getByText('Round 2 of 5', { exact: true })).toBeAttached();
-  await expect(page.locator('.slot').first()).toHaveCSS('border-top-color', hexToRgb(birdColors.bluejay));
+  await expect(page.locator('.tracker .slot').first()).toHaveCSS('border-top-color', hexToRgb(birdColors.bluejay));
   await page.goto('/?day=7');
   await expect(page.getByText('Round 1 of 5')).toBeAttached();
 });
@@ -321,7 +321,7 @@ test('the bird flies from the map to its square without holding up the next roun
       x: box.left + box.width / 2, y: box.top + box.height / 2,
       round: document.querySelector('.tracker .sr')!.textContent,
       ready: !document.querySelector<HTMLInputElement>('main input')!.disabled,
-      hidden: getComputedStyle(document.querySelector('.slot svg')!).visibility,
+      hidden: getComputedStyle(document.querySelector('.tracker .slot svg')!).visibility,
     };
   });
   expect(start).toMatchObject({ round: 'Round 2 of 5', ready: true, hidden: 'hidden' });
@@ -333,8 +333,8 @@ test('the bird flies from the map to its square without holding up the next roun
   await page.getByRole('combobox').fill('spring');
   await expect(page.getByRole('option').first()).toBeVisible();
   await expect(page.locator('.flyer')).toHaveCount(0, { timeout: 2000 });
-  await expect(page.locator('.slot svg')).toBeVisible();
-  await expect(page.locator('.slot.perched')).toHaveCount(1);
+  await expect(page.locator('.tracker .slot svg')).toBeVisible();
+  await expect(page.locator('.tracker .slot.perched')).toHaveCount(1);
 });
 
 test('the bird flies in one smooth curve and stops exactly on its square', async ({ page }) => {
@@ -356,7 +356,7 @@ test('the bird flies in one smooth curve and stops exactly on its square', async
       for (const a of flight) a.currentTime = (i / 40) * (a.effect!.getComputedTiming().duration as number) * 0.9999;
       return middle(document.querySelector('.flyer div div')!);
     });
-    return { path, end: middle(document.querySelector('.slot svg')!) };
+    return { path, end: middle(document.querySelector('.tracker .slot svg')!) };
   });
   const steps = path.slice(1).map((p, i) => [p[0] - path[i]![0], p[1] - path[i]![1]] as const);
   const length = steps.reduce((sum, s) => sum + Math.hypot(...s), 0);
@@ -375,6 +375,11 @@ test('waits for the start button before showing the cities or starting the clock
   if (!isMobile) await expect(start).toBeFocused();
   await page.waitForTimeout(1500);
   await page.screenshot({ path: info.outputPath('start.png') });
+  // The birds, lowest first, with ranges that meet and end at the highest possible score. The rules say the same.
+  const ranges = ['0 – 19', '20 – 49', '50 – 79', '80 – 119', '120 – 200'];
+  await expect(page.locator('.ranking small')).toHaveText(ranges);
+  await expect(page.locator('dialog li > :last-child')).toHaveText(ranges);
+  expect((await page.locator('.ranking').boundingBox())!.width).toBeLessThanOrEqual((await page.locator('canvas').boundingBox())!.width);
   const { a, b } = rounds[0]!;
   await expect(page.locator('#app')).not.toContainText(a.name);
   await expect(page.locator('#app')).not.toContainText(b.name);
