@@ -35,7 +35,7 @@ export const config = {
     { id: 'pigeon', name: 'Pigeon', min: 0, symbol: '🩶', cheer: 0 },
     { id: 'turkey', name: 'Turkey', min: 20, symbol: '🤎', cheer: 0.15 },
     { id: 'cardinal', name: 'Cardinal', min: 50, symbol: '❤️', cheer: 0.45 },
-    { id: 'bluejay', name: 'Blue jay', min: 85, symbol: '💙', cheer: 0.7 },
+    { id: 'bluejay', name: 'Blue jay', min: 75, symbol: '💙', cheer: 0.7 },
     { id: 'eagle', name: 'Eagle', min: 120, symbol: '💛', cheer: 1 },
   ],
 

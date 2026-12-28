@@ -64,15 +64,15 @@ describe('limits', () => {
   });
 
   it('puts level boundaries where the plan does', () => {
-    const names = [0, 19, 20, 49, 50, 84, 85, 119, 120, 150].map((s) => levelFor(s).id);
+    const names = [0, 19, 20, 49, 50, 74, 75, 119, 120, 150].map((s) => levelFor(s).id);
     expect(names).toEqual([
       'pigeon', 'pigeon', 'turkey', 'turkey', 'cardinal', 'cardinal', 'bluejay', 'bluejay', 'eagle', 'eagle',
     ]);
   });
 
   it('uses the rounded average for the day', () => {
-    expect(dayLevel([96, 105, 30, 61, 130]).id).toBe('cardinal'); // 84.4
-    expect(dayLevel([96, 105, 30, 61, 131]).id).toBe('bluejay'); // 84.6
+    expect(dayLevel([46, 105, 30, 61, 130]).id).toBe('cardinal'); // 74.4
+    expect(dayLevel([46, 105, 30, 61, 131]).id).toBe('bluejay'); // 74.6
   });
 });
 
