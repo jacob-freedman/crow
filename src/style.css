@@ -79,6 +79,27 @@ button:not(:disabled):active, .button:active { transform: scale(0.96); }
 .keyboard #options { max-height: 100px; }
 .keyboard .guess form, .keyboard .below { translate: 0 var(--lift); }
 .flyer { position: fixed; z-index: 5; pointer-events: none; }
+.flyer, .flyer div { will-change: transform; }
+.wing { transform-box: fill-box; transform-origin: 45% 20%; }
+.flyer .wing { animation: flap 0.11s infinite alternate ease-in-out; }
+@keyframes flap { from { transform: scaleY(0.9); } to { transform: scaleY(-1.5); } }
+/* Touching down in the square: a soft squash, a last flutter, and a ring of the bird's color. */
+.slot.perched { position: relative; animation: nudge 0.55s ease-out; }
+.slot.perched::after {
+  content: ''; position: absolute; inset: -2px; border-radius: inherit; border: 2px solid var(--bird); opacity: 0;
+  pointer-events: none; animation: ring 0.75s ease-out;
+}
+.slot.perched .bird-icon { transform-origin: 50% 90%; animation: perch 0.7s ease-in-out; }
+.slot.perched .wing { animation: fold 0.7s ease-in-out; }
+@keyframes perch {
+  0%, 100% { transform: none; }
+  18% { transform: scale(1.14, 0.8); }
+  42% { transform: translateY(-2px) scale(0.95, 1.08); }
+  66% { transform: scale(1.04, 0.95); }
+}
+@keyframes fold { 0%, 36%, 72%, 100% { transform: none; } 18% { transform: scaleY(-1.2); } 54% { transform: scaleY(-0.5); } }
+@keyframes nudge { 0%, 100% { transform: none; } 30% { transform: translateY(2px); } }
+@keyframes ring { from { opacity: 0.8; transform: none; } to { opacity: 0; transform: scale(1.45); } }
 #options:not(:empty) { box-shadow: 0 8px 24px rgb(20 35 50 / 0.3); }
 .scene {
   display: block; width: 100%; height: clamp(220px, calc(100svh - 330px), min(72vw, 420px)); cursor: pointer;

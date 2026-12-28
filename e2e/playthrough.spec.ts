@@ -313,6 +313,37 @@ test('the bird flies from the map to its square without holding up the next roun
   // Typing works while it is still in the air.
   await page.getByRole('combobox').fill('spring');
   await expect(page.getByRole('option').first()).toBeVisible();
-  await expect(page.locator('.flyer')).toHaveCount(0, { timeout: 1500 });
+  await expect(page.locator('.flyer')).toHaveCount(0, { timeout: 2000 });
   await expect(page.locator('.slot svg')).toBeVisible();
+  await expect(page.locator('.slot.perched')).toHaveCount(1);
+});
+
+test('the bird flies in one smooth curve and stops exactly on its square', async ({ page }) => {
+  await guess(page, rounds[0]!.best);
+  await page.waitForTimeout(250);
+  await page.locator('canvas').click();
+  await expect(page.locator('.flying')).toHaveCount(0);
+  // Step through the flight by hand, so a busy computer can't affect the result.
+  const { path, end } = await page.evaluate(() => {
+    document.querySelector<HTMLElement>('#next')!.click();
+    const flight = document.getAnimations().filter((a) =>
+      (a.effect as KeyframeEffect).target!.closest('.flyer') && a.effect!.getComputedTiming().iterations === 1);
+    const middle = (el: Element) => {
+      const box = el.getBoundingClientRect();
+      return [box.left + box.width / 2, box.top + box.height / 2] as const;
+    };
+    for (const a of flight) a.pause();
+    const path = Array.from({ length: 41 }, (_, i) => {
+      for (const a of flight) a.currentTime = (i / 40) * (a.effect!.getComputedTiming().duration as number) * 0.9999;
+      return middle(document.querySelector('.flyer div div')!);
+    });
+    return { path, end: middle(document.querySelector('.slot svg')!) };
+  });
+  const steps = path.slice(1).map((p, i) => [p[0] - path[i]![0], p[1] - path[i]![1]] as const);
+  const length = steps.reduce((sum, s) => sum + Math.hypot(...s), 0);
+  for (const [i, step] of steps.entries()) {
+    expect(step[1], 'never drops back down').toBeLessThanOrEqual(0.01);
+    if (i) expect(Math.hypot(step[0] - steps[i - 1]![0], step[1] - steps[i - 1]![1]), `jerk at step ${i}`).toBeLessThan(length * 0.015);
+  }
+  expect(Math.hypot(path.at(-1)![0] - end[0], path.at(-1)![1] - end[1])).toBeLessThan(0.5);
 });

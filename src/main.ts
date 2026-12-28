@@ -372,28 +372,30 @@ function flyHome([x, y]: readonly [number, number], index: number, level: Level)
   const end = icon.getBoundingClientRect();
   const dx = end.left + end.width / 2 - x;
   const dy = end.top + end.height / 2 - y;
-  const small = end.width / BIRD_SIZE;
   const flyer = document.createElement('div');
   flyer.className = 'flyer';
   flyer.ariaHidden = 'true';
   flyer.style.cssText = `left:${x - BIRD_SIZE / 2}px;top:${y - BIRD_SIZE / 2}px`;
-  flyer.innerHTML = birdSvg(level.id, BIRD_SIZE);
+  flyer.innerHTML = `<div><div>${birdSvg(level.id, BIRD_SIZE)}</div></div>`;
   document.body.append(flyer);
   icon.style.visibility = 'hidden';
-  // Birds are drawn facing right, so one heading left turns around, and turns back as it lands.
-  const facing = dx < 0 ? -1 : 1;
-  const steps = 16;
-  const frames = Array.from({ length: steps + 1 }, (_, i) => {
-    const t = i / steps;
-    const bob = Math.sin(t * Math.PI * 6) * 5 * (1 - t);
-    const sway = Math.sin(t * Math.PI) * 28 * facing;
-    const size = 1 + (small - 1) * t;
-    return { transform: `translate(${dx * t + sway}px, ${dy * t + bob}px) scale(${size * (t < 0.9 ? facing : 1)}, ${size})` };
-  });
-  flyer.animate(frames, { duration: config.globe.flyHomeMs, easing: 'cubic-bezier(0.45, 0, 0.3, 1)' }).onfinish = () => {
-    flyer.remove();
+
+  // Across, up, and turning are separate, each with its own even easing. Together they make one smooth curve.
+  const rise = flyer.firstElementChild!;
+  const body = rise.firstElementChild!;
+  const timing = { duration: config.globe.flyHomeMs, fill: 'both' } as const;
+  flyer.animate({ transform: ['translateX(0)', `translateX(${dx}px)`] }, { ...timing, easing: 'cubic-bezier(0.55, 0, 0.45, 1)' });
+  rise.animate({ transform: ['translateY(0)', `translateY(${dy}px)`] }, { ...timing, easing: 'cubic-bezier(0.35, 0, 0.25, 1)' });
+  body.animate({ scale: ['1', String(end.width / BIRD_SIZE)] }, { ...timing, easing: 'ease-in-out' });
+  // Birds are drawn facing right, so one heading left turns around, then turns back before it reaches the square.
+  const facing = dx < -30 ? -1 : 1;
+  const turn = (toward: number, tilt: number, offset: number) =>
+    ({ transform: `scaleX(${toward}) rotate(${tilt}deg)`, offset, easing: 'ease-in-out' });
+  body.animate([turn(1, 0, 0), turn(facing, -14, 0.2), turn(facing, -14, 0.46), turn(1, -10, 0.68), turn(1, 0, 1)], timing).onfinish = () => {
+    // The bird in the square is in exactly the same place, so the swap can't be seen.
     icon.style.visibility = '';
-    icon.closest('.slot')!.classList.add('filled');
+    icon.closest('.slot')!.classList.add('perched');
+    flyer.remove();
   };
 }
 

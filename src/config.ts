@@ -77,7 +77,7 @@ export const config = {
      * the view pulls back.
      */
     /** The landed bird's flight to its square. The next round doesn't wait for it. */
-    flyHomeMs: 700,
+    flyHomeMs: 850,
     reveal: { crouch: 280, fly: 1_300, meet: 300, zoom: 1_300, trace: 1_500, hold: 1_600, pullBack: 1_300 },
   },
 

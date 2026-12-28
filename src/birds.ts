@@ -19,6 +19,8 @@ interface Look {
   beak: string;
   under?: string;
   over?: string;
+  /** Markings that move with the wing. */
+  bars?: string;
 }
 
 /** The turkey's upright tail. */
@@ -45,7 +47,8 @@ const looks: Record<BirdId, Look> = {
   bluejay: {
     body: '#3c87dc', wing: '#1f5cae', beak: '#26303a',
     under: `<path d="${TAIL}" fill="#1f5cae"/><path d="${CREST}" fill="#3c87dc"/>`,
-    over: '<path d="M41.5 20C36 21 31 25 25 39C34 38 41 31 41.5 20Z" fill="#fff"/><path d="M18 27.5L20 33M22 26.5L24 33" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>',
+    over: '<path d="M41.5 20C36 21 31 25 25 39C34 38 41 31 41.5 20Z" fill="#fff"/>',
+    bars: '<path d="M18 27.5L20 33M22 26.5L24 33" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>',
   },
   eagle: {
     body: '#dba520', wing: '#a87410', beak: '#7a4b08',
@@ -56,11 +59,12 @@ const looks: Record<BirdId, Look> = {
 };
 
 export function birdSvg(id: BirdId, size = 28): string {
-  const { body, wing, beak, under = '', over = '' } = looks[id];
+  const { body, wing, beak, under = '', over = '', bars = '' } = looks[id];
   const wingPath = id === 'eagle' ? 'M10 25C18 20 28 23 32 27C28 35 14 38 1 34L7 31.5L2 29.5Z' : WING;
+  const folded = `<g class="wing"><path d="${wingPath}" fill="${wing}"/>${bars}</g>`;
   return `<svg xmlns="http://www.w3.org/2000/svg" class="bird-icon" viewBox="-6 -4 56 50" width="${size}" height="${size}" aria-hidden="true">${under}
     <path d="M22 38V44M27 38V44" stroke="${beak}" stroke-width="1.8" stroke-linecap="round"/>
-    ${id === 'eagle' ? '' : `<path d="${BEAK}" fill="${beak}"/>`}<path d="${BODY}" fill="${body}"/>${id === 'bluejay' ? `<path d="${wingPath}" fill="${wing}"/>${over}` : `${over}<path d="${wingPath}" fill="${wing}"/>`}
+    ${id === 'eagle' ? '' : `<path d="${BEAK}" fill="${beak}"/>`}<path d="${BODY}" fill="${body}"/>${id === 'bluejay' ? folded + over : over + folded}
     <circle cx="36" cy="16.5" r="1.7" fill="${id === 'cardinal' ? '#fff' : '#14202a'}"/></svg>`;
 }
 
