@@ -77,6 +77,8 @@ export const config = {
     minCloseUpMiles: 220,
     /** Simplification of the US outline when seen whole. Larger is coarser. */
     farDetail: 0.0033,
+    /** Zooming in on the two cities when the player goes to type. */
+    gather: { ms: 750, maxZoom: 3 },
     /** How far the soft map may zoom to fit a short route, so the coast stays in sight. 1 shows the country. */
     maxRouteZoom: 1.9,
     /** How long the burst of color lasts when the bird lands, in milliseconds. */

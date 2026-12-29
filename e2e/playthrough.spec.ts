@@ -426,11 +426,44 @@ test('waits for the start button before showing the cities or starting the clock
   await expect(page.getByRole('combobox')).toBeVisible();
 });
 
+test('selecting the text box zooms in on both cities, clear of the suggestions', async ({ page, isMobile }, info) => {
+  /** Where each crow's color is on the map, as fractions of its size. */
+  const cities = () => page.locator('canvas').evaluate((el: HTMLCanvasElement) => {
+    const { data } = el.getContext('2d')!.getImageData(0, 0, el.width, el.height);
+    return [[232, 134, 46], [56, 163, 199]].map((color) => {
+      let [x, y, count] = [0, 0, 0];
+      for (let i = 0; i < data.length; i += 4) {
+        if (color.some((c, k) => Math.abs(c - data[i + k]!) > 1) || data[i + 3] !== 255) continue;
+        x += (i / 4) % el.width;
+        y += Math.floor(i / 4 / el.width);
+        count++;
+      }
+      return { x: x / count / el.width, y: y / count / el.height };
+    });
+  });
+  const apart = ([a, b]: { x: number; y: number }[]) => Math.hypot(a!.x - b!.x, a!.y - b!.y);
+  await page.waitForTimeout(3200);
+  const before = await cities();
+  const input = page.getByRole('combobox');
+  await (isMobile ? input.tap() : input.click());
+  await page.waitForTimeout(1200);
+  const after = await cities();
+  await page.screenshot({ path: info.outputPath('gathered.png') });
+  expect(apart(after)).toBeGreaterThan(apart(before) * 1.5);
+  for (const { x, y } of after) {
+    expect(x).toBeGreaterThan(0.1);
+    expect(x).toBeLessThan(0.9);
+    expect(y).toBeGreaterThan(0.1);
+    expect(y).toBeLessThan(isMobile ? 0.65 : 0.92);
+  }
+});
+
 test('the map can be dragged and zoomed while typing, and a guess still plays from there', async ({ page }) => {
   const input = page.getByRole('combobox');
   await page.waitForTimeout(2300);
   await input.click();
   await input.pressSequentially('spr');
+  await page.waitForTimeout(1000);
   const colors = () => page.locator('canvas').evaluate((el: HTMLCanvasElement) => {
     const at = (x: number, y: number) => [...el.getContext('2d')!.getImageData(el.width * x, el.height * y, 1, 1).data.slice(0, 3)];
     return [at(0.3, 0.4), at(0.72, 0.75), at(0.5, 0.85)].flat();
@@ -458,7 +491,7 @@ test('the map can be dragged and zoomed while typing, and a guess still plays fr
   await expect(page.locator('h2').last()).toHaveText('Springfield, MO');
 });
 
-test('plays sounds, and the sound button silences them and is remembered', async ({ page }) => {
+test('only wings make a sound, and the sound button silences them and is remembered', async ({ page }) => {
   // Count the notes and breaths the game starts.
   await page.addInitScript(() => {
     const seen = window as unknown as { notes: number };
@@ -477,13 +510,25 @@ test('plays sounds, and the sound button silences them and is remembered', async
   await page.reload();
   expect(await notes()).toBe(0);
   await begin(page);
-  await expect.poll(notes, { timeout: 4000 }).toBeGreaterThan(3);
+  await page.waitForTimeout(2400);
+  // Only wings make a sound: nothing for buttons or for the crows touching down.
+  expect(await notes()).toBe(0);
+  await guess(page, rounds[0]!.best);
+  await expect.poll(notes, { timeout: 3000 }).toBeGreaterThan(3);
+  const flown = await notes();
+  await page.waitForTimeout(400);
+  await page.locator('canvas').click();
+  await expect(page.locator('.flying')).toHaveCount(0);
+  await page.waitForTimeout(300);
+  expect(await notes(), 'the landed bird is silent').toBe(flown);
+  await page.locator('#next').click();
+  await expect.poll(notes).toBeGreaterThan(flown);
   const button = page.getByRole('button', { name: 'Sound' });
   await expect(button).toHaveAttribute('aria-pressed', 'true');
   await button.click();
   await expect(button).toHaveAttribute('aria-pressed', 'false');
   const quiet = await notes();
-  await guess(page, rounds[0]!.best);
+  await guess(page, rounds[1]!.best);
   await page.waitForTimeout(2200);
   expect(await notes()).toBe(quiet);
   await page.reload();
@@ -505,4 +550,22 @@ test('the header fits on narrow phones, with the squares still centered', async 
     expect(title.x).toBeGreaterThanOrEqual(15);
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(width);
   }
+});
+
+test('buzzes a phone for everything else', async ({ page, isMobile }) => {
+  test.skip(!isMobile);
+  await page.addInitScript(() => {
+    const seen = window as unknown as { buzzes: string[] };
+    seen.buzzes = [];
+    navigator.vibrate = (pattern) => (seen.buzzes.push([pattern].flat().join()), true);
+  });
+  const buzzes = () => page.evaluate(() => (window as unknown as { buzzes: string[] }).buzzes);
+  await page.reload();
+  await begin(page);
+  // Start, then each crow.
+  await expect.poll(buzzes, { timeout: 4000 }).toEqual(['12', '8', '8']);
+  await guess(page, rounds[0]!.best);
+  await expect(page.locator('.flying')).toHaveCount(0, { timeout: 8000 });
+  // The suggestion, Go, the flag, the path, and an eagle.
+  expect((await buzzes()).slice(3)).toEqual(['6', '12', '18', '6,214,6,214,6,214,6,214,6,214,6', '14,40,16,40,20,40,45']);
 });

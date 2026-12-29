@@ -4,7 +4,7 @@ import { BIRD_SIZE, Globe, type Left } from './globe.ts';
 import { addTap, buzz } from './haptics.ts';
 import { bestScore, dayLevel, isRareFind, levelFor, scoreRound } from './scoring.ts';
 import { createSearch } from './search.ts';
-import { play, setSound, soundIsOn, type Sound } from './sound.ts';
+import { play, setSound, soundIsOn } from './sound.ts';
 import { loadDay, saveDay, type SavedGuess } from './storage.ts';
 import { cityFromRow, type City, type CityRow, type Puzzle, type PuzzleCity } from './types.ts';
 
@@ -99,7 +99,7 @@ function show(html: string, where: string) {
     releaseMouse(event);
     setSound(!soundIsOn());
     sound.ariaPressed = String(soundIsOn());
-    play('press');
+    play('home');
   };
   $('#help').onclick = (event) => {
     releaseMouse(event);
@@ -127,7 +127,6 @@ function startScreen() {
   const globe = new Globe($<HTMLCanvasElement>('canvas'));
   addTap($('#start'));
   $('#start').onclick = () => {
-    play('press');
     buzz('press');
     left = globe.left;
     guessScreen();
@@ -183,7 +182,6 @@ function guessScreen() {
     renderOptions();
     go.disabled = false;
     globe.hop();
-    play('choose');
     buzz('choose');
     input.focus();
   };
@@ -208,7 +206,11 @@ function guessScreen() {
     status.textContent = !enough ? '' : !search ? 'Loading cities…' : options.length ? '' : 'No matching city.';
   };
 
+  // On phones the suggestions open over the lower part of the map.
+  const gather = () => globe.gather(matchMedia('(pointer: coarse)').matches ? 100 : 0);
+  input.onclick = gather;
   input.oninput = () => {
+    gather();
     update();
     globe.hop();
   };
@@ -231,6 +233,7 @@ function guessScreen() {
     if (document.activeElement === input) return;
     event.preventDefault();
     input.focus({ preventScroll: true });
+    gather();
   });
   // Keep the phone keyboard open while a suggestion is tapped.
   list.onmousedown = (event) => event.preventDefault();
@@ -241,7 +244,6 @@ function guessScreen() {
   addTap(go);
   const submit = (city: PuzzleCity | null) => {
     clock.stop();
-    play(city ? 'press' : 'timeUp');
     buzz(city ? 'press' : 'timeUp');
     guesses = [...guesses, { city, ...scoreRound(round, city) }];
     saveDay(date, guesses);
@@ -291,7 +293,6 @@ function startClock(bar: HTMLElement, done: () => void) {
     const second = Math.ceil(left / 1000);
     if (left > 0 && second <= warnAt && second < lastTick) {
       lastTick = second;
-      play('tick');
       buzz('tick');
     }
     if (left <= warnAt * 1000 && !bar.classList.contains('hurry')) {
@@ -386,10 +387,7 @@ function reveal(index: number, globe: Globe) {
     enter.abort();
     left = globe.left;
     buzz('press');
-    if (last) {
-      play('press');
-      return finalScreen(true);
-    }
+    if (last) return finalScreen(true);
     const icon = $('.big-bird').getBoundingClientRect();
     const from = globe.birdSpot ?? ([icon.left + icon.width / 2, icon.top + icon.height / 2] as const);
     guessScreen();
@@ -461,7 +459,6 @@ function flyHome([x, y]: readonly [number, number], index: number, level: Level)
     // The bird in the square is in exactly the same place, so the swap can't be seen.
     icon.style.visibility = '';
     icon.closest('.slot')!.classList.add('perched');
-    play('perch');
     buzz('perch');
     flyer.remove();
   };
@@ -519,10 +516,7 @@ function raceToBird(box: HTMLElement, total: number, day: Level) {
       // The day's bird goes by the rounded average, which can come a point or two before the bar gets there.
       if (now < start || i > reached || (t < 1 && at < stops[i]!.at - 0.001) || bird.classList.contains('passed')) return;
       bird.classList.add('passed');
-      if (!skipped) {
-        play(`pass${i}` as Sound);
-        buzz('tick');
-      }
+      if (!skipped) buzz('tick');
       fill.style.backgroundColor = birdColors[config.levels[i]!.id];
     });
     if (t < 1) requestAnimationFrame(tick);
@@ -531,7 +525,6 @@ function raceToBird(box: HTMLElement, total: number, day: Level) {
   const stepOut = () => {
     if (!race.isConnected) return;
     const icon = box.querySelector<HTMLElement>('.big-bird')!;
-    play(day.id);
     buzz(day.id);
     const from = birds[reached]!.querySelector('svg')!.getBoundingClientRect();
     box.classList.replace('racing', 'raced');
@@ -603,7 +596,6 @@ function finalScreen(arriving = false) {
       await navigator.clipboard.writeText(text);
       // The button itself says so, because that is where the player is looking.
       clearTimeout(reset);
-      play('copied');
       buzz('copied');
       button.textContent = '✓ Copied to clipboard';
       button.classList.remove('copied');

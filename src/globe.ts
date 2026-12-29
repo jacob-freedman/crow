@@ -10,7 +10,7 @@ import { config } from './config.ts';
 import { groundAt } from './ground.ts';
 import { buzz } from './haptics.ts';
 import { footOnLine, isRareFind, levelFor, makeRoute, midpoint, type LatLon } from './scoring.ts';
-import { hush, play as playSound, type Sound } from './sound.ts';
+import { hush, play as playSound } from './sound.ts';
 import type { SavedGuess } from './storage.ts';
 import type { PuzzleCity, PuzzleRound } from './types.ts';
 
@@ -167,10 +167,13 @@ export class Globe {
   /** The two cities marked on the soft map. */
   private ends: [PuzzleCity, PuzzleCity] | undefined;
   private hoppedAt = -Infinity;
-  /** Moments of this scene that have already been heard. */
-  private readonly heard = new Set<Sound>();
+  /** Moments of this scene that have already been heard or felt. */
+  private readonly cued = new Set<string>();
   /** Whether the player has moved the map since it was last placed for them. */
   private moved = false;
+  /** The view of just the two cities, once the player has started to guess. */
+  private gathered: Camera | undefined;
+  private covered = 0;
   /** Extra time to glide back from there before a reveal starts, in milliseconds. */
   private settle = 0;
   private pressedAt: XY = [0, 0];
@@ -213,7 +216,8 @@ export class Globe {
     this.mode = 'scene';
     this.ends = ends;
     this.moved = false;
-    this.heard.clear();
+    this.gathered = undefined;
+    this.cued.clear();
     // Glide back from wherever the last round left the map.
     this.moveTo(this.home(), 900);
     this.startedAt = performance.now();
@@ -260,7 +264,7 @@ export class Globe {
     this.mode = 'play';
     this.current = play;
     this.landed = false;
-    this.heard.clear();
+    this.cued.clear();
     this.showing = 'close';
     this.pullBackAt = 0;
     this.bestAt = 0;
@@ -308,12 +312,8 @@ export class Globe {
     this.feathers = [];
     const { id, cheer } = levelFor(guess.score);
     this.puff(spot, [birdColors[id], birdColors[id], '#fff'], 3 + Math.round(cheer * 11), 0.35 + cheer * 0.75);
-    playSound(id);
-    buzz(id);
-    if (isRareFind(guess)) {
-      this.puff(spot, ['#ffd84d', '#fff3b8'], 14, 1.6);
-      playSound('rare');
-    }
+    if (isRareFind(guess)) this.puff(spot, ['#ffd84d', '#fff3b8'], 14, 1.6);
+    buzz(isRareFind(guess) ? 'rare' : id);
     this.onLanded?.();
   }
 
@@ -323,6 +323,15 @@ export class Globe {
     this.showing = 'whole';
     this.bestAt ||= performance.now() + view.reveal.pullBack;
     this.moveTo(this.whole!, view.reveal.pullBack);
+  }
+
+  /** Zooms in to the two cities, once a round. covered is how much of the map's lower edge the suggestions will hide. */
+  gather(covered: number) {
+    if (this.mode !== 'scene' || !this.ends || this.gathered) return;
+    this.covered = covered;
+    this.gathered = this.frameEnds(this.ends);
+    // If the player has already placed the map themselves, leave it there.
+    if (!this.moved) this.moveTo(this.gathered, view.gather.ms);
   }
 
   /** The perched crows hop, for example when the player types. */
@@ -349,7 +358,8 @@ export class Globe {
     this.measure();
     if (Math.abs(width - this.width) >= 1 || Math.abs(height - this.height) >= 1) {
       this.tween = undefined;
-      if (this.mode === 'scene') this.camera = this.home();
+      if (this.gathered && this.ends) this.gathered = this.frameEnds(this.ends);
+      if (this.mode === 'scene') this.camera = this.gathered ?? this.home();
       else if (this.mode === 'overview') this.camera = this.overview();
       else if (this.current) {
         this.frameCurrent();
@@ -407,11 +417,41 @@ export class Globe {
     return shown ? home : fitted;
   }
 
+  /** Both cities, with room above for their crows and below for their names, clear of whatever hides the lower edge. */
+  private frameEnds(ends: [LatLon, LatLon]): Camera {
+    const home = this.home();
+    const middle = midpoint(...ends);
+    const [left, right, top, bottom] = [66, this.width - 66, 62, this.height - Math.max(this.covered, 20) - 34];
+    const box = (camera: Camera) => {
+      this.aim(camera);
+      const spots = ends.map((p) => this.projection(at(p))!);
+      const [xs, ys] = [spots.map((p) => p[0]), spots.map((p) => p[1])];
+      return { x: Math.min(...xs), y: Math.min(...ys), width: Math.abs(xs[0]! - xs[1]!), height: Math.abs(ys[0]! - ys[1]!) };
+    };
+    let camera: Camera = { ...home, lat: middle.lat, lon: middle.lon };
+    const { width, height } = box(camera);
+    const by = Math.min((right - left) / Math.max(width, 1), Math.max(bottom - top, 40) / Math.max(height, 1), view.gather.maxZoom);
+    // A route across the country already fills the usual map.
+    if (by < 1.08) return home;
+    camera = { ...camera, radius: home.radius * by };
+    // Slide until the pair sits in the middle of the clear part. The globe is curved, so it takes a few goes.
+    for (let i = 0; i < 4; i++) {
+      const now = box(camera);
+      const degrees = 1 / (camera.radius * RAD);
+      camera = {
+        ...camera,
+        lon: camera.lon + ((now.x + now.width / 2 - (left + right) / 2) * degrees) / Math.cos(camera.lat * RAD),
+        lat: camera.lat - ((now.y + now.height / 2 - (top + bottom) / 2) * degrees) / Math.cos(camera.tilt * RAD),
+      };
+    }
+    return camera;
+  }
+
   private frameCurrent() {
     const { round, guess } = this.current!;
     const middle = midpoint(round.a, round.b);
     // The crows cross the map just as the player left it.
-    this.opening = this.home();
+    this.opening = this.gathered ?? this.home();
     this.whole = this.frameSoft([round.a, round.b, guess.city ?? round.best], middle);
 
     const edge = (view.minCloseUpMiles / 2 / config.earthRadiusMiles) / RAD;
@@ -556,20 +596,19 @@ export class Globe {
     return this.mode === 'overview' ? 1 : 0;
   }
 
-  /** Plays a sound the first time its moment has come. */
-  private cue(sound: Sound, due: boolean) {
-    if (!due || this.heard.has(sound)) return;
-    this.heard.add(sound);
-    playSound(sound, this.mode === 'play');
-    if (sound === 'flag') buzz('flag');
+  /** Does something once, the first time its moment has come. */
+  private cue(moment: string, due: boolean, act: () => void) {
+    if (!due || this.cued.has(moment)) return;
+    this.cued.add(moment);
+    act();
   }
 
   private step(now: number, seconds: number) {
     if (this.mode === 'scene' && this.ends) {
       const { delay, flight, stagger } = view.arrival;
       const since = still.matches ? Infinity : now - this.startedAt - delay - flight;
-      this.cue('crow0', since >= 0);
-      this.cue('crow1', since >= stagger);
+      this.cue('first crow', since >= 0, () => buzz('crow'));
+      this.cue('second crow', since >= stagger, () => buzz('crow'));
     }
     const goal = this.linesGoal(now);
     const most = still.matches ? 1 : (seconds * 1000) / BEST_FADE;
@@ -588,9 +627,9 @@ export class Globe {
       const { crouch, fly, meet, zoom } = view.reveal;
       const t = now - this.startedAt;
       const zoomAt = crouch + fly + meet;
-      this.cue('flight', t >= crouch);
-      this.cue('flag', t >= crouch + fly);
-      this.cue('trace', !!this.current!.guess.city && t >= zoomAt + zoom);
+      this.cue('flight', t >= crouch, () => playSound('flight', true));
+      this.cue('flag', t >= crouch + fly, () => buzz('flag'));
+      this.cue('trace', !!this.current!.guess.city && t >= zoomAt + zoom, () => buzz('trace'));
       this.camera = t < zoomAt || !this.current!.guess.city
         ? mixCamera(this.startCamera, this.opening!, glide(clamp01((t + this.settle) / (crouch + this.settle))))
         : mixCamera(this.opening!, this.close!, glide(clamp01((t - zoomAt) / zoom)));

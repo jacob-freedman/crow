@@ -5,7 +5,11 @@ import type { BirdId } from './birds.ts';
 const patterns = {
   press: [12],
   choose: [6],
+  /** A crow touching down on its city. */
+  crow: [8],
   flag: [18],
+  /** A light pulse as the dashes are laid. It never changes, so it gives nothing away. */
+  trace: [6, 214, 6, 214, 6, 214, 6, 214, 6, 214, 6],
   perch: [10],
   tick: [8],
   timeUp: [40, 60, 40],
@@ -15,10 +19,13 @@ const patterns = {
   cardinal: [14, 45, 20],
   bluejay: [14, 45, 16, 45, 24],
   eagle: [14, 40, 16, 40, 20, 40, 45],
+  rare: [14, 40, 14, 40, 14, 40, 14, 40, 60],
 } satisfies Record<string, number[]> & Record<BirdId, number[]>;
 
+export type Buzz = keyof typeof patterns;
+
 /** Android only. iPhones ignore it: Safari has no way for a page to do this by itself. */
-export function buzz(name: keyof typeof patterns) {
+export function buzz(name: Buzz) {
   if (matchMedia('(pointer: coarse)').matches) navigator.vibrate?.(patterns[name]);
 }
 
