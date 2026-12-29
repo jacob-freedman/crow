@@ -87,7 +87,7 @@ test('plays five rounds, keeps progress, and shows results', async ({ page }, in
   await expect(page.locator('.race')).toHaveCount(0);
   await expect(page.locator('.total h2')).toBeVisible();
   await expect(page.locator('h2').last()).toHaveText(`${total} / 1000`);
-  await expect(page.locator('#app')).not.toContainText(/🩶|🤎|❤️|💙|💛/u);
+  await expect(page.locator('#app')).not.toContainText(/⬜|🟫|🟥|🟦|🟨/u);
   await expect(page.locator('tr.rare')).toHaveCount(1);
   // The day's result sits in a box as wide as the map, with its contents in the middle.
   const box = (await page.locator('.total').boundingBox())!;
@@ -117,7 +117,7 @@ test('plays five rounds, keeps progress, and shows results', async ({ page }, in
   await expect(share).toHaveCSS('background-color', 'rgb(29, 122, 73)');
   await page.screenshot({ path: info.outputPath('copied.png') });
   await expect(share).toHaveText('Share', { timeout: 4000 });
-  // The day's score and heart, then one heart per round.
+  // The day's score and square, then one square per round.
   expect(await page.evaluate(() => document.body.dataset.copied)).toBe(
     `Crow #1\n\n${total} ${levelFor(Math.round(total / 5)).symbol}\n\n${hearts}`,
   );

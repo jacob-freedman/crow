@@ -39,11 +39,11 @@ export const config = {
 
   /** Lowest score for each bird, in ascending order. cheer sets how lively its landing is; 0 is a slump. */
   levels: [
-    { id: 'pigeon', name: 'Pigeon', min: 0, symbol: '🩶', cheer: 0 },
-    { id: 'turkey', name: 'Turkey', min: 20, symbol: '🤎', cheer: 0.15 },
-    { id: 'cardinal', name: 'Cardinal', min: 50, symbol: '❤️', cheer: 0.45 },
-    { id: 'bluejay', name: 'Blue jay', min: 80, symbol: '💙', cheer: 0.7 },
-    { id: 'eagle', name: 'Eagle', min: 120, symbol: '💛', cheer: 1 },
+    { id: 'pigeon', name: 'Pigeon', min: 0, symbol: '⬜', cheer: 0 },
+    { id: 'turkey', name: 'Turkey', min: 20, symbol: '🟫', cheer: 0.15 },
+    { id: 'cardinal', name: 'Cardinal', min: 50, symbol: '🟥', cheer: 0.45 },
+    { id: 'bluejay', name: 'Blue jay', min: 80, symbol: '🟦', cheer: 0.7 },
+    { id: 'eagle', name: 'Eagle', min: 120, symbol: '🟨', cheer: 1 },
   ],
 
   cities: {
