@@ -1,4 +1,4 @@
-/** The game's few sounds, made on the spot: wingbeats and a low electronic drone. Other moments are felt: see haptics.ts. */
+/** The game's one sound, wingbeats, made on the spot. Other moments are felt: see haptics.ts. */
 
 const KEY = 'crow-sound';
 const VOLUME = 0.8;
@@ -34,42 +34,11 @@ function wings(out: Out, seconds: number, gain: number, rate = 7) {
   for (let i = 0; i < beats; i++) puff(out, i / rate, 0.85 / rate, gain * (1 - (0.6 * i) / beats), 560 + (i % 2) * 110);
 }
 
-/** A low electronic hum that glides up from very low to low, swelling in and fading out. */
-function drone({ ctx, to }: Out, seconds: number, gain: number) {
-  const start = ctx.currentTime;
-  const end = start + seconds;
-  const filter = ctx.createBiquadFilter();
-  const level = ctx.createGain();
-  // Dark at first, opening slightly. The overtones let through are what a phone's speaker can play.
-  filter.type = 'lowpass';
-  filter.Q.value = 1;
-  filter.frequency.setValueAtTime(220, start);
-  filter.frequency.linearRampToValueAtTime(480, end);
-  level.gain.setValueAtTime(0, start);
-  level.gain.linearRampToValueAtTime(gain, start + 0.25);
-  level.gain.setValueAtTime(gain, end - 0.3);
-  level.gain.linearRampToValueAtTime(0, end);
-  filter.connect(level).connect(to);
-  // Two voices very slightly out of tune, which gives the slow throb.
-  for (const detune of [-7, 7]) {
-    const osc = ctx.createOscillator();
-    osc.type = 'sawtooth';
-    osc.detune.value = detune;
-    osc.frequency.setValueAtTime(65, start);
-    osc.frequency.exponentialRampToValueAtTime(110, end);
-    osc.connect(filter);
-    osc.start(start);
-    osc.stop(end);
-  }
-}
-
 export const sounds = {
   /** The crows coming in to land on their cities. */
   arrive: (out: Out) => wings(out, 1.6, 0.75),
   /** The crows on their way to the middle. */
   flight: (out: Out) => wings(out, 1.3, 0.9),
-  /** While the path to the guess is drawn. It is always the same, so it gives nothing away. */
-  path: (out: Out) => drone(out, 1.4, 0.3),
   /** The bird leaving the map for its square. */
   home: (out: Out) => wings(out, 0.8, 0.8, 8),
 } satisfies Record<string, (out: Out) => void>;

@@ -491,7 +491,7 @@ test('the map can be dragged and zoomed while typing, and a guess still plays fr
   await expect(page.locator('h2').last()).toHaveText('Springfield, MO');
 });
 
-test('only wings and the drone make a sound, and the sound button silences them and is remembered', async ({ page }) => {
+test('only wings make a sound, and the sound button silences them and is remembered', async ({ page }) => {
   // Count the notes and breaths the game starts.
   await page.addInitScript(() => {
     const seen = window as unknown as { notes: number };
@@ -515,15 +515,14 @@ test('only wings and the drone make a sound, and the sound button silences them 
   const arrived = await notes();
   await page.waitForTimeout(2200);
   expect(await notes()).toBe(arrived);
-  // Wings again on the way to the middle, then the drone's two voices along the path.
+  // Wings again on the way to the middle, then silence along the path and as the bird lands.
   await guess(page, rounds[0]!.best);
   await expect.poll(notes, { timeout: 3000 }).toBeGreaterThan(arrived);
   const flew = await notes();
-  await expect.poll(notes, { timeout: 5000 }).toBe(flew + 2);
   await expect(page.locator('.flying')).toHaveCount(0, { timeout: 5000 });
   await page.waitForTimeout(300);
   const flown = await notes();
-  expect(flown, 'the landed bird is silent').toBe(flew + 2);
+  expect(flown).toBe(flew);
   await page.locator('#next').click();
   await expect.poll(notes).toBeGreaterThan(flown);
   const button = page.getByRole('button', { name: 'Sound' });
