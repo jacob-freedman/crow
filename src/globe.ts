@@ -631,7 +631,7 @@ export class Globe {
       this.cue('flight', t >= crouch, () => playSound('flight', true));
       this.cue('flag', t >= crouch + fly, () => buzz('flag'));
       this.cue('trace', !!this.current!.guess.city && t >= zoomAt + zoom, () => {
-        playSound('steps', true);
+        playSound('path', true);
         buzz('trace');
       });
       this.camera = t < zoomAt || !this.current!.guess.city

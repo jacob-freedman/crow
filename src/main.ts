@@ -228,13 +228,14 @@ function guessScreen() {
     } else return;
     event.preventDefault();
   };
-  // Safari scrolls the page its own way when a text box is tapped, which cuts off the map. Focusing it here avoids that.
-  input.addEventListener('touchend', (event) => {
-    if (document.activeElement === input) return;
-    event.preventDefault();
-    input.focus({ preventScroll: true });
+  // A phone opens its keyboard only for a tap it handles itself, so nothing here may intercept that tap. Safari also
+  // scrolls the page to a newly selected box, which cuts off the map, unless the box is see-through at that moment.
+  input.onfocus = () => {
+    if (!matchMedia('(pointer: coarse)').matches) return;
+    input.style.opacity = '0';
+    setTimeout(() => (input.style.opacity = ''), 30);
     gather();
-  });
+  };
   // Keep the phone keyboard open while a suggestion is tapped.
   list.onmousedown = (event) => event.preventDefault();
   list.onclick = (event) => {

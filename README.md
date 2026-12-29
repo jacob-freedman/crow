@@ -2,7 +2,7 @@
 
 A daily web game. Two crows sit on two US cities: name a place as close as you can to the point halfway between them.
 
-**Play: https://jacob-freedman.github.io/avio/**
+**Play: https://jacob-freedman.github.io/crow/**
 
 ## Run it
 

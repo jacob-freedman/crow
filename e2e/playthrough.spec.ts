@@ -491,7 +491,7 @@ test('the map can be dragged and zoomed while typing, and a guess still plays fr
   await expect(page.locator('h2').last()).toHaveText('Springfield, MO');
 });
 
-test('only wings and footsteps make a sound, and the sound button silences them and is remembered', async ({ page }) => {
+test('only wings and the drone make a sound, and the sound button silences them and is remembered', async ({ page }) => {
   // Count the notes and breaths the game starts.
   await page.addInitScript(() => {
     const seen = window as unknown as { notes: number };
@@ -515,15 +515,15 @@ test('only wings and footsteps make a sound, and the sound button silences them 
   const arrived = await notes();
   await page.waitForTimeout(2200);
   expect(await notes()).toBe(arrived);
-  // Wings again on the way to the middle, then footsteps along the path.
+  // Wings again on the way to the middle, then the drone's two voices along the path.
   await guess(page, rounds[0]!.best);
   await expect.poll(notes, { timeout: 3000 }).toBeGreaterThan(arrived);
   const flew = await notes();
-  await expect.poll(notes, { timeout: 5000 }).toBe(flew + 8);
+  await expect.poll(notes, { timeout: 5000 }).toBe(flew + 2);
   await expect(page.locator('.flying')).toHaveCount(0, { timeout: 5000 });
   await page.waitForTimeout(300);
   const flown = await notes();
-  expect(flown, 'the landed bird is silent').toBe(flew + 8);
+  expect(flown, 'the landed bird is silent').toBe(flew + 2);
   await page.locator('#next').click();
   await expect.poll(notes).toBeGreaterThan(flown);
   const button = page.getByRole('button', { name: 'Sound' });
@@ -587,16 +587,32 @@ test('taps on older iPhones neither skip the reveal nor close the keyboard', asy
   const flips = () => page.evaluate(() => (window as unknown as { flips: number }).flips);
   await page.reload();
   await begin(page);
-  await expect.poll(flips, { timeout: 4000 }).toBe(2);
+  await page.waitForTimeout(2500);
   const input = page.getByRole('combobox');
   await input.tap();
   await input.fill('springfield mo');
   await page.getByRole('option').first().tap();
-  await expect.poll(flips).toBe(3);
   await expect(input).toBeFocused();
+  expect(await flips(), 'none while there is a text box').toBe(0);
   await go(page).tap();
   await page.waitForTimeout(3000);
-  expect(await flips(), 'the flag').toBeGreaterThan(3);
+  expect(await flips(), 'the flag').toBeGreaterThan(0);
   await expect(page.locator('.flying')).toHaveCount(1);
   await expect(page.locator('.flying')).toHaveCount(0, { timeout: 5000 });
+});
+
+test('nothing stops the phone from handling a tap on the text box itself', async ({ page, isMobile }) => {
+  test.skip(!isMobile);
+  await page.evaluate(() => {
+    const seen = window as unknown as { stopped: string[] };
+    seen.stopped = [];
+    for (const type of ['touchstart', 'touchend', 'pointerdown', 'pointerup', 'mousedown', 'mouseup', 'click']) {
+      addEventListener(type, (e) => { if (e.defaultPrevented) seen.stopped.push(type); });
+    }
+  });
+  const input = page.getByRole('combobox');
+  await input.tap();
+  await expect(input).toBeFocused();
+  await expect(input).toHaveCSS('opacity', '1');
+  expect(await page.evaluate(() => (window as unknown as { stopped: string[] }).stopped)).toEqual([]);
 });

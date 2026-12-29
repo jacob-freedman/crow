@@ -40,6 +40,8 @@ export function buzz(name: Buzz) {
   }
   // The buttons have their own switch, under the finger.
   if (!hasSwitch || name === 'press') return;
+  // Never while there is a text box: nothing may come between the player and the keyboard.
+  if (document.querySelector('main input[role=combobox]')) return;
   for (const id of pulses) clearTimeout(id);
   pulses = [];
   let at = 0;
