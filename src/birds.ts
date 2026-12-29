@@ -58,11 +58,21 @@ const looks: Record<BirdId, Look> = {
   },
 };
 
-export function birdSvg(id: BirdId, size = 28): string {
+/** The middle of each bird as painted, from tail to beak and crest to feet. */
+const middles: Record<BirdId, readonly [number, number]> = {
+  pigeon: [24.5, 28.3], turkey: [21.3, 27.3], cardinal: [24.5, 24.5], bluejay: [24.5, 24.5], eagle: [21.6, 28.1],
+};
+
+/** How far a bird's middle is from the middle of its usual frame, as a fraction of its size. */
+export const offCenter = (id: BirdId) => [(middles[id][0] - 22) / 56, (middles[id][1] - 21) / 56] as const;
+
+/** Birds share one frame, so they stand on the same ground. In a square, each is centered on its own outline instead. */
+export function birdSvg(id: BirdId, size = 28, centered = false): string {
+  const [x, y] = centered ? middles[id] : [22, 21];
   const { body, wing, beak, under = '', over = '', bars = '' } = looks[id];
   const wingPath = id === 'eagle' ? 'M10 25C18 20 28 23 32 27C28 35 14 38 1 34L7 31.5L2 29.5Z' : WING;
   const folded = `<g class="wing"><path d="${wingPath}" fill="${wing}"/>${bars}</g>`;
-  return `<svg xmlns="http://www.w3.org/2000/svg" class="bird-icon" viewBox="-6 -4 56 50" width="${size}" height="${size}" aria-hidden="true">${under}
+  return `<svg xmlns="http://www.w3.org/2000/svg" class="bird-icon" viewBox="${x - 28} ${y - 25} 56 50" width="${size}" height="${size}" aria-hidden="true">${under}
     <path d="M22 38V44M27 38V44" stroke="${beak}" stroke-width="1.8" stroke-linecap="round"/>
     ${id === 'eagle' ? '' : `<path d="${BEAK}" fill="${beak}"/>`}<path d="${BODY}" fill="${body}"/>${id === 'bluejay' ? folded + over : over + folded}
     <circle cx="36" cy="16.5" r="1.7" fill="${id === 'cardinal' ? '#fff' : '#14202a'}"/></svg>`;

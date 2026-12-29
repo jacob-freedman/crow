@@ -33,7 +33,7 @@ await page.evaluate(async () => {
     <div style="left:875px;top:172px;transform:scaleX(-1)">${crowSvg(1, 220)}</div>
     <h1>Crow</h1>
     <div class="row">${[['pigeon', '#8b98a5'], ['turkey', '#7a4526'], ['cardinal', '#d8392b'], ['bluejay', '#2f7fc4'], ['eagle', '#e5a50a']]
-      .map(([id, color]) => `<span style="border-color:${color}">${birdSvg(id, 104)}</span>`).join('')}</div>`;
+      .map(([id, color]) => `<span style="border-color:${color}">${birdSvg(id, 104, true)}</span>`).join('')}</div>`;
   // Only the map: the start screen's small circling crows would clutter the picture.
   const globe = new Globe(document.querySelector('canvas'));
   globe.drawCircling = () => {};

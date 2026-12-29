@@ -1,4 +1,4 @@
-import { birdColors, birdSvg } from './birds.ts';
+import { birdColors, birdSvg, offCenter } from './birds.ts';
 import { config, type Level } from './config.ts';
 import { BIRD_SIZE, Globe, type Left } from './globe.ts';
 import { addTap, buzz } from './haptics.ts';
@@ -14,7 +14,7 @@ const base = import.meta.env.BASE_URL;
 const ESCAPES: Record<string, string> = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
 const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ESCAPES[c]!);
 const full = (c: PuzzleCity) => esc(`${c.name}, ${c.state}`);
-const bird = (level: Level) => `<span class="bird" data-bird="${level.id}">${birdSvg(level.id)} ${level.name}</span>`;
+const bird = (level: Level) => `<span class="bird" data-bird="${level.id}">${birdSvg(level.id, 28, true)} ${level.name}</span>`;
 const star = '<svg class="star" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 1L15.2 8.6L23.5 9.3L17.2 14.7L19.1 22.8L12 18.5L4.9 22.8L6.8 14.7L0.5 9.3L8.8 8.6Z" fill="currentColor"/></svg>';
 const upDown = '<svg class="up-down" viewBox="0 0 12 20" width="12" height="20" aria-hidden="true"><path d="M6 2V18M2 6L6 2L10 6M2 14L6 18L10 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const rareTag = `<span class="rare-tag">${star} Rare find</span>`;
@@ -52,7 +52,7 @@ let left: Left | undefined;
 
 // ---------- Screens ----------
 
-const slot = (score: number) => birdSvg(levelFor(score).id, 28);
+const slot = (score: number) => birdSvg(levelFor(score).id, 28, true);
 
 /** Five squares that fill with the birds earned so far. */
 function tracker(done: number) {
@@ -122,7 +122,7 @@ function startScreen() {
       <button type="button" id="start">${done ? 'Continue' : 'Start'}</button>
       <h2 class="ranking-title">Scoring</h2>
       <ol class="ranking" aria-label="Birds you can earn, from lowest to highest score">${config.levels.map((l) =>
-        `<li><span class="slot earned" style="--bird:${birdColors[l.id]}">${birdSvg(l.id, 42)}</span>${l.name}<small>${range(l)}</small></li>`).join('')}</ol>
+        `<li><span class="slot earned" style="--bird:${birdColors[l.id]}">${birdSvg(l.id, 42, true)}</span>${l.name}<small>${range(l)}</small></li>`).join('')}</ol>
     </main>`, tracker(done));
   const globe = new Globe($<HTMLCanvasElement>('canvas'));
   addTap($('#start'));
@@ -436,8 +436,10 @@ function flyHome([x, y]: readonly [number, number], index: number, level: Level)
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const icon = app.querySelectorAll<SVGElement>('.slot svg')[index]!;
   const end = icon.getBoundingClientRect();
-  const dx = end.left + end.width / 2 - x;
-  const dy = end.top + end.height / 2 - y;
+  // The bird on the map isn't centered in its frame, but the one in the square is.
+  const [offX, offY] = offCenter(level.id);
+  const dx = end.left + end.width * (0.5 - offX) - x;
+  const dy = end.top + end.height * (0.5 - offY) - y;
   const flyer = document.createElement('div');
   flyer.className = 'flyer';
   flyer.ariaHidden = 'true';
@@ -495,7 +497,7 @@ function raceToBird(box: HTMLElement, total: number, day: Level) {
   race.ariaHidden = 'true';
   race.innerHTML = `<strong>0</strong>
     <div class="race-bar"><div class="race-track"><div class="race-fill"></div></div>
-      ${config.levels.map((l, i) => `<span class="slot" style="left:${stops[i]!.at * 100}%;--bird:${birdColors[l.id]}">${birdSvg(l.id, 32)}</span>`).join('')}
+      ${config.levels.map((l, i) => `<span class="slot" style="left:${stops[i]!.at * 100}%;--bird:${birdColors[l.id]}">${birdSvg(l.id, 32, true)}</span>`).join('')}
     </div>`;
   box.append(race);
   box.classList.add('racing');

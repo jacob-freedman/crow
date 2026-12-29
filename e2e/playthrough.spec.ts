@@ -365,7 +365,7 @@ test('the bird flies in one smooth curve and stops exactly on its square', async
   await page.locator('canvas').click();
   await expect(page.locator('.flying')).toHaveCount(0);
   // Step through the flight by hand, so a busy computer can't affect the result.
-  const { path, end } = await page.evaluate(() => {
+  const { path, eyes } = await page.evaluate(() => {
     document.querySelector<HTMLElement>('#next')!.click();
     const flight = document.getAnimations().filter((a) =>
       (a.effect as KeyframeEffect).target!.closest('.flyer') && a.effect!.getComputedTiming().iterations === 1);
@@ -378,7 +378,8 @@ test('the bird flies in one smooth curve and stops exactly on its square', async
       for (const a of flight) a.currentTime = (i / 40) * (a.effect!.getComputedTiming().duration as number) * 0.9999;
       return middle(document.querySelector('.flyer div div')!);
     });
-    return { path, end: middle(document.querySelector('.tracker .slot svg')!) };
+    // The two pictures are framed differently, so compare the bird itself, by its eye.
+    return { path, eyes: ['.flyer circle', '.tracker .slot circle'].map((eye) => middle(document.querySelector(eye)!)) };
   });
   const steps = path.slice(1).map((p, i) => [p[0] - path[i]![0], p[1] - path[i]![1]] as const);
   const length = steps.reduce((sum, s) => sum + Math.hypot(...s), 0);
@@ -386,7 +387,8 @@ test('the bird flies in one smooth curve and stops exactly on its square', async
     expect(step[1], 'never drops back down').toBeLessThanOrEqual(0.01);
     if (i) expect(Math.hypot(step[0] - steps[i - 1]![0], step[1] - steps[i - 1]![1]), `jerk at step ${i}`).toBeLessThan(length * 0.015);
   }
-  expect(Math.hypot(path.at(-1)![0] - end[0], path.at(-1)![1] - end[1])).toBeLessThan(0.5);
+  const [landed, perched] = [eyes[0]!, eyes[1]!];
+  expect(Math.hypot(landed[0] - perched[0], landed[1] - perched[1])).toBeLessThan(0.5);
 });
 
 test('waits for the start button before showing the cities or starting the clock', async ({ page, isMobile }, info) => {
@@ -632,3 +634,41 @@ for (const [name, ring] of [['bluejay', birdColors.bluejay], ['eagle', '#e3b02c'
     await page.screenshot({ path: info.outputPath(`rare-${name}.png`) });
   });
 }
+
+test('birds are centered in their squares', async ({ page }) => {
+  await page.goto('/');
+  await page.evaluate(() => localStorage.clear());
+  await page.reload();
+  await expect(page.locator('#start')).toBeVisible();
+  await page.waitForTimeout(800);
+  const off = await page.locator('.ranking .slot').evaluateAll((slots) => Promise.all(slots.map(async (slot) => {
+    const svg = slot.querySelector('svg')!;
+    const [a, b] = [slot.getBoundingClientRect(), svg.getBoundingClientRect()];
+    const image = new Image();
+    const big = svg.cloneNode(true) as SVGElement;
+    big.setAttribute('width', '560');
+    big.setAttribute('height', '560');
+    image.src = `data:image/svg+xml,${encodeURIComponent(big.outerHTML)}`;
+    await image.decode();
+    const canvas = document.createElement('canvas');
+    canvas.width = canvas.height = 560;
+    const ctx = canvas.getContext('2d')!;
+    ctx.drawImage(image, 0, 0);
+    const { data } = ctx.getImageData(0, 0, 560, 560);
+    let [left, right, top, bottom] = [560, 0, 560, 0];
+    for (let i = 0; i < 560 * 560; i++) {
+      if (data[i * 4 + 3]! < 128) continue;
+      left = Math.min(left, i % 560);
+      right = Math.max(right, i % 560);
+      top = Math.min(top, Math.floor(i / 560));
+      bottom = Math.max(bottom, Math.floor(i / 560));
+    }
+    const scale = b.width / 560;
+    return Math.max(
+      Math.abs(b.left + ((left + right) / 2) * scale - (a.left + a.width / 2)),
+      Math.abs(b.top + ((top + bottom) / 2) * scale - (a.top + a.height / 2)),
+    );
+  })));
+  expect(off).toHaveLength(5);
+  for (const pixels of off) expect(pixels).toBeLessThan(0.75);
+});
