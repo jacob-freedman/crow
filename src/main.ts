@@ -143,6 +143,62 @@ function startScreen() {
   if (matchMedia('(pointer: fine)').matches) $('#start').focus({ preventScroll: true });
 }
 
+/**
+ * Scrolls a list with the finger. With its keyboard open, Safari moves the whole page instead of a list inside it, even
+ * when the list has further to go, so the style sheet turns that off and this takes its place.
+ */
+function dragToScroll(list: HTMLElement) {
+  /** A finger that moves less than this is a tap. */
+  const SLOP = 6;
+  /** How long a flick keeps gliding, in milliseconds. */
+  const GLIDE = 325;
+  let glide = 0;
+  let caught = false;
+  let dragging = false;
+  let from = { y: 0, top: 0 };
+  let last = { y: 0, at: 0 };
+  let speed = 0;
+  list.addEventListener('touchstart', (event) => {
+    const y = event.touches[0]!.clientY;
+    caught = glide !== 0;
+    cancelAnimationFrame(glide);
+    glide = 0;
+    dragging = false;
+    speed = 0;
+    from = { y, top: list.scrollTop };
+    last = { y, at: event.timeStamp };
+  }, { passive: true });
+  list.addEventListener('touchmove', (event) => {
+    const y = event.touches[0]!.clientY;
+    if (!dragging && Math.abs(y - from.y) < SLOP) return;
+    if (!dragging) from.y = y;
+    dragging = true;
+    if (event.cancelable) event.preventDefault();
+    list.scrollTop = from.top + from.y - y;
+    const ms = Math.max(event.timeStamp - last.at, 1);
+    speed = 0.4 * speed + 0.6 * ((last.y - y) / ms);
+    last = { y, at: event.timeStamp };
+  }, { passive: false });
+  list.addEventListener('touchend', (event) => {
+    // Lifting the finger after a drag, or to stop a glide, chooses nothing.
+    if ((dragging || caught) && event.cancelable) event.preventDefault();
+    if (!dragging || event.timeStamp - last.at > 80 || Math.abs(speed) < 0.1) return;
+    const start = performance.now();
+    const top = list.scrollTop;
+    const step = (now: number) => {
+      const t = Math.max(now - start, 0);
+      list.scrollTop = top + speed * GLIDE * (1 - Math.exp(-t / GLIDE));
+      glide = t < GLIDE * 5 && list.isConnected ? requestAnimationFrame(step) : 0;
+    };
+    glide = requestAnimationFrame(step);
+  });
+  // New suggestions start from the top.
+  new MutationObserver(() => {
+    cancelAnimationFrame(glide);
+    glide = 0;
+  }).observe(list, { childList: true });
+}
+
 /** Keeps the two cities in the middle of whatever part of the map can be seen. Set by each guess screen. */
 let gather = () => {};
 
@@ -255,6 +311,7 @@ function guessScreen() {
     setTimeout(() => (input.style.opacity = ''), 30);
     gather();
   };
+  dragToScroll(list);
   // Keep the phone keyboard open while a suggestion is tapped.
   list.onmousedown = (event) => event.preventDefault();
   list.onclick = (event) => {

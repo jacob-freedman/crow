@@ -800,3 +800,51 @@ test('says why a guess beside one of the two cities scores so little', async ({ 
   await page.getByRole('button', { name: 'Rules' }).click();
   await page.screenshot({ path: info.outputPath('rules.png') });
 });
+
+test('a finger scrolls the suggestions and never the page', async ({ page, isMobile }) => {
+  test.skip(!isMobile);
+  const input = page.getByRole('combobox');
+  await input.tap();
+  await page.evaluate(() => {
+    Object.defineProperty(visualViewport, 'height', { configurable: true, get: () => 420 });
+    visualViewport!.dispatchEvent(new Event('resize'));
+  });
+  await input.fill('spr');
+  const list = page.locator('#options');
+  await expect(list.locator('li').nth(5)).toBeAttached();
+  await page.waitForTimeout(500);
+  const at = () => list.evaluate((el) => ({ list: el.scrollTop, end: el.scrollHeight - el.clientHeight, page: scrollY }));
+  const finger = await page.context().newCDPSession(page);
+  const box = (await list.boundingBox())!;
+  const [x, y] = [box.x + 80, box.y + box.height / 2];
+  const touch = (type: 'touchStart' | 'touchMove' | 'touchEnd', by = 0) =>
+    finger.send('Input.dispatchTouchEvent', { type, touchPoints: type === 'touchEnd' ? [] : [{ x, y: y + by }] });
+  /** Holds still before letting go, so there is no glide. */
+  const drag = async (by: number) => {
+    await touch('touchStart');
+    for (let i = 1; i <= 10; i++) await touch('touchMove', (by * i) / 10);
+    await page.waitForTimeout(120);
+    await touch('touchEnd');
+  };
+  const before = await at();
+  await drag(-100);
+  const scrolled = await at();
+  // The first few pixels only show that this isn't a tap.
+  expect(scrolled.list).toBeGreaterThan(60);
+  expect(scrolled.list).toBeLessThanOrEqual(100);
+  await expect(input).not.toHaveValue(/,/);
+  // At either end nothing else takes over.
+  await drag(200);
+  await drag(200);
+  expect((await at()).list).toBe(0);
+  for (let i = 0; i < 2; i++) {
+    await list.evaluate((el) => (el.scrollTop = el.scrollHeight));
+    await drag(-200);
+  }
+  const end = await at();
+  expect(end.end - end.list).toBeLessThan(2);
+  expect(end.page).toBe(before.page);
+  // A tap still chooses.
+  await list.locator('li').last().tap();
+  await expect(input).toHaveValue(/,/);
+});

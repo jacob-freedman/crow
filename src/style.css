@@ -133,7 +133,7 @@ button:not(:disabled):active, .button:active { transform: scale(0.96); }
 .guess form { display: flex; gap: 8px; }
 input::-webkit-search-cancel-button, input::-webkit-search-decoration { display: none; }
 input { appearance: none; -webkit-appearance: none; flex: 1; min-width: 0; font: inherit; min-height: 48px; padding: 0 14px; border: 2px solid var(--ink); border-radius: 12px; background: var(--card); color: inherit; }
-#options { list-style: none; margin: 0; padding: 0; max-height: 138px; overflow-y: auto; border-radius: 12px; background: var(--card); }
+#options { list-style: none; margin: 0; padding: 0; max-height: 138px; overflow-y: auto; overscroll-behavior: contain; touch-action: none; border-radius: 12px; background: var(--card); }
 #options li { min-height: 46px; padding: 11px 14px; border-bottom: 1px solid var(--line); cursor: pointer; }
 #options li:hover, #options li[aria-selected='true'] { background: var(--sky); }
 #options li[aria-disabled='true'] { color: #6b6b62; text-decoration: line-through; }
