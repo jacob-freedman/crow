@@ -744,3 +744,44 @@ test('birds are centered in their squares', async ({ page }) => {
   expect(off).toHaveLength(5);
   for (const pixels of off) expect(pixels).toBeLessThan(0.75);
 });
+
+test('the final bird and its score are centered on each other', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.reload();
+  await begin(page);
+  for (const { best } of rounds) {
+    await guess(page, best);
+    await page.locator('#next').click();
+  }
+  await page.waitForTimeout(1500);
+  const box = page.locator('.total');
+  await expect(box).toContainText('Eagle');
+  const shot = (await box.screenshot()).toString('base64');
+  const { bird, text, width } = await box.evaluate(async (el, png) => {
+    const image = new Image();
+    image.src = `data:image/png;base64,${png}`;
+    await image.decode();
+    const canvas = document.createElement('canvas');
+    canvas.width = image.width;
+    canvas.height = image.height;
+    const ctx = canvas.getContext('2d')!;
+    ctx.drawImage(image, 0, 0);
+    const { data } = ctx.getImageData(0, 0, image.width, image.height);
+    const outer = el.getBoundingClientRect();
+    const split = Math.round(el.lastElementChild!.getBoundingClientRect().left - outer.left - 6);
+    /** The edges of what is painted between two columns, inside the border. */
+    const painted = (from: number, to: number) => {
+      let [left, right, top, bottom] = [Infinity, 0, Infinity, 0];
+      for (let y = 6; y < image.height - 6; y++) for (let x = from; x < to; x++) {
+        const i = (y * image.width + x) * 4;
+        if (data[i]! + data[i + 1]! + data[i + 2]! > 600) continue;
+        [left, right, top, bottom] = [Math.min(left, x), Math.max(right, x), Math.min(top, y), Math.max(bottom, y)];
+      }
+      return { left, right, top, bottom };
+    };
+    return { bird: painted(8, split), text: painted(split, image.width - 8), width: image.width };
+  }, shot);
+  expect(Math.abs((bird.top + bird.bottom) / 2 - (text.top + text.bottom) / 2)).toBeLessThan(3);
+  expect(text.left - bird.right).toBeGreaterThan(25);
+  expect(Math.abs(bird.left - (width - text.right))).toBeLessThan(14);
+});

@@ -571,7 +571,7 @@ function finalScreen(arriving = false) {
   show(`
     <main class="final">
       <div class="outcome total" style="--bird:${birdColors[day.id]}">
-        <div class="big-bird">${birdSvg(day.id, 92)}</div>
+        <div class="big-bird">${birdSvg(day.id, 116, true)}</div>
         <div><h2 tabindex="-1"><span id="total" style="min-width:${String(total).length}ch">${total}</span></h2><p class="score">${day.name}</p></div>
       </div>
       <canvas class="scene open ${left ? 'steady' : ''}" tabindex="0" role="img"

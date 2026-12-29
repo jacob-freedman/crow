@@ -148,6 +148,10 @@ input { appearance: none; -webkit-appearance: none; flex: 1; min-width: 0; font:
 /* The day's result, as wide as the map below it. */
 .total { justify-content: center; margin-top: 8px; padding: 12px 16px; border: 2px solid var(--bird); border-radius: 16px; background: var(--card); }
 /* It begins as a bar filling past the birds. */
+/* The bird and its text fill the box, and are centered on each other by what is painted rather than by line height. */
+.total { gap: 30px; }
+.total h2 { font-size: 52px; line-height: 1; }
+.total .score { font-size: 28px; line-height: 1.2; margin: 4px 0 0; }
 .total { position: relative; transition: border-color 0.5s; }
 .total.racing { border-color: var(--line); }
 .total.racing > :not(.race) { visibility: hidden; }
