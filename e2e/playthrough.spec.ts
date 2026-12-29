@@ -1,11 +1,12 @@
-import { readFileSync, readdirSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { expect, test, type Page } from '@playwright/test';
 import { birdColors, birdSvg } from '../src/birds.ts';
+import { config } from '../src/config.ts';
 import { bestScore, isRareFind, levelFor, scoreRound } from '../src/scoring.ts';
 import { cityFromRow, type CityRow, type Puzzle, type PuzzleCity } from '../src/types.ts';
 
-const firstFile = readdirSync('public/puzzles').sort()[0]!;
-const { rounds } = JSON.parse(readFileSync(`public/puzzles/${firstFile}`, 'utf8')) as Puzzle;
+const PUZZLE = 'e2e/puzzle.json';
+const { rounds } = JSON.parse(readFileSync(PUZZLE, 'utf8')) as Puzzle;
 
 /** Towns small enough and close enough to count as rare finds in round 1. */
 const rareTown = (JSON.parse(readFileSync('public/data/cities.json', 'utf8')) as CityRow[])
@@ -24,11 +25,19 @@ async function guess(page: Page, city: PuzzleCity) {
   await go(page).click();
 }
 
+/** Today's number, by this computer's clock. */
+function today() {
+  const now = new Date();
+  return Math.round((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.parse(config.puzzles.firstDate)) / 86_400_000) + 1;
+}
+
 let errors: string[];
 test.beforeEach(async ({ page }) => {
   errors = [];
   page.on('pageerror', (e) => errors.push(e.message));
-  await page.goto('/?day=1');
+  // Today's puzzle is always the same one here, so the tests don't depend on the date.
+  await page.route('**/puzzles/*.json*', (route) => route.fulfill({ path: PUZZLE }));
+  await page.goto('/');
   await begin(page);
 });
 test.afterEach(() => expect(errors).toEqual([]));
@@ -119,13 +128,47 @@ test('plays five rounds, keeps progress, and shows results', async ({ page }, in
   await expect(share).toHaveText('Share', { timeout: 4000 });
   // The day's score and square, then one square per round.
   expect(await page.evaluate(() => document.body.dataset.copied)).toBe(
-    `Crow #1\n\n${total} ${levelFor(Math.round(total / 5)).symbol}\n\n${hearts}`,
+    `Crow #${today()}\n\n${total} ${levelFor(Math.round(total / 5)).symbol}\n\n${hearts}`,
   );
   await page.locator('.replay').nth(1).click();
   await page.reload();
   await expect(page.locator('tbody tr')).toHaveCount(5);
-  await page.getByRole('link', { name: 'Play five more' }).click();
-  await expect(page.getByText('Round 1 of 5')).toBeVisible();
+  // That's all for today, and asking for another day changes nothing.
+  await expect(page.locator('main a')).toHaveCount(0);
+  await page.goto(`/?day=${today() + 1}`);
+  await expect(page.locator('tbody tr')).toHaveCount(5);
+  await expect(page.locator('header')).toContainText(`#${today()}`);
+});
+
+test('the testing page needs its code, opens any day, and leaves the real game alone', async ({ page }, info) => {
+  const asked: string[] = [];
+  page.on('request', (r) => { if (r.url().includes('/puzzles/')) asked.push(r.url().match(/[\d-]{10}/)![0]); });
+  await page.goto('/unlimited/?day=5');
+  const code = page.getByLabel('Enter the code');
+  await expect(code).toBeVisible();
+  await code.fill('crow');
+  await code.press('Enter');
+  await expect(page.getByRole('status')).toHaveText("That's not the code.");
+  await expect(page.locator('#start')).toHaveCount(0);
+  expect(asked).toEqual([]);
+  await page.screenshot({ path: info.outputPath('code.png') });
+  await code.fill('Test ');
+  await page.getByRole('button', { name: 'Enter' }).click();
+  for (let day = 5; day < 7; day++) {
+    await begin(page);
+    for (const { best } of rounds) {
+      await guess(page, best);
+      await page.waitForTimeout(250);
+      await page.locator('canvas').click();
+      await page.locator('#next').click();
+    }
+    await expect(page.locator('header')).toContainText(`#${day}`);
+    await page.getByRole('link', { name: 'Play five more' }).click();
+  }
+  await expect(page.locator('#start')).toHaveText('Start');
+  expect(asked).toEqual(['2026-12-31', '2027-01-01', '2027-01-02']);
+  await page.goto('/');
+  await expect(page.locator('#start')).toHaveText('Start');
 });
 
 test('plays the whole flight before showing the score', async ({ page }, info) => {
@@ -315,17 +358,26 @@ test('ends the round when time runs out', async ({ page }, info) => {
   await expect(page.getByRole('heading', { name: 'Denver, CO' })).toBeVisible({ timeout: 8000 });
 });
 
-test('carries over rounds saved before scoring changed, but not for days that were redrawn', async ({ page }) => {
-  const city = { ...rounds[0]!.best };
-  await page.evaluate((guess) => {
-    const days = { '2026-12-28': [guess], '2027-01-03': [guess] };
-    localStorage.setItem('avio', JSON.stringify({ version: 3, days }));
-  }, { city, perp: 1, par: 1, score: 3 });
-  await page.reload();
-  await expect(page.getByText('Round 2 of 5', { exact: true })).toBeAttached();
+test('saved rounds follow their puzzle to its new day', async ({ page }) => {
+  const saved = { city: { ...rounds[0]!.best }, perp: 1, par: 1, score: 3 };
+  const open = async (version: number, savedOn: string, now: string) => {
+    await page.evaluate(([v, date, guess]) => {
+      localStorage.setItem('avio', JSON.stringify({ version: v, days: { [date]: [guess] } }));
+    }, [version, savedOn, saved] as const);
+    await page.clock.setFixedTime(new Date(`${now}T12:00:00`));
+    await page.reload();
+    return expect(page.locator('#start'));
+  };
+  // Puzzle 6 is now puzzle 3, on 2026-12-29. What used to be on that day is gone.
+  await (await open(4, '2027-01-02', '2026-12-29')).toHaveText('Continue');
   await expect(page.locator('.tracker .slot').first()).toHaveCSS('border-top-color', hexToRgb(birdColors.eagle));
-  await page.goto('/?day=7');
-  await expect(page.getByText('Round 1 of 5')).toBeAttached();
+  await (await open(3, '2027-01-02', '2026-12-29')).toHaveText('Continue');
+  await (await open(4, '2026-12-29', '2026-12-29')).toHaveText('Start');
+  await (await open(4, '2026-12-31', '2026-12-30')).toHaveText('Start');
+  await (await open(4, '2027-01-03', '2026-12-30')).toHaveText('Continue');
+  // These pairs were redrawn after version 3.
+  await (await open(3, '2027-01-03', '2026-12-30')).toHaveText('Start');
+  await (await open(5, '2026-12-29', '2026-12-29')).toHaveText('Continue');
 });
 
 test('the bird flies from the map to its square without holding up the next round', async ({ page }) => {

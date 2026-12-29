@@ -94,10 +94,13 @@ export const config = {
     reveal: { crouch: 280, fly: 1_300, meet: 300, zoom: 1_300, trace: 1_500, hold: 1_600, pullBack: 1_300 },
   },
 
+  /** Opens the testing page, /unlimited/. */
+  unlimitedCode: 'test',
+
   puzzles: {
-    /** Puzzle #1. Move this to the real launch date before launch. */
-    firstDate: '2026-12-28',
-    days: 380,
+    /** Puzzle #1. Moving this also moves every saved round: see storage.ts. */
+    firstDate: '2026-12-27',
+    days: 377,
     seed: 20261228,
     minRouteMiles: 300,
     /** Range allowed for the best big-city score in each round. */

@@ -1,43 +1,13 @@
 # Puzzle summary
 
-380 days, from 2026-12-28 to 2028-01-11, drawn from 3,412 usable pairs.
+377 days, from 2026-12-27 to 2028-01-07, drawn from 3,412 usable pairs.
 
-To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. Leave off `/3` to redraw the whole day, which often has no valid alternative.
+To replace a round you don't like: `npm run puzzles -- --replace 2026-12-27/3`. Leave off `/3` to redraw the whole day, which often has no valid alternative.
 
-- **Most frequent endpoints:** New Orleans, LA (58), Port St. Lucie, FL (55), Columbus, GA (54), Madison, WI (53), Tampa, FL (53), Sioux Falls, SD (53), Omaha, NE (52), Baton Rouge, LA (52), Miami, FL (52), Wichita, KS (51), El Paso, TX (50), Minneapolis, MN (49), Cape Coral, FL (49), Milwaukee, WI (49), Tallahassee, FL (49)
-- **Most frequent best cities:** Pueblo, CO (26), Rio Rancho, NM (26), Topeka, KS (26), Greeley, CO (26), Norman, OK (25), Evansville, IN (25), Little Rock, AR (25), Lexington, KY (25), Sioux Falls, SD (25), Knoxville, TN (25), Broken Arrow, OK (25), Amarillo, TX (25), Las Cruces, NM (25), Clarksville, TN (25), Tuscaloosa, AL (25)
+- **Most frequent endpoints:** New Orleans, LA (57), Port St. Lucie, FL (54), Columbus, GA (54), Tampa, FL (53), Sioux Falls, SD (53), Madison, WI (52), Baton Rouge, LA (52), Miami, FL (52), Omaha, NE (51), Wichita, KS (51), El Paso, TX (50), Milwaukee, WI (49), Tallahassee, FL (49), Rochester, NY (49), Worcester, MA (48)
+- **Most frequent best cities:** Greeley, CO (26), Sioux Falls, SD (25), Knoxville, TN (25), Broken Arrow, OK (25), Amarillo, TX (25), Las Cruces, NM (25), Clarksville, TN (25), Tuscaloosa, AL (25), Wichita, KS (25), Centennial, CO (25), Roanoke, VA (25), Lincoln, NE (25), Wichita Falls, TX (25), Pittsburgh, PA (25), Rio Rancho, NM (25)
 
-## #1: 2026-12-28
-
-| Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
-|---|---|---|---|---|
-| 1 | Memphis, TN to Des Moines, IA | 486 | Columbia, MO (127) | Jefferson City, MO (153) |
-| 2 | Boise, ID to New Orleans, LA | 1,715 | Pueblo, CO (115) | Security-Widefield, CO (131) |
-| 3 | Toledo, OH to Oklahoma City, OK | 866 | St. Louis, MO (118) | O'Fallon, MO (144) |
-| 4 | Colorado Springs, CO to Stockton, CA | 893 | St. George, UT (80) | Eagle Mountain, UT (83) |
-| 5 | Modesto, CA to Austin, TX | 1,422 | Rio Rancho, NM (97) | Flagstaff, AZ (115) |
-
-## #2: 2026-12-29
-
-| Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
-|---|---|---|---|---|
-| 1 | San Antonio, TX to Omaha, NE | 830 | Norman, OK (138) | Edmond, OK (143) |
-| 2 | Baltimore, MD to Oklahoma City, OK | 1,175 | Evansville, IN (139) | Owensboro, KY (153) |
-| 3 | Port St. Lucie, FL to Minneapolis, MN | 1,415 | Murfreesboro, TN (128) | Franklin, TN (131) |
-| 4 | Nashville, TN to Orlando, FL | 614 | Macon, GA (121) | Warner Robins, GA (138) |
-| 5 | San Francisco, CA to Madison, WI | 1,763 | Fort Collins, CO (105) | Loveland, CO (110) |
-
-## #3: 2026-12-30
-
-| Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
-|---|---|---|---|---|
-| 1 | Nashville, TN to Dallas, TX | 617 | Little Rock, AR (125) | North Little Rock, AR (145) |
-| 2 | San Diego, CA to Philadelphia, PA | 2,368 | Topeka, KS (128) | Lawrence, KS (132) |
-| 3 | Richmond, VA to St. Louis, MO | 696 | Lexington, KY (114) | Jeffersonville, IN (125) |
-| 4 | Buffalo, NY to Cape Coral, FL | 1,141 | Concord, NC (137) | Rock Hill, SC (144) |
-| 5 | Salt Lake City, UT to Colorado Springs, CO | 398 | Provo, UT (62) | Orem, UT (63) |
-
-## #4: 2026-12-31
+## #1: 2026-12-27
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -47,7 +17,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Albuquerque, NM to San Jose, CA | 863 | Sunrise Manor, NV (122) | Whitney, NV (146) |
 | 5 | Los Angeles, CA to Laredo, TX | 1,198 | Tucson, AZ (84) | Casa Grande, AZ (90) |
 
-## #5: 2027-01-01
+## #2: 2026-12-28
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -57,7 +27,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Tallahassee, FL to Reno, NV | 2,092 | Amarillo, TX (108) | Edmond, OK (112) |
 | 5 | Rochester, NY to Fayetteville, NC | 564 | Arlington, VA (90) | Frederick, MD (120) |
 
-## #6: 2027-01-02
+## #3: 2026-12-29
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -67,7 +37,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Boise, ID to Bakersfield, CA | 589 | Sparks, NV (66) | Carson City, NV (74) |
 | 5 | Portland, OR to St. Louis, MO | 1,719 | Billings, MT (75) | Rapid City, SD (111) |
 
-## #7: 2027-01-03
+## #4: 2026-12-30
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -77,7 +47,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Baton Rouge, LA to Lubbock, TX | 661 | Tyler, TX (120) | Mansfield, TX (137) |
 | 5 | Fresno, CA to Winston-Salem, NC | 2,182 | Wichita, KS (102) | Manhattan, KS (111) |
 
-## #8: 2027-01-04
+## #5: 2026-12-31
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -87,7 +57,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Seattle, WA to Modesto, CA | 692 | Bend, OR (114) | Redmond, OR (120) |
 | 5 | Raleigh, NC to Indianapolis, IN | 495 | Roanoke, VA (85) | Huntington, WV (139) |
 
-## #9: 2027-01-05
+## #6: 2027-01-01
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -97,7 +67,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Louisville, KY to Columbus, GA | 403 | Chattanooga, TN (130) | Cleveland, TN (142) |
 | 5 | Pittsburgh, PA to Reno, NV | 2,091 | Lincoln, NE (92) | Sioux City, IA (112) |
 
-## #10: 2027-01-06
+## #7: 2027-01-02
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -107,7 +77,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Cleveland, OH to Lubbock, TX | 1,229 | Springfield, MO (123) | O'Fallon, MO (127) |
 | 5 | Denver, CO to Dallas, TX | 662 | Wichita Falls, TX (72) | Lawton, OK (85) |
 
-## #11: 2027-01-07
+## #8: 2027-01-03
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -117,7 +87,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Greensboro, NC to Jacksonville, FL | 411 | Columbia, SC (113) | Goose Creek, SC (122) |
 | 5 | Virginia Beach, VA to Toledo, OH | 524 | Pittsburgh, PA (90) | Canton, OH (96) |
 
-## #12: 2027-01-08
+## #9: 2027-01-04
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -127,7 +97,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Nashville, TN to Cleveland, OH | 459 | Cincinnati, OH (117) | Hamilton, OH (133) |
 | 5 | Los Angeles, CA to Sioux Falls, SD | 1,326 | Boulder, CO (107) | Loveland, CO (108) |
 
-## #13: 2027-01-09
+## #10: 2027-01-05
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -137,7 +107,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Washington, DC to Tucson, AZ | 1,948 | Fayetteville, AR (131) | Springdale, AR (136) |
 | 5 | Miami, FL to Virginia Beach, VA | 805 | Wilmington, NC (76) | Myrtle Beach, SC (84) |
 
-## #14: 2027-01-10
+## #11: 2027-01-06
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -147,7 +117,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | San Jose, CA to Las Vegas, NV | 383 | Clovis, CA (117) | Reedley, CA (142) |
 | 5 | Richmond, VA to Salt Lake City, UT | 1,846 | Independence, MO (110) | St. Joseph, MO (137) |
 
-## #15: 2027-01-11
+## #12: 2027-01-07
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -157,7 +127,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Orlando, FL to Huntsville, AL | 526 | Columbus, GA (105) | Warner Robins, GA (109) |
 | 5 | Tucson, AZ to Sacramento, CA | 739 | Spring Valley, NV (105) | Lake Havasu City, AZ (120) |
 
-## #16: 2027-01-12
+## #13: 2027-01-08
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -167,7 +137,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Los Angeles, CA to Boise, ID | 670 | Visalia, CA (58) | Tulare, CA (61) |
 | 5 | Detroit, MI to Worcester, MA | 574 | Amherst, NY (110) | Cheektowaga, NY (122) |
 
-## #17: 2027-01-13
+## #14: 2027-01-09
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -177,7 +147,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Tampa, FL to Phoenix, AZ | 1,794 | Waco, TX (136) | Temple, TX (137) |
 | 5 | Baton Rouge, LA to Orlando, FL | 604 | Mobile, AL (81) | Gulfport, MS (83) |
 
-## #18: 2027-01-14
+## #15: 2027-01-10
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -187,7 +157,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Charlotte, NC to Columbus, OH | 348 | Concord, NC (64) | Gastonia, NC (67) |
 | 5 | Indianapolis, IN to Buffalo, NY | 435 | Cleveland, OH (108) | Parma, OH (132) |
 
-## #19: 2027-01-15
+## #16: 2027-01-11
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -197,7 +167,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Pittsburgh, PA to Huntsville, AL | 534 | Lexington, KY (87) | Huntington, WV (136) |
 | 5 | San Antonio, TX to El Paso, TX | 502 | Odessa, TX (81) | Del Rio, TX (94) |
 
-## #20: 2027-01-16
+## #17: 2027-01-12
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -207,7 +177,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | San Diego, CA to Columbus, GA | 1,866 | Lubbock, TX (124) | Clovis, NM (133) |
 | 5 | Baton Rouge, LA to Corpus Christi, TX | 417 | League City, TX (110) | Texas City, TX (135) |
 
-## #21: 2027-01-17
+## #18: 2027-01-13
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -217,7 +187,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Albuquerque, NM to Reno, NV | 785 | St. George, UT (129) | Cedar City, UT (159) |
 | 5 | Columbus, GA to San Francisco, CA | 2,133 | Amarillo, TX (106) | Santa Fe, NM (107) |
 
-## #22: 2027-01-18
+## #19: 2027-01-14
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -227,7 +197,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Indianapolis, IN to Portland, OR | 1,881 | Billings, MT (85) | Rapid City, SD (149) |
 | 5 | Las Vegas, NV to Austin, TX | 1,083 | Las Cruces, NM (97) | Roswell, NM (137) |
 
-## #23: 2027-01-19
+## #20: 2027-01-15
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -237,7 +207,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | New York City, NY to Winston-Salem, NC | 464 | Alexandria, VA (130) | Silver Spring, MD (138) |
 | 5 | Spokane, WA to Modesto, CA | 716 | Sparks, NV (70) | Redmond, OR (73) |
 
-## #24: 2027-01-20
+## #21: 2027-01-16
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -247,7 +217,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Augusta, GA to Worcester, MA | 822 | Richmond, VA (125) | Silver Spring, MD (127) |
 | 5 | San Jose, CA to Kansas City, MO | 1,482 | Centennial, CO (102) | Highlands Ranch, CO (106) |
 
-## #25: 2027-01-21
+## #22: 2027-01-17
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -257,7 +227,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Baton Rouge, LA to Milwaukee, WI | 889 | Memphis, TN (90) | Jonesboro, AR (122) |
 | 5 | Spokane, WA to Stockton, CA | 698 | Bend, OR (68) | Redmond, OR (78) |
 
-## #26: 2027-01-22
+## #23: 2027-01-18
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -267,7 +237,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Little Rock, AR to Lubbock, TX | 553 | Wichita Falls, TX (120) | Sherman, TX (126) |
 | 5 | Baton Rouge, LA to Nashville, TN | 470 | Jackson, MS (103) | Florence, AL (105) |
 
-## #27: 2027-01-23
+## #24: 2027-01-19
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -277,7 +247,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Buffalo, NY to Spokane, WA | 1,883 | Fargo, ND (137) | Moorhead, MN (159) |
 | 5 | Colorado Springs, CO to Sacramento, CA | 898 | Provo, UT (90) | Eagle Mountain, UT (96) |
 
-## #28: 2027-01-24
+## #25: 2027-01-20
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -287,7 +257,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Salt Lake City, UT to Washington, DC | 1,842 | Des Moines, IA (124) | Ankeny, IA (140) |
 | 5 | Portland, OR to Modesto, CA | 552 | Chico, CA (97) | Redding, CA (112) |
 
-## #29: 2027-01-25
+## #26: 2027-01-21
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -297,7 +267,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Huntsville, AL to El Paso, TX | 1,166 | Allen, TX (132) | Flower Mound, TX (136) |
 | 5 | Minneapolis, MN to San Jose, CA | 1,570 | West Jordan, UT (100) | Sandy, UT (103) |
 
-## #30: 2027-01-26
+## #27: 2027-01-22
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -307,7 +277,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Portland, OR to Denver, CO | 981 | Meridian, ID (100) | Caldwell, ID (103) |
 | 5 | San Diego, CA to Lubbock, TX | 887 | Tempe, AZ (101) | Queen Creek, AZ (118) |
 
-## #31: 2027-01-27
+## #28: 2027-01-23
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -317,7 +287,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Worcester, MA to Madison, WI | 894 | Amherst, NY (124) | Cheektowaga, NY (131) |
 | 5 | Colorado Springs, CO to Oklahoma City, OK | 465 | Pueblo, CO (59) | Enid, OK (69) |
 
-## #32: 2027-01-28
+## #29: 2027-01-24
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -327,7 +297,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Phoenix, AZ to Reno, NV | 601 | Spring Valley, NV (127) | Whitney, NV (151) |
 | 5 | New Orleans, LA to Tallahassee, FL | 348 | Mobile, AL (100) | Pensacola, FL (151) |
 
-## #33: 2027-01-29
+## #30: 2027-01-25
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -337,7 +307,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Pittsburgh, PA to Louisville, KY | 343 | Cincinnati, OH (88) | Hamilton, OH (99) |
 | 5 | Tucson, AZ to Oxnard, CA | 496 | Menifee, CA (95) | Yuma, AZ (127) |
 
-## #34: 2027-01-30
+## #31: 2027-01-26
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -347,7 +317,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Dallas, TX to Cincinnati, OH | 814 | Little Rock, AR (97) | Jonesboro, AR (142) |
 | 5 | Tampa, FL to Atlanta, GA | 417 | Tallahassee, FL (88) | Warner Robins, GA (93) |
 
-## #35: 2027-01-31
+## #32: 2027-01-27
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -357,7 +327,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Chicago, IL to Fresno, CA | 1,743 | Greeley, CO (141) | Longmont, CO (142) |
 | 5 | Memphis, TN to Lubbock, TX | 682 | Norman, OK (96) | Lawton, OK (99) |
 
-## #36: 2027-02-01
+## #33: 2027-01-28
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -367,7 +337,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Winston-Salem, NC to Detroit, MI | 456 | Akron, OH (76) | Parma, OH (78) |
 | 5 | Columbus, GA to Des Moines, IA | 790 | Clarksville, TN (99) | O'Fallon, MO (103) |
 
-## #37: 2027-02-02
+## #34: 2027-01-29
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -377,7 +347,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Riverside, CA to Corpus Christi, TX | 1,257 | Las Cruces, NM (112) | Socorro, TX (148) |
 | 5 | Portland, OR to Tucson, AZ | 1,113 | St. George, UT (89) | Whitney, NV (94) |
 
-## #38: 2027-02-03
+## #35: 2027-01-30
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -387,7 +357,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Baltimore, MD to Worcester, MA | 325 | Edison, NJ (138) | Greenburgh, NY (141) |
 | 5 | Madison, WI to Richmond, VA | 735 | Fort Wayne, IN (100) | Canton, OH (101) |
 
-## #39: 2027-02-04
+## #36: 2027-01-31
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -397,7 +367,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Fresno, CA to Cincinnati, OH | 1,916 | Centennial, CO (122) | Highlands Ranch, CO (124) |
 | 5 | Virginia Beach, VA to Indianapolis, IN | 587 | Roanoke, VA (98) | Lynchburg, VA (103) |
 
-## #40: 2027-02-05
+## #37: 2027-02-01
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -407,7 +377,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | San Antonio, TX to Baton Rouge, LA | 443 | Beaumont, TX (132) | The Woodlands, TX (134) |
 | 5 | Lexington, KY to Oklahoma City, OK | 742 | Springfield, MO (92) | Jonesboro, AR (101) |
 
-## #41: 2027-02-06
+## #38: 2027-02-02
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -417,7 +387,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Laredo, TX to Albuquerque, NM | 672 | Odessa, TX (118) | Hobbs, NM (119) |
 | 5 | New Orleans, LA to St. Louis, MO | 599 | Memphis, TN (100) | Jonesboro, AR (107) |
 
-## #42: 2027-02-07
+## #39: 2027-02-03
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -427,7 +397,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | El Paso, TX to Seattle, WA | 1,376 | Provo, UT (104) | Orem, UT (106) |
 | 5 | Bakersfield, CA to Raleigh, NC | 2,253 | Wichita, KS (110) | Joplin, MO (113) |
 
-## #43: 2027-02-08
+## #40: 2027-02-04
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -437,7 +407,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Bakersfield, CA to Port St. Lucie, FL | 2,334 | Abilene, TX (133) | Mansfield, TX (139) |
 | 5 | San Diego, CA to Colorado Springs, CO | 810 | Surprise, AZ (64) | Flagstaff, AZ (134) |
 
-## #44: 2027-02-09
+## #41: 2027-02-05
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -447,7 +417,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Portland, OR to Omaha, NE | 1,368 | Billings, MT (92) | Idaho Falls, ID (100) |
 | 5 | San Antonio, TX to Cape Coral, FL | 1,028 | Metairie, LA (77) | Kenner, LA (84) |
 
-## #45: 2027-02-10
+## #42: 2027-02-06
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -457,7 +427,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Washington, DC to Lincoln, NE | 1,047 | Carmel, IN (139) | Noblesville, IN (145) |
 | 5 | Reno, NV to Portland, OR | 439 | Bend, OR (98) | Redmond, OR (99) |
 
-## #46: 2027-02-11
+## #43: 2027-02-07
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -467,7 +437,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Chicago, IL to Cleveland, OH | 308 | Toledo, OH (108) | Kalamazoo, MI (109) |
 | 5 | Greensboro, NC to Atlanta, GA | 306 | Concord, NC (97) | Gastonia, NC (125) |
 
-## #47: 2027-02-12
+## #44: 2027-02-08
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -477,7 +447,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Greensboro, NC to Miami, FL | 712 | North Charleston, SC (102) | Mount Pleasant, SC (107) |
 | 5 | San Francisco, CA to San Antonio, TX | 1,488 | Tempe, AZ (93) | Avondale, AZ (94) |
 
-## #48: 2027-02-13
+## #45: 2027-02-09
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -487,7 +457,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | New Orleans, LA to Philadelphia, PA | 1,088 | Sandy Springs, GA (120) | Asheville, NC (141) |
 | 5 | Raleigh, NC to Modesto, CA | 2,330 | Topeka, KS (106) | Manhattan, KS (127) |
 
-## #49: 2027-02-14
+## #46: 2027-02-10
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -497,7 +467,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Fort Worth, TX to Virginia Beach, VA | 1,241 | Murfreesboro, TN (126) | Franklin, TN (133) |
 | 5 | Tulsa, OK to Columbus, GA | 677 | Little Rock, AR (101) | North Little Rock, AR (118) |
 
-## #50: 2027-02-15
+## #47: 2027-02-11
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -507,7 +477,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | New Orleans, LA to Port St. Lucie, FL | 618 | Clearwater, FL (91) | Largo, FL (94) |
 | 5 | Buffalo, NY to San Jose, CA | 2,280 | Greeley, CO (100) | Sioux City, IA (104) |
 
-## #51: 2027-02-16
+## #48: 2027-02-12
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -517,7 +487,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Tallahassee, FL to Raleigh, NC | 492 | Columbia, SC (118) | Sumter, SC (128) |
 | 5 | Chicago, IL to Richmond, VA | 617 | Dayton, OH (100) | Springfield, OH (128) |
 
-## #52: 2027-02-17
+## #49: 2027-02-13
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -527,7 +497,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | San Antonio, TX to Las Vegas, NV | 1,071 | Las Cruces, NM (121) | Carlsbad, NM (129) |
 | 5 | Dallas, TX to Phoenix, AZ | 884 | Lubbock, TX (91) | Roswell, NM (157) |
 
-## #53: 2027-02-18
+## #50: 2027-02-14
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -537,7 +507,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Lubbock, TX to St. Louis, MO | 738 | Broken Arrow, OK (134) | Stillwater, OK (148) |
 | 5 | Little Rock, AR to Baltimore, MD | 919 | Lexington, KY (108) | Bowling Green, KY (127) |
 
-## #54: 2027-02-19
+## #51: 2027-02-15
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -547,7 +517,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | New York City, NY to Nashville, TN | 759 | Roanoke, VA (82) | Frederick, MD (89) |
 | 5 | Phoenix, AZ to Spokane, WA | 1,021 | Nampa, ID (76) | Caldwell, ID (77) |
 
-## #55: 2027-02-20
+## #52: 2027-02-16
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -557,7 +527,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Omaha, NE to Toledo, OH | 641 | Davenport, IA (137) | DeKalb, IL (145) |
 | 5 | Spokane, WA to Lubbock, TX | 1,265 | Boulder, CO (77) | Ogden, UT (84) |
 
-## #56: 2027-02-21
+## #53: 2027-02-17
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -567,7 +537,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Houston, TX to Wichita, KS | 559 | Allen, TX (125) | Rowlett, TX (132) |
 | 5 | Toledo, OH to Spokane, WA | 1,701 | Fargo, ND (96) | Bismarck, ND (134) |
 
-## #57: 2027-02-22
+## #54: 2027-02-18
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -577,7 +547,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Santa Clarita, CA to Virginia Beach, VA | 2,377 | Wichita, KS (117) | Manhattan, KS (118) |
 | 5 | Sacramento, CA to Wichita, KS | 1,311 | Provo, UT (88) | Grand Junction, CO (144) |
 
-## #58: 2027-02-23
+## #55: 2027-02-19
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -587,7 +557,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Little Rock, AR to Omaha, NE | 492 | Lee's Summit, MO (126) | Shawnee, KS (127) |
 | 5 | Cape Coral, FL to Memphis, TN | 763 | Montgomery, AL (100) | Dothan, AL (139) |
 
-## #59: 2027-02-24
+## #56: 2027-02-20
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -597,7 +567,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | San Diego, CA to New Orleans, LA | 1,606 | Odessa, TX (136) | Hobbs, NM (150) |
 | 5 | Virginia Beach, VA to Chicago, IL | 712 | Columbus, OH (89) | Canton, OH (93) |
 
-## #60: 2027-02-25
+## #57: 2027-02-21
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -607,7 +577,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Oxnard, CA to Phoenix, AZ | 411 | Menifee, CA (106) | Hemet, CA (115) |
 | 5 | Winston-Salem, NC to Des Moines, IA | 812 | Carmel, IN (105) | Champaign, IL (116) |
 
-## #61: 2027-02-26
+## #58: 2027-02-22
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -617,7 +587,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Louisville, KY to Fayetteville, NC | 441 | Concord, NC (86) | Johnson City, TN (136) |
 | 5 | Kansas City, MO to Stockton, CA | 1,441 | Arvada, CO (109) | Highlands Ranch, CO (113) |
 
-## #62: 2027-02-27
+## #59: 2027-02-23
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -627,7 +597,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Portland, OR to Madison, WI | 1,642 | Billings, MT (120) | Gillette, WY (132) |
 | 5 | Boise, ID to Austin, TX | 1,369 | Pueblo, CO (96) | Santa Fe, NM (112) |
 
-## #63: 2027-02-28
+## #60: 2027-02-24
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -637,7 +607,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Austin, TX to Baton Rouge, LA | 391 | Beaumont, TX (129) | Spring, TX (131) |
 | 5 | New Orleans, LA to Milwaukee, WI | 912 | Evansville, IN (93) | Jonesboro, AR (98) |
 
-## #64: 2027-03-01
+## #61: 2027-02-25
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -647,7 +617,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Rochester, NY to Sacramento, CA | 2,288 | Sioux Falls, SD (106) | Sioux City, IA (110) |
 | 5 | Stockton, CA to Laredo, TX | 1,452 | Tempe, AZ (108) | Queen Creek, AZ (123) |
 
-## #65: 2027-03-02
+## #62: 2027-02-26
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -657,7 +627,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Augusta, GA to Little Rock, AR | 596 | Huntsville, AL (111) | Hoover, AL (114) |
 | 5 | Pittsburgh, PA to Sacramento, CA | 2,195 | Greeley, CO (107) | Loveland, CO (108) |
 
-## #66: 2027-03-03
+## #63: 2027-02-27
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -667,7 +637,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Atlanta, GA to Riverside, CA | 1,886 | Amarillo, TX (127) | Clovis, NM (136) |
 | 5 | Pittsburgh, PA to Columbus, GA | 617 | Knoxville, TN (99) | Asheville, NC (125) |
 
-## #67: 2027-03-04
+## #64: 2027-02-28
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -677,7 +647,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Detroit, MI to Colorado Springs, CO | 1,165 | Des Moines, IA (122) | Ankeny, IA (137) |
 | 5 | Fresno, CA to Denver, CO | 828 | St. George, UT (93) | Cedar City, UT (136) |
 
-## #68: 2027-03-05
+## #65: 2027-03-01
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -687,7 +657,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Memphis, TN to Rochester, NY | 864 | Dayton, OH (132) | Hamilton, OH (149) |
 | 5 | Riverside, CA to Winston-Salem, NC | 2,095 | Broken Arrow, OK (110) | Edmond, OK (125) |
 
-## #69: 2027-03-06
+## #66: 2027-03-02
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -697,7 +667,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Kansas City, MO to Modesto, CA | 1,430 | Centennial, CO (109) | Highlands Ranch, CO (113) |
 | 5 | Charlotte, NC to Rochester, NY | 574 | Roanoke, VA (97) | Harrisonburg, VA (130) |
 
-## #70: 2027-03-07
+## #67: 2027-03-03
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -707,7 +677,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Oklahoma City, OK to Columbus, OH | 851 | St. Louis, MO (111) | O'Fallon, MO (115) |
 | 5 | Phoenix, AZ to Seattle, WA | 1,115 | Nampa, ID (73) | Caldwell, ID (77) |
 
-## #71: 2027-03-08
+## #68: 2027-03-04
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -717,7 +687,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Pittsburgh, PA to Madison, WI | 517 | Toledo, OH (115) | Kalamazoo, MI (134) |
 | 5 | Kansas City, MO to Huntsville, AL | 535 | Columbia, MO (68) | Jonesboro, AR (92) |
 
-## #72: 2027-03-09
+## #69: 2027-03-05
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -727,7 +697,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Fayetteville, NC to Lexington, KY | 371 | High Point, NC (100) | Johnson City, TN (122) |
 | 5 | Fresno, CA to Minneapolis, MN | 1,489 | Provo, UT (89) | Orem, UT (91) |
 
-## #73: 2027-03-10
+## #70: 2027-03-06
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -737,7 +707,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | San Antonio, TX to Albuquerque, NM | 616 | Midland, TX (135) | Hobbs, NM (153) |
 | 5 | Spokane, WA to Cleveland, OH | 1,792 | Fargo, ND (110) | Bismarck, ND (131) |
 
-## #74: 2027-03-11
+## #71: 2027-03-07
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -747,7 +717,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Virginia Beach, VA to Detroit, MI | 533 | Pittsburgh, PA (108) | Harrisonburg, VA (117) |
 | 5 | Atlanta, GA to Indianapolis, IN | 427 | Chattanooga, TN (84) | Bowling Green, KY (96) |
 
-## #75: 2027-03-12
+## #72: 2027-03-08
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -757,7 +727,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Milwaukee, WI to Atlanta, GA | 669 | Carmel, IN (110) | Bloomington, IN (136) |
 | 5 | Miami, FL to Fayetteville, NC | 646 | Charleston, SC (78) | Mount Pleasant, SC (84) |
 
-## #76: 2027-03-13
+## #73: 2027-03-09
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -767,7 +737,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Milwaukee, WI to Modesto, CA | 1,770 | Fort Collins, CO (117) | Loveland, CO (124) |
 | 5 | San Antonio, TX to Oklahoma City, OK | 421 | Killeen, TX (97) | Mansfield, TX (109) |
 
-## #77: 2027-03-14
+## #74: 2027-03-10
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -777,7 +747,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Los Angeles, CA to Wichita, KS | 1,195 | Rio Rancho, NM (98) | Santa Fe, NM (108) |
 | 5 | El Paso, TX to San Jose, CA | 956 | Surprise, AZ (104) | Avondale, AZ (106) |
 
-## #78: 2027-03-15
+## #75: 2027-03-11
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -787,7 +757,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | San Diego, CA to Worcester, MA | 2,541 | Topeka, KS (132) | Lawrence, KS (133) |
 | 5 | Philadelphia, PA to Lexington, KY | 518 | Arlington, VA (71) | Columbia, MD (79) |
 
-## #79: 2027-03-16
+## #76: 2027-03-12
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -797,7 +767,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Pittsburgh, PA to Wichita, KS | 948 | Springfield, IL (128) | Decatur, IL (141) |
 | 5 | Lexington, KY to Tulsa, OK | 647 | Evansville, IN (87) | Owensboro, KY (89) |
 
-## #80: 2027-03-17
+## #77: 2027-03-13
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -807,7 +777,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Greensboro, NC to Little Rock, AR | 709 | Murfreesboro, TN (129) | Franklin, TN (132) |
 | 5 | Boise, ID to Huntsville, AL | 1,690 | Greeley, CO (93) | Cheyenne, WY (101) |
 
-## #81: 2027-03-18
+## #78: 2027-03-14
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -817,7 +787,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Corpus Christi, TX to Nashville, TN | 848 | Shreveport, LA (91) | Lake Charles, LA (98) |
 | 5 | Charlotte, NC to Seattle, WA | 2,281 | Sioux Falls, SD (106) | Sioux City, IA (124) |
 
-## #82: 2027-03-19
+## #79: 2027-03-15
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -827,7 +797,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Charlotte, NC to San Diego, CA | 2,077 | Norman, OK (128) | Lawton, OK (131) |
 | 5 | Wichita, KS to San Jose, CA | 1,342 | St. George, UT (84) | Grand Junction, CO (124) |
 
-## #83: 2027-03-20
+## #80: 2027-03-16
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -837,7 +807,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Dallas, TX to Worcester, MA | 1,511 | Lexington, KY (117) | Bowling Green, KY (127) |
 | 5 | Laredo, TX to Phoenix, AZ | 853 | Las Cruces, NM (90) | Socorro, TX (134) |
 
-## #84: 2027-03-21
+## #81: 2027-03-17
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -847,7 +817,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Toledo, OH to Greensboro, NC | 436 | Roanoke, VA (81) | Huntington, WV (111) |
 | 5 | Fresno, CA to Albuquerque, NM | 743 | Sunrise Manor, NV (107) | Flagstaff, AZ (110) |
 
-## #85: 2027-03-22
+## #82: 2027-03-18
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -857,7 +827,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Washington, DC to San Francisco, CA | 2,435 | Lincoln, NE (105) | Bellevue, NE (117) |
 | 5 | Toledo, OH to Charlotte, NC | 468 | Columbus, OH (72) | Johnson City, TN (75) |
 
-## #86: 2027-03-23
+## #83: 2027-03-19
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -867,7 +837,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | San Jose, CA to Portland, OR | 567 | Chico, CA (103) | Redding, CA (132) |
 | 5 | Greensboro, NC to Dallas, TX | 995 | Huntsville, AL (108) | Jackson, TN (121) |
 
-## #87: 2027-03-24
+## #84: 2027-03-20
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -877,7 +847,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Tucson, AZ to Bakersfield, CA | 513 | Buckeye, AZ (88) | Yuma, AZ (94) |
 | 5 | Las Vegas, NV to Lexington, KY | 1,687 | Wichita, KS (96) | Manhattan, KS (106) |
 
-## #88: 2027-03-25
+## #85: 2027-03-21
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -887,7 +857,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Greensboro, NC to Colorado Springs, CO | 1,382 | Columbia, MO (122) | St. Charles, MO (124) |
 | 5 | Spokane, WA to Detroit, MI | 1,705 | Fargo, ND (109) | Bismarck, ND (141) |
 
-## #89: 2027-03-26
+## #86: 2027-03-22
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -897,7 +867,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Riverside, CA to Miami, FL | 2,286 | Georgetown, TX (139) | Temple, TX (143) |
 | 5 | Lexington, KY to New York City, NY | 590 | Pittsburgh, PA (79) | Columbia, MD (85) |
 
-## #90: 2027-03-27
+## #87: 2027-03-23
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -907,7 +877,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Rochester, NY to Denver, CO | 1,430 | Cedar Rapids, IA (137) | Iowa City, IA (139) |
 | 5 | New Orleans, LA to Bakersfield, CA | 1,718 | Lubbock, TX (108) | Roswell, NM (156) |
 
-## #91: 2027-03-28
+## #88: 2027-03-24
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -917,7 +887,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Portland, OR to Oxnard, CA | 804 | Sparks, NV (119) | Folsom, CA (120) |
 | 5 | Minneapolis, MN to Lincoln, NE | 336 | Omaha, NE (67) | Bloomington, MN (70) |
 
-## #92: 2027-03-29
+## #89: 2027-03-25
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -927,7 +897,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Tulsa, OK to Las Vegas, NV | 1,066 | Rio Rancho, NM (94) | Santa Fe, NM (122) |
 | 5 | Dallas, TX to Atlanta, GA | 720 | Jackson, MS (89) | Monroe, LA (111) |
 
-## #93: 2027-03-30
+## #90: 2027-03-26
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -937,7 +907,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | El Paso, TX to Fresno, CA | 832 | Surprise, AZ (117) | Lake Havasu City, AZ (133) |
 | 5 | Orlando, FL to Columbus, GA | 346 | Gainesville, FL (109) | Albany, GA (110) |
 
-## #94: 2027-03-31
+## #91: 2027-03-27
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -947,7 +917,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Greensboro, NC to Tallahassee, FL | 468 | Augusta, GA (129) | Martinez, GA (161) |
 | 5 | Austin, TX to Miami, FL | 1,113 | Metairie, LA (87) | Kenner, LA (95) |
 
-## #95: 2027-04-01
+## #92: 2027-03-28
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -957,7 +927,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Dallas, TX to Memphis, TN | 420 | Little Rock, AR (101) | North Little Rock, AR (115) |
 | 5 | Jacksonville, FL to New Orleans, LA | 504 | Tallahassee, FL (102) | Pensacola, FL (127) |
 
-## #96: 2027-04-02
+## #93: 2027-03-29
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -967,7 +937,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Reno, NV to Boise, ID | 338 | Nampa, ID (68) | Caldwell, ID (69) |
 | 5 | Charlotte, NC to Huntsville, AL | 327 | Chattanooga, TN (96) | Asheville, NC (102) |
 
-## #97: 2027-04-03
+## #94: 2027-03-30
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -977,7 +947,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Seattle, WA to Colorado Springs, CO | 1,066 | Meridian, ID (78) | Ogden, UT (80) |
 | 5 | San Jose, CA to Rochester, NY | 2,342 | Sioux Falls, SD (97) | Sioux City, IA (111) |
 
-## #98: 2027-04-04
+## #95: 2027-03-31
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -987,7 +957,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Columbus, GA to Santa Clarita, CA | 1,931 | Amarillo, TX (123) | Clovis, NM (150) |
 | 5 | Laredo, TX to Reno, NV | 1,429 | Las Cruces, NM (108) | Flagstaff, AZ (112) |
 
-## #99: 2027-04-05
+## #96: 2027-04-01
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -997,7 +967,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | St. Louis, MO to San Jose, CA | 1,720 | Centennial, CO (131) | Highlands Ranch, CO (135) |
 | 5 | Fayetteville, NC to Detroit, MI | 551 | Roanoke, VA (108) | Charleston, WV (126) |
 
-## #100: 2027-04-06
+## #97: 2027-04-02
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1007,7 +977,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Lincoln, NE to Philadelphia, PA | 1,131 | South Bend, IN (123) | Noblesville, IN (127) |
 | 5 | Fort Wayne, IN to Winston-Salem, NC | 436 | Dayton, OH (93) | Springfield, OH (109) |
 
-## #101: 2027-04-07
+## #98: 2027-04-03
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1017,7 +987,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Madison, WI to Little Rock, AR | 596 | St. Louis, MO (105) | O'Fallon, MO (142) |
 | 5 | Minneapolis, MN to Boston, MA | 1,121 | Amherst, NY (91) | Flint, MI (96) |
 
-## #102: 2027-04-08
+## #99: 2027-04-04
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1027,7 +997,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Indianapolis, IN to San Jose, CA | 1,926 | Westminster, CO (139) | Highlands Ranch, CO (140) |
 | 5 | Lubbock, TX to Modesto, CA | 1,109 | St. George, UT (103) | Flagstaff, AZ (125) |
 
-## #103: 2027-04-09
+## #100: 2027-04-05
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1037,7 +1007,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Port St. Lucie, FL to Winston-Salem, NC | 609 | North Charleston, SC (117) | Mount Pleasant, SC (121) |
 | 5 | Omaha, NE to Columbus, GA | 857 | Columbia, MO (89) | O'Fallon, MO (95) |
 
-## #104: 2027-04-10
+## #101: 2027-04-06
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1047,7 +1017,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | St. Louis, MO to Detroit, MI | 455 | Carmel, IN (108) | Champaign, IL (114) |
 | 5 | Miami, FL to New Orleans, LA | 669 | Clearwater, FL (85) | Largo, FL (90) |
 
-## #105: 2027-04-11
+## #102: 2027-04-07
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1057,7 +1027,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Kansas City, MO to Atlanta, GA | 676 | Clarksville, TN (89) | Franklin, TN (94) |
 | 5 | Omaha, NE to Modesto, CA | 1,355 | Provo, UT (109) | Orem, UT (110) |
 
-## #106: 2027-04-12
+## #103: 2027-04-08
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1067,7 +1037,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Orlando, FL to Cleveland, OH | 896 | Columbia, SC (121) | Gastonia, NC (142) |
 | 5 | Virginia Beach, VA to Worcester, MA | 435 | Edison, NJ (99) | Trenton, NJ (100) |
 
-## #107: 2027-04-13
+## #104: 2027-04-09
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1077,7 +1047,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Salt Lake City, UT to Lubbock, TX | 742 | Rio Rancho, NM (69) | Santa Fe, NM (101) |
 | 5 | Los Angeles, CA to Louisville, KY | 1,826 | Pueblo, CO (106) | Pueblo West, CO (120) |
 
-## #108: 2027-04-14
+## #105: 2027-04-10
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1087,7 +1057,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Salt Lake City, UT to Winston-Salem, NC | 1,733 | Topeka, KS (134) | Lawrence, KS (139) |
 | 5 | Louisville, KY to Houston, TX | 803 | Memphis, TN (95) | Jackson, TN (105) |
 
-## #109: 2027-04-15
+## #106: 2027-04-11
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1097,7 +1067,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Augusta, GA to Des Moines, IA | 848 | Evansville, IN (138) | Owensboro, KY (150) |
 | 5 | Madison, WI to Stockton, CA | 1,701 | Fort Collins, CO (109) | Loveland, CO (114) |
 
-## #110: 2027-04-16
+## #107: 2027-04-12
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1107,7 +1077,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Detroit, MI to Sioux Falls, SD | 696 | Madison, WI (123) | Waukesha, WI (132) |
 | 5 | San Francisco, CA to Buffalo, NY | 2,295 | Greeley, CO (94) | Sioux City, IA (101) |
 
-## #111: 2027-04-17
+## #108: 2027-04-13
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1117,7 +1087,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Richmond, VA to Rochester, NY | 387 | Arlington, VA (89) | Columbia, MD (101) |
 | 5 | Huntsville, AL to Port St. Lucie, FL | 632 | Gainesville, FL (105) | Albany, GA (137) |
 
-## #112: 2027-04-18
+## #109: 2027-04-14
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1127,7 +1097,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Indianapolis, IN to Boise, ID | 1,564 | Sioux Falls, SD (77) | Sioux City, IA (99) |
 | 5 | Atlanta, GA to Louisville, KY | 321 | Chattanooga, TN (99) | Cleveland, TN (135) |
 
-## #113: 2027-04-19
+## #110: 2027-04-15
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1137,7 +1107,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Corpus Christi, TX to Tucson, AZ | 864 | Las Cruces, NM (65) | Socorro, TX (101) |
 | 5 | Salt Lake City, UT to Baton Rouge, LA | 1,359 | Amarillo, TX (104) | Lawton, OK (109) |
 
-## #114: 2027-04-20
+## #111: 2027-04-16
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1147,7 +1117,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Detroit, MI to Santa Clarita, CA | 1,984 | Centennial, CO (115) | Highlands Ranch, CO (116) |
 | 5 | Raleigh, NC to Huntsville, AL | 454 | Concord, NC (98) | Asheville, NC (138) |
 
-## #115: 2027-04-21
+## #112: 2027-04-17
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1157,7 +1127,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Port St. Lucie, FL to Nashville, TN | 720 | Macon, GA (116) | Warner Robins, GA (133) |
 | 5 | Minneapolis, MN to Rochester, NY | 786 | Green Bay, WI (107) | Saginaw, MI (122) |
 
-## #116: 2027-04-22
+## #113: 2027-04-18
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1167,7 +1137,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Reno, NV to Tampa, FL | 2,271 | Wichita Falls, TX (125) | Lawton, OK (137) |
 | 5 | Cincinnati, OH to Washington, DC | 402 | Alexandria, VA (55) | Frederick, MD (63) |
 
-## #117: 2027-04-23
+## #114: 2027-04-19
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1177,7 +1147,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Baton Rouge, LA to Cincinnati, OH | 709 | Murfreesboro, TN (97) | Franklin, TN (120) |
 | 5 | Cape Coral, FL to Portland, OR | 2,587 | Broken Arrow, OK (103) | Edmond, OK (115) |
 
-## #118: 2027-04-24
+## #115: 2027-04-20
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1187,7 +1157,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Tulsa, OK to Boston, MA | 1,395 | Dayton, OH (137) | Hamilton, OH (146) |
 | 5 | Sioux Falls, SD to Kansas City, MO | 327 | Omaha, NE (108) | Bellevue, NE (143) |
 
-## #119: 2027-04-25
+## #116: 2027-04-21
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1197,7 +1167,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Minneapolis, MN to San Diego, CA | 1,531 | Boulder, CO (137) | Broomfield, CO (141) |
 | 5 | Philadelphia, PA to Cleveland, OH | 358 | Pittsburgh, PA (78) | Reading, PA (84) |
 
-## #120: 2027-04-26
+## #117: 2027-04-22
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1207,7 +1177,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | New Orleans, LA to Fort Wayne, IN | 820 | Clarksville, TN (121) | Franklin, TN (128) |
 | 5 | Austin, TX to Portland, OR | 1,708 | Provo, UT (108) | Orem, UT (110) |
 
-## #121: 2027-04-27
+## #118: 2027-04-23
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1217,7 +1187,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Omaha, NE to Pittsburgh, PA | 834 | Joliet, IL (129) | Hammond, IN (137) |
 | 5 | New Orleans, LA to Fort Worth, TX | 468 | Tyler, TX (97) | Longview, TX (99) |
 
-## #122: 2027-04-28
+## #119: 2027-04-24
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1227,7 +1197,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Tallahassee, FL to Dallas, TX | 754 | Jackson, MS (121) | Monroe, LA (122) |
 | 5 | Stockton, CA to El Paso, TX | 941 | Spring Valley, NV (108) | Flagstaff, AZ (110) |
 
-## #123: 2027-04-29
+## #120: 2027-04-25
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1237,7 +1207,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | El Paso, TX to Baton Rouge, LA | 909 | Killeen, TX (126) | Temple, TX (128) |
 | 5 | Nashville, TN to Little Rock, AR | 325 | Memphis, TN (100) | Jonesboro, AR (101) |
 
-## #124: 2027-04-30
+## #121: 2027-04-26
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1247,7 +1217,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Sioux Falls, SD to Augusta, GA | 1,056 | Evansville, IN (127) | Owensboro, KY (129) |
 | 5 | Austin, TX to St. Louis, MO | 719 | Fayetteville, AR (96) | Fort Smith, AR (120) |
 
-## #125: 2027-05-01
+## #122: 2027-04-27
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1257,7 +1227,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Seattle, WA to Riverside, CA | 978 | Sparks, NV (122) | Fernley, NV (153) |
 | 5 | Los Angeles, CA to Tucson, AZ | 442 | Buckeye, AZ (86) | Yuma, AZ (127) |
 
-## #126: 2027-05-02
+## #123: 2027-04-28
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1267,7 +1237,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Miami, FL to Memphis, TN | 873 | Tallahassee, FL (125) | Dothan, AL (143) |
 | 5 | Sioux Falls, SD to Salt Lake City, UT | 799 | Fort Collins, CO (66) | Rapid City, SD (81) |
 
-## #127: 2027-05-03
+## #124: 2027-04-29
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1277,7 +1247,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Cincinnati, OH to Boise, ID | 1,662 | Sioux Falls, SD (84) | Sioux City, IA (113) |
 | 5 | Corpus Christi, TX to Port St. Lucie, FL | 1,044 | Metairie, LA (59) | Kenner, LA (64) |
 
-## #128: 2027-05-04
+## #125: 2027-04-30
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1287,7 +1257,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | San Antonio, TX to San Diego, CA | 1,127 | Las Cruces, NM (109) | Sierra Vista, AZ (120) |
 | 5 | Baton Rouge, LA to Miami, FL | 743 | Clearwater, FL (79) | Largo, FL (84) |
 
-## #129: 2027-05-05
+## #126: 2027-05-01
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1297,7 +1267,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Boise, ID to Minneapolis, MN | 1,135 | Billings, MT (82) | Rapid City, SD (118) |
 | 5 | Greensboro, NC to Cleveland, OH | 389 | Roanoke, VA (96) | Charleston, WV (106) |
 
-## #130: 2027-05-06
+## #127: 2027-05-02
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1307,7 +1277,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Omaha, NE to Las Vegas, NV | 1,090 | Centennial, CO (134) | Highlands Ranch, CO (137) |
 | 5 | Baltimore, MD to Louisville, KY | 498 | Lexington, KY (58) | Frederick, MD (64) |
 
-## #131: 2027-05-07
+## #128: 2027-05-03
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1317,7 +1287,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Fort Wayne, IN to Worcester, MA | 691 | Amherst, NY (94) | Erie, PA (121) |
 | 5 | Las Vegas, NV to Toledo, OH | 1,729 | Lincoln, NE (95) | Parker, CO (96) |
 
-## #132: 2027-05-08
+## #129: 2027-05-04
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1327,7 +1297,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Fort Worth, TX to Omaha, NE | 594 | Broken Arrow, OK (100) | Edmond, OK (108) |
 | 5 | Oklahoma City, OK to San Francisco, CA | 1,386 | St. George, UT (95) | Farmington, NM (143) |
 
-## #133: 2027-05-09
+## #130: 2027-05-05
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1337,7 +1307,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Des Moines, IA to Detroit, MI | 545 | Elgin, IL (141) | Arlington Heights, IL (147) |
 | 5 | Baltimore, MD to Indianapolis, IN | 510 | Dayton, OH (84) | Canton, OH (86) |
 
-## #134: 2027-05-10
+## #131: 2027-05-06
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1347,7 +1317,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Philadelphia, PA to Fort Wayne, IN | 529 | Pittsburgh, PA (120) | Canton, OH (133) |
 | 5 | Cleveland, OH to Virginia Beach, VA | 444 | Alexandria, VA (89) | Frederick, MD (94) |
 
-## #135: 2027-05-11
+## #132: 2027-05-07
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1357,7 +1327,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Kansas City, MO to Augusta, GA | 801 | Clarksville, TN (125) | Franklin, TN (132) |
 | 5 | Las Vegas, NV to Sacramento, CA | 387 | Clovis, CA (74) | Madera, CA (77) |
 
-## #136: 2027-05-12
+## #133: 2027-05-08
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1367,7 +1337,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Denver, CO to Lexington, KY | 1,107 | Independence, MO (139) | St. Joseph, MO (141) |
 | 5 | Austin, TX to Seattle, WA | 1,770 | Provo, UT (100) | Orem, UT (103) |
 
-## #137: 2027-05-13
+## #134: 2027-05-09
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1377,7 +1347,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Tucson, AZ to Reno, NV | 708 | Spring Valley, NV (132) | Bullhead City, AZ (146) |
 | 5 | Richmond, VA to Fort Wayne, IN | 478 | Columbus, OH (75) | Canton, OH (82) |
 
-## #138: 2027-05-14
+## #135: 2027-05-10
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1387,7 +1357,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Toledo, OH to Houston, TX | 1,054 | Memphis, TN (103) | Jonesboro, AR (137) |
 | 5 | St. Louis, MO to Wichita, KS | 393 | Lee's Summit, MO (99) | Blue Springs, MO (100) |
 
-## #139: 2027-05-15
+## #136: 2027-05-11
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1397,7 +1367,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Columbus, GA to Milwaukee, WI | 748 | Evansville, IN (107) | Bloomington, IN (123) |
 | 5 | New York City, NY to Fayetteville, NC | 473 | Richmond, VA (109) | Waldorf, MD (117) |
 
-## #140: 2027-05-16
+## #137: 2027-05-12
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1407,7 +1377,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Spokane, WA to Bakersfield, CA | 853 | Sparks, NV (87) | Kuna, ID (92) |
 | 5 | Lubbock, TX to Corpus Christi, TX | 479 | New Braunfels, TX (95) | San Angelo, TX (121) |
 
-## #141: 2027-05-17
+## #138: 2027-05-13
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1417,7 +1387,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Oxnard, CA to New Orleans, LA | 1,723 | Odessa, TX (115) | Roswell, NM (152) |
 | 5 | Charlotte, NC to Washington, DC | 329 | High Point, NC (100) | Lynchburg, VA (136) |
 
-## #142: 2027-05-18
+## #139: 2027-05-14
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1427,7 +1397,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Phoenix, AZ to San Francisco, CA | 653 | Visalia, CA (98) | Tulare, CA (105) |
 | 5 | Rochester, NY to Virginia Beach, VA | 444 | Baltimore, MD (102) | Columbia, MD (129) |
 
-## #143: 2027-05-19
+## #140: 2027-05-15
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1437,7 +1407,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Cape Coral, FL to Santa Clarita, CA | 2,232 | Abilene, TX (133) | San Angelo, TX (137) |
 | 5 | Fort Wayne, IN to Huntsville, AL | 449 | Louisville, KY (107) | Bowling Green, KY (123) |
 
-## #144: 2027-05-20
+## #141: 2027-05-16
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1447,7 +1417,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Tucson, AZ to Fresno, CA | 593 | Victorville, CA (84) | Hesperia, CA (85) |
 | 5 | Cleveland, OH to Charlotte, NC | 436 | Roanoke, VA (81) | Huntington, WV (101) |
 
-## #145: 2027-05-21
+## #142: 2027-05-17
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1457,7 +1427,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Wichita, KS to Detroit, MI | 820 | Peoria, IL (133) | Normal, IL (139) |
 | 5 | San Diego, CA to Sioux Falls, SD | 1,333 | Arvada, CO (109) | Highlands Ranch, CO (110) |
 
-## #146: 2027-05-22
+## #143: 2027-05-18
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1467,7 +1437,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | New Orleans, LA to Salt Lake City, UT | 1,432 | Norman, OK (103) | Lawton, OK (121) |
 | 5 | Memphis, TN to Philadelphia, PA | 879 | Lexington, KY (97) | Kingsport, TN (105) |
 
-## #147: 2027-05-23
+## #144: 2027-05-19
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1477,7 +1447,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Reno, NV to El Paso, TX | 919 | St. George, UT (113) | Flagstaff, AZ (135) |
 | 5 | Tulsa, OK to Baton Rouge, LA | 482 | Shreveport, LA (104) | Bossier City, LA (119) |
 
-## #148: 2027-05-24
+## #145: 2027-05-20
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1487,7 +1457,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Huntsville, AL to Cincinnati, OH | 325 | Murfreesboro, TN (97) | Bowling Green, KY (106) |
 | 5 | Nashville, TN to Buffalo, NY | 626 | Dayton, OH (106) | Canton, OH (112) |
 
-## #149: 2027-05-25
+## #146: 2027-05-21
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1497,7 +1467,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Spokane, WA to St. Louis, MO | 1,498 | Billings, MT (73) | Rapid City, SD (148) |
 | 5 | Tulsa, OK to Colorado Springs, CO | 518 | Wichita, KS (55) | Edmond, OK (57) |
 
-## #150: 2027-05-26
+## #147: 2027-05-22
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1507,7 +1477,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Baltimore, MD to Cincinnati, OH | 423 | Pittsburgh, PA (64) | Frederick, MD (73) |
 | 5 | Tulsa, OK to Charlotte, NC | 852 | Clarksville, TN (110) | Franklin, TN (130) |
 
-## #151: 2027-05-27
+## #148: 2027-05-23
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1517,7 +1487,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Fayetteville, NC to Fort Worth, TX | 1,068 | Huntsville, AL (112) | Madison, AL (135) |
 | 5 | Denver, CO to San Jose, CA | 927 | Provo, UT (88) | Orem, UT (89) |
 
-## #152: 2027-05-28
+## #149: 2027-05-24
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1527,7 +1497,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Chicago, IL to Port St. Lucie, FL | 1,087 | Athens, GA (135) | Gainesville, GA (155) |
 | 5 | Salt Lake City, UT to Fort Worth, TX | 977 | Pueblo, CO (110) | Pueblo West, CO (125) |
 
-## #153: 2027-05-29
+## #150: 2027-05-25
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1537,7 +1507,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | New Orleans, LA to Augusta, GA | 534 | Montgomery, AL (110) | Auburn, AL (120) |
 | 5 | Fresno, CA to Worcester, MA | 2,552 | Des Moines, IA (107) | Sioux City, IA (144) |
 
-## #154: 2027-05-30
+## #151: 2027-05-26
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1547,7 +1517,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Tallahassee, FL to Washington, DC | 714 | Concord, NC (133) | Rock Hill, SC (146) |
 | 5 | Fresno, CA to Phoenix, AZ | 491 | Enterprise, NV (82) | Apple Valley, CA (86) |
 
-## #155: 2027-05-31
+## #152: 2027-05-27
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1557,7 +1527,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Stockton, CA to Boise, ID | 473 | Sparks, NV (107) | Fernley, NV (129) |
 | 5 | Reno, NV to Fort Wayne, IN | 1,818 | Greeley, CO (110) | Loveland, CO (112) |
 
-## #156: 2027-06-01
+## #153: 2027-05-28
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1567,7 +1537,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Milwaukee, WI to Omaha, NE | 429 | Cedar Rapids, IA (131) | Waterloo, IA (139) |
 | 5 | Indianapolis, IN to Dallas, TX | 764 | Fayetteville, AR (87) | Fort Smith, AR (90) |
 
-## #157: 2027-06-02
+## #154: 2027-05-29
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1577,7 +1547,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Columbus, GA to Kansas City, MO | 706 | Memphis, TN (87) | Jonesboro, AR (123) |
 | 5 | Boise, ID to Milwaukee, WI | 1,416 | Sioux Falls, SD (74) | Rapid City, SD (143) |
 
-## #158: 2027-06-03
+## #155: 2027-05-30
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1587,7 +1557,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Cleveland, OH to Omaha, NE | 738 | Joliet, IL (132) | Cicero, IL (136) |
 | 5 | Phoenix, AZ to Corpus Christi, TX | 955 | Las Cruces, NM (93) | Socorro, TX (132) |
 
-## #159: 2027-06-04
+## #156: 2027-05-31
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1597,7 +1567,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Lubbock, TX to Boston, MA | 1,772 | Fishers, IN (128) | Bloomington, IN (144) |
 | 5 | Oxnard, CA to Laredo, TX | 1,252 | Tucson, AZ (91) | Casa Grande, AZ (98) |
 
-## #160: 2027-06-05
+## #157: 2027-06-01
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1607,7 +1577,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Albuquerque, NM to Baton Rouge, LA | 953 | Abilene, TX (114) | Mansfield, TX (129) |
 | 5 | Oxnard, CA to Boise, ID | 670 | Visalia, CA (70) | Tulare, CA (74) |
 
-## #161: 2027-06-06
+## #158: 2027-06-02
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1617,7 +1587,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Columbus, OH to Tallahassee, FL | 662 | Knoxville, TN (121) | Johns Creek, GA (123) |
 | 5 | Nashville, TN to Pittsburgh, PA | 472 | Lexington, KY (108) | Huntington, WV (132) |
 
-## #162: 2027-06-07
+## #159: 2027-06-03
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1627,7 +1597,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | New Orleans, LA to Tulsa, OK | 548 | Shreveport, LA (94) | Bossier City, LA (108) |
 | 5 | Raleigh, NC to Oxnard, CA | 2,281 | Broken Arrow, OK (109) | Edmond, OK (121) |
 
-## #163: 2027-06-08
+## #160: 2027-06-04
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1637,7 +1607,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Santa Clarita, CA to Omaha, NE | 1,317 | Centennial, CO (104) | Highlands Ranch, CO (107) |
 | 5 | Las Vegas, NV to Colorado Springs, CO | 594 | St. George, UT (71) | Grand Junction, CO (84) |
 
-## #164: 2027-06-09
+## #161: 2027-06-05
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1647,7 +1617,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Denver, CO to Virginia Beach, VA | 1,579 | Springfield, IL (131) | O'Fallon, MO (139) |
 | 5 | St. Louis, MO to Albuquerque, NM | 941 | Wichita, KS (105) | Enid, OK (126) |
 
-## #165: 2027-06-10
+## #162: 2027-06-06
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1657,7 +1627,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Worcester, MA to Louisville, KY | 785 | Pittsburgh, PA (115) | Altoona, PA (155) |
 | 5 | Sioux Falls, SD to Tampa, FL | 1,338 | Clarksville, TN (96) | Franklin, TN (103) |
 
-## #166: 2027-06-11
+## #163: 2027-06-07
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1667,7 +1637,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Phoenix, AZ to Bakersfield, CA | 418 | Victorville, CA (95) | Hesperia, CA (97) |
 | 5 | Seattle, WA to Louisville, KY | 1,939 | Billings, MT (83) | Rapid City, SD (144) |
 
-## #167: 2027-06-12
+## #164: 2027-06-08
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1677,7 +1647,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Bakersfield, CA to Cincinnati, OH | 1,904 | Pueblo, CO (125) | Security-Widefield, CO (140) |
 | 5 | Stockton, CA to Denver, CO | 885 | Provo, UT (99) | Eagle Mountain, UT (106) |
 
-## #168: 2027-06-13
+## #165: 2027-06-09
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1687,7 +1657,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Boise, ID to Richmond, VA | 2,056 | Des Moines, IA (115) | Sioux City, IA (146) |
 | 5 | Augusta, GA to Toledo, OH | 573 | Dayton, OH (70) | Asheville, NC (97) |
 
-## #169: 2027-06-14
+## #166: 2027-06-10
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1697,7 +1667,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Baton Rouge, LA to Tampa, FL | 554 | Mobile, AL (73) | Gulfport, MS (86) |
 | 5 | Albuquerque, NM to Bakersfield, CA | 698 | Spring Valley, NV (84) | Flagstaff, AZ (135) |
 
-## #170: 2027-06-15
+## #167: 2027-06-11
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1707,7 +1677,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Lincoln, NE to Salt Lake City, UT | 796 | Greeley, CO (125) | Loveland, CO (127) |
 | 5 | Los Angeles, CA to Albuquerque, NM | 663 | Surprise, AZ (90) | Flagstaff, AZ (131) |
 
-## #171: 2027-06-16
+## #168: 2027-06-12
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1717,7 +1687,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Indianapolis, IN to Modesto, CA | 1,872 | Westminster, CO (136) | Highlands Ranch, CO (137) |
 | 5 | Oklahoma City, OK to Memphis, TN | 422 | Fayetteville, AR (108) | Fort Smith, AR (140) |
 
-## #172: 2027-06-17
+## #169: 2027-06-13
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1727,7 +1697,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Corpus Christi, TX to El Paso, TX | 610 | Odessa, TX (60) | Schertz, TX (62) |
 | 5 | Boston, MA to Toledo, OH | 643 | Syracuse, NY (99) | Scranton, PA (101) |
 
-## #173: 2027-06-18
+## #170: 2027-06-14
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1737,7 +1707,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Winston-Salem, NC to Worcester, MA | 621 | Alexandria, VA (125) | Columbia, MD (135) |
 | 5 | Spokane, WA to Tucson, AZ | 1,120 | West Jordan, UT (89) | Lehi, UT (91) |
 
-## #174: 2027-06-19
+## #171: 2027-06-15
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1747,7 +1717,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Fort Wayne, IN to Rochester, NY | 409 | Dearborn, MI (98) | Erie, PA (114) |
 | 5 | Detroit, MI to Greensboro, NC | 466 | Roanoke, VA (80) | Canton, OH (98) |
 
-## #175: 2027-06-20
+## #172: 2027-06-16
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1757,7 +1727,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Orlando, FL to Atlanta, GA | 402 | Gainesville, FL (93) | Warner Robins, GA (101) |
 | 5 | Riverside, CA to Spokane, WA | 947 | Nampa, ID (84) | Caldwell, ID (89) |
 
-## #176: 2027-06-21
+## #173: 2027-06-17
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1767,7 +1737,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Portland, OR to Sacramento, CA | 483 | Chico, CA (80) | Redding, CA (103) |
 | 5 | Boise, ID to Lexington, KY | 1,693 | Lincoln, NE (96) | Sioux City, IA (103) |
 
-## #177: 2027-06-22
+## #174: 2027-06-18
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1777,7 +1747,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Dallas, TX to Des Moines, IA | 634 | Broken Arrow, OK (120) | Joplin, MO (132) |
 | 5 | Cape Coral, FL to Raleigh, NC | 666 | North Charleston, SC (106) | Mount Pleasant, SC (112) |
 
-## #178: 2027-06-23
+## #175: 2027-06-19
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1787,7 +1757,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Denver, CO to New Orleans, LA | 1,080 | Norman, OK (138) | Edmond, OK (140) |
 | 5 | Miami, FL to Houston, TX | 967 | Metairie, LA (68) | Kenner, LA (74) |
 
-## #179: 2027-06-24
+## #176: 2027-06-20
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1797,7 +1767,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Madison, WI to Virginia Beach, VA | 829 | Columbus, OH (96) | Canton, OH (114) |
 | 5 | Tucson, AZ to Indianapolis, IN | 1,474 | Wichita, KS (99) | Edmond, OK (103) |
 
-## #180: 2027-06-25
+## #177: 2027-06-21
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1807,7 +1777,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Albuquerque, NM to Tampa, FL | 1,503 | Tyler, TX (136) | Longview, TX (143) |
 | 5 | Detroit, MI to Baltimore, MD | 397 | Pittsburgh, PA (107) | Youngstown, OH (138) |
 
-## #181: 2027-06-26
+## #178: 2027-06-22
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1817,7 +1787,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Indianapolis, IN to Des Moines, IA | 410 | Peoria, IL (140) | Normal, IL (144) |
 | 5 | Spokane, WA to Boston, MA | 2,260 | Fargo, ND (108) | Duluth, MN (139) |
 
-## #182: 2027-06-27
+## #179: 2027-06-23
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1827,7 +1797,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Raleigh, NC to Columbus, GA | 429 | Columbia, SC (113) | Rock Hill, SC (123) |
 | 5 | Omaha, NE to Memphis, TN | 529 | Columbia, MO (105) | Blue Springs, MO (117) |
 
-## #183: 2027-06-28
+## #180: 2027-06-24
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1837,7 +1807,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Kansas City, MO to Buffalo, NY | 858 | South Bend, IN (136) | Hammond, IN (139) |
 | 5 | Little Rock, AR to Fort Worth, TX | 321 | Allen, TX (88) | Rowlett, TX (93) |
 
-## #184: 2027-06-29
+## #181: 2027-06-25
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1847,7 +1817,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Colorado Springs, CO to Reno, NV | 804 | Provo, UT (112) | Eagle Mountain, UT (119) |
 | 5 | Portland, OR to Jacksonville, FL | 2,436 | Topeka, KS (99) | Cheyenne, WY (104) |
 
-## #185: 2027-06-30
+## #182: 2027-06-26
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1857,7 +1827,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Portland, OR to Riverside, CA | 847 | Sparks, NV (141) | Carson City, NV (148) |
 | 5 | Bakersfield, CA to Buffalo, NY | 2,191 | Greeley, CO (100) | Sioux City, IA (105) |
 
-## #186: 2027-07-01
+## #183: 2027-06-27
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1867,7 +1837,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Winston-Salem, NC to Albuquerque, NM | 1,481 | Fayetteville, AR (140) | Springdale, AR (144) |
 | 5 | Little Rock, AR to Cape Coral, FL | 834 | Mobile, AL (109) | Pensacola, FL (146) |
 
-## #187: 2027-07-02
+## #184: 2027-06-28
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1877,7 +1847,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Lincoln, NE to Boise, ID | 1,016 | Fort Collins, CO (66) | Loveland, CO (67) |
 | 5 | Spokane, WA to Minneapolis, MN | 1,163 | Billings, MT (77) | Bismarck, ND (97) |
 
-## #188: 2027-07-03
+## #185: 2027-06-29
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1887,7 +1857,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Port St. Lucie, FL to Little Rock, AR | 874 | Tallahassee, FL (103) | Dothan, AL (141) |
 | 5 | San Antonio, TX to Modesto, CA | 1,410 | Las Cruces, NM (98) | Flagstaff, AZ (116) |
 
-## #189: 2027-07-04
+## #186: 2027-06-30
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1897,7 +1867,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Worcester, MA to Greensboro, NC | 605 | Alexandria, VA (119) | Columbia, MD (127) |
 | 5 | Washington, DC to Huntsville, AL | 601 | Roanoke, VA (104) | Johnson City, TN (136) |
 
-## #190: 2027-07-05
+## #187: 2027-07-01
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1907,7 +1877,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | San Antonio, TX to Charlotte, NC | 1,104 | Jackson, MS (133) | Meridian, MS (143) |
 | 5 | Nashville, TN to Toledo, OH | 418 | Cincinnati, OH (106) | Hamilton, OH (136) |
 
-## #191: 2027-07-06
+## #188: 2027-07-02
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1917,7 +1887,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Pittsburgh, PA to New Orleans, LA | 920 | Chattanooga, TN (130) | Cleveland, TN (149) |
 | 5 | Oxnard, CA to Rochester, NY | 2,300 | Lincoln, NE (104) | Bellevue, NE (119) |
 
-## #192: 2027-07-07
+## #189: 2027-07-03
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1927,7 +1897,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Seattle, WA to Sacramento, CA | 625 | Bend, OR (119) | Redmond, OR (125) |
 | 5 | Washington, DC to Chicago, IL | 594 | Akron, OH (103) | Canton, OH (130) |
 
-## #193: 2027-07-08
+## #190: 2027-07-04
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1937,7 +1907,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Milwaukee, WI to Lincoln, NE | 476 | Cedar Rapids, IA (131) | Waterloo, IA (134) |
 | 5 | Fayetteville, NC to Cincinnati, OH | 419 | High Point, NC (94) | Kingsport, TN (98) |
 
-## #194: 2027-07-09
+## #191: 2027-07-05
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1947,7 +1917,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | San Jose, CA to Tucson, AZ | 715 | Victorville, CA (110) | Hesperia, CA (111) |
 | 5 | Albuquerque, NM to Kansas City, MO | 720 | Wichita, KS (64) | Enid, OK (65) |
 
-## #195: 2027-07-10
+## #192: 2027-07-06
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1957,7 +1927,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Bakersfield, CA to Chicago, IL | 1,741 | Centennial, CO (139) | Highlands Ranch, CO (141) |
 | 5 | Winston-Salem, NC to Buffalo, NY | 475 | Pittsburgh, PA (99) | Harrisonburg, VA (108) |
 
-## #196: 2027-07-11
+## #193: 2027-07-07
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1967,7 +1937,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Wichita, KS to Winston-Salem, NC | 950 | Clarksville, TN (112) | Bowling Green, KY (119) |
 | 5 | San Francisco, CA to Colorado Springs, CO | 956 | St. George, UT (84) | Spanish Fork, UT (90) |
 
-## #197: 2027-07-12
+## #194: 2027-07-08
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1977,7 +1947,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Oxnard, CA to Memphis, TN | 1,651 | Rio Rancho, NM (126) | Santa Fe, NM (139) |
 | 5 | Atlanta, GA to Little Rock, AR | 456 | Birmingham, AL (88) | Hoover, AL (92) |
 
-## #198: 2027-07-13
+## #195: 2027-07-09
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1987,7 +1957,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Columbus, GA to St. Louis, MO | 517 | Huntsville, AL (110) | Franklin, TN (121) |
 | 5 | Seattle, WA to Pittsburgh, PA | 2,133 | Fargo, ND (102) | Bismarck, ND (139) |
 
-## #199: 2027-07-14
+## #196: 2027-07-10
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -1997,7 +1967,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Washington, DC to Fresno, CA | 2,316 | Topeka, KS (111) | St. Joseph, MO (117) |
 | 5 | Winston-Salem, NC to Miami, FL | 713 | Savannah, GA (101) | Mount Pleasant, SC (105) |
 
-## #200: 2027-07-15
+## #197: 2027-07-11
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2007,7 +1977,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | San Francisco, CA to Columbus, OH | 2,109 | Greeley, CO (134) | Loveland, CO (138) |
 | 5 | Modesto, CA to Salt Lake City, UT | 533 | Sparks, NV (58) | Carson City, NV (71) |
 
-## #201: 2027-07-16
+## #198: 2027-07-12
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2017,7 +1987,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | New York City, NY to El Paso, TX | 1,900 | Springfield, MO (119) | Rogers, AR (120) |
 | 5 | Wichita, KS to Milwaukee, WI | 618 | Independence, MO (99) | St. Joseph, MO (108) |
 
-## #202: 2027-07-17
+## #199: 2027-07-13
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2027,7 +1997,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Spokane, WA to Des Moines, IA | 1,238 | Billings, MT (101) | Rapid City, SD (121) |
 | 5 | Augusta, GA to Orlando, FL | 343 | Palm Coast, FL (96) | Statesboro, GA (114) |
 
-## #203: 2027-07-18
+## #200: 2027-07-14
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2037,7 +2007,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Louisville, KY to San Antonio, TX | 950 | Little Rock, AR (119) | North Little Rock, AR (138) |
 | 5 | Virginia Beach, VA to Cape Coral, FL | 792 | Charleston, SC (94) | Mount Pleasant, SC (103) |
 
-## #204: 2027-07-19
+## #201: 2027-07-15
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2047,7 +2017,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Albuquerque, NM to Oxnard, CA | 714 | Surprise, AZ (84) | Flagstaff, AZ (129) |
 | 5 | San Diego, CA to Lexington, KY | 1,868 | Amarillo, TX (108) | Enid, OK (117) |
 
-## #205: 2027-07-20
+## #202: 2027-07-16
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2057,7 +2027,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Houston, TX to Huntsville, AL | 617 | Jackson, MS (119) | Monroe, LA (128) |
 | 5 | Cleveland, OH to Winston-Salem, NC | 381 | Roanoke, VA (86) | Charleston, WV (121) |
 
-## #206: 2027-07-21
+## #203: 2027-07-17
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2067,7 +2037,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Nashville, TN to Minneapolis, MN | 697 | Peoria, IL (139) | Moline, IL (144) |
 | 5 | Stockton, CA to Las Vegas, NV | 361 | Clovis, CA (89) | Madera, CA (91) |
 
-## #207: 2027-07-22
+## #204: 2027-07-18
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2077,7 +2047,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Port St. Lucie, FL to Lexington, KY | 777 | Augusta, GA (115) | Martinez, GA (145) |
 | 5 | Cincinnati, OH to Tucson, AZ | 1,551 | Broken Arrow, OK (107) | Edmond, OK (125) |
 
-## #208: 2027-07-23
+## #205: 2027-07-19
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2087,7 +2057,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Wichita, KS to Laredo, TX | 715 | Wichita Falls, TX (120) | Weatherford, TX (144) |
 | 5 | San Francisco, CA to Milwaukee, WI | 1,838 | Fort Collins, CO (108) | Loveland, CO (114) |
 
-## #209: 2027-07-24
+## #206: 2027-07-20
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2097,7 +2067,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Austin, TX to Port St. Lucie, FL | 1,072 | Metairie, LA (112) | Kenner, LA (122) |
 | 5 | Fort Worth, TX to Lincoln, NE | 559 | Norman, OK (104) | Edmond, OK (121) |
 
-## #210: 2027-07-25
+## #207: 2027-07-21
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2107,7 +2077,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Lubbock, TX to San Antonio, TX | 349 | Abilene, TX (87) | San Angelo, TX (137) |
 | 5 | Rochester, NY to Winston-Salem, NC | 507 | Pittsburgh, PA (79) | Lynchburg, VA (83) |
 
-## #211: 2027-07-26
+## #208: 2027-07-22
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2117,7 +2087,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Winston-Salem, NC to Little Rock, AR | 684 | Murfreesboro, TN (130) | Franklin, TN (134) |
 | 5 | Laredo, TX to Rochester, NY | 1,632 | Clarksville, TN (107) | Jonesboro, AR (137) |
 
-## #212: 2027-07-27
+## #209: 2027-07-23
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2127,7 +2097,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | San Francisco, CA to Little Rock, AR | 1,684 | Pueblo, CO (101) | Santa Fe, NM (106) |
 | 5 | Lubbock, TX to Fresno, CA | 1,034 | Rio Rancho, NM (80) | Flagstaff, AZ (135) |
 
-## #213: 2027-07-28
+## #210: 2027-07-24
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2137,7 +2107,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Salt Lake City, UT to Reno, NV | 427 | West Valley City, UT (56) | Sandy, UT (57) |
 | 5 | Los Angeles, CA to Lubbock, TX | 940 | Tempe, AZ (100) | Avondale, AZ (102) |
 
-## #214: 2027-07-29
+## #211: 2027-07-25
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2147,7 +2117,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Huntsville, AL to Miami, FL | 727 | Gainesville, FL (120) | Ocala, FL (123) |
 | 5 | Portland, OR to Dallas, TX | 1,631 | Provo, UT (103) | Orem, UT (106) |
 
-## #215: 2027-07-30
+## #212: 2027-07-26
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2157,7 +2127,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Rochester, NY to Fort Worth, TX | 1,288 | Evansville, IN (130) | Terre Haute, IN (134) |
 | 5 | San Diego, CA to Spokane, WA | 1,033 | Nampa, ID (76) | Caldwell, ID (80) |
 
-## #216: 2027-07-31
+## #213: 2027-07-27
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2167,7 +2137,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Tallahassee, FL to Cincinnati, OH | 601 | Sandy Springs, GA (131) | Roswell, GA (135) |
 | 5 | Madison, WI to Toledo, OH | 314 | South Bend, IN (103) | Kenosha, WI (115) |
 
-## #217: 2027-08-01
+## #214: 2027-07-28
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2177,7 +2147,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Tucson, AZ to Baton Rouge, LA | 1,170 | Midland, TX (130) | San Angelo, TX (140) |
 | 5 | Madison, WI to Cincinnati, OH | 373 | Joliet, IL (108) | Cicero, IL (125) |
 
-## #218: 2027-08-02
+## #215: 2027-07-29
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2187,7 +2157,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Salt Lake City, UT to Raleigh, NC | 1,825 | Independence, MO (138) | St. Joseph, MO (147) |
 | 5 | Corpus Christi, TX to Louisville, KY | 986 | Shreveport, LA (101) | Bossier City, LA (117) |
 
-## #219: 2027-08-03
+## #216: 2027-07-30
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2197,7 +2167,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Houston, TX to Oxnard, CA | 1,425 | Las Cruces, NM (139) | Socorro, TX (142) |
 | 5 | Salt Lake City, UT to San Jose, CA | 586 | Sparks, NV (68) | Carson City, NV (84) |
 
-## #220: 2027-08-04
+## #217: 2027-07-31
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2207,7 +2177,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Miami, FL to San Diego, CA | 2,268 | Georgetown, TX (143) | Leander, TX (146) |
 | 5 | Virginia Beach, VA to Port St. Lucie, FL | 708 | Wilmington, NC (91) | Myrtle Beach, SC (100) |
 
-## #221: 2027-08-05
+## #218: 2027-08-01
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2217,7 +2187,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Modesto, CA to Des Moines, IA | 1,477 | Boulder, CO (114) | Longmont, CO (117) |
 | 5 | New Orleans, LA to Little Rock, AR | 355 | Jackson, MS (93) | Monroe, LA (110) |
 
-## #222: 2027-08-06
+## #219: 2027-08-02
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2227,7 +2197,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Winston-Salem, NC to Louisville, KY | 338 | Lexington, KY (84) | Johnson City, TN (105) |
 | 5 | Oxnard, CA to Greensboro, NC | 2,214 | Broken Arrow, OK (100) | Edmond, OK (114) |
 
-## #223: 2027-08-07
+## #220: 2027-08-03
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2237,7 +2207,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Orlando, FL to Fayetteville, NC | 473 | North Charleston, SC (118) | Mount Pleasant, SC (125) |
 | 5 | Reno, NV to Milwaukee, WI | 1,664 | Fort Collins, CO (88) | Loveland, CO (91) |
 
-## #224: 2027-08-08
+## #221: 2027-08-04
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2247,7 +2217,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Milwaukee, WI to Louisville, KY | 349 | Carmel, IN (120) | Noblesville, IN (121) |
 | 5 | Lubbock, TX to Kansas City, MO | 556 | Wichita, KS (87) | Edmond, OK (96) |
 
-## #225: 2027-08-09
+## #222: 2027-08-05
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2257,7 +2227,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Fort Wayne, IN to Lincoln, NE | 602 | Davenport, IA (132) | Moline, IL (148) |
 | 5 | Toledo, OH to Richmond, VA | 431 | Pittsburgh, PA (85) | Canton, OH (109) |
 
-## #226: 2027-08-10
+## #223: 2027-08-06
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2267,7 +2237,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Los Angeles, CA to Reno, NV | 388 | Visalia, CA (123) | Tulare, CA (129) |
 | 5 | Orlando, FL to Lubbock, TX | 1,259 | Baton Rouge, LA (106) | Gulfport, MS (114) |
 
-## #227: 2027-08-11
+## #224: 2027-08-07
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2277,7 +2247,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Colorado Springs, CO to Corpus Christi, TX | 874 | Abilene, TX (118) | Big Spring, TX (126) |
 | 5 | Cape Coral, FL to New Orleans, LA | 547 | Clearwater, FL (61) | Largo, FL (64) |
 
-## #228: 2027-08-12
+## #225: 2027-08-08
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2287,7 +2257,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Laredo, TX to San Jose, CA | 1,467 | Tempe, AZ (117) | Avondale, AZ (119) |
 | 5 | Seattle, WA to Washington, DC | 2,322 | Fargo, ND (107) | Bloomington, MN (108) |
 
-## #229: 2027-08-13
+## #226: 2027-08-09
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2297,7 +2267,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Minneapolis, MN to Fort Worth, TX | 874 | Topeka, KS (137) | Lawrence, KS (143) |
 | 5 | Charlotte, NC to Detroit, MI | 505 | Columbus, OH (72) | Canton, OH (80) |
 
-## #230: 2027-08-14
+## #227: 2027-08-10
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2307,7 +2277,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Wichita, KS to Spokane, WA | 1,225 | Greeley, CO (77) | Loveland, CO (78) |
 | 5 | Fort Wayne, IN to Boston, MA | 729 | Amherst, NY (97) | Erie, PA (116) |
 
-## #231: 2027-08-15
+## #228: 2027-08-11
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2317,7 +2287,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Nashville, TN to Oklahoma City, OK | 603 | Fayetteville, AR (108) | Jonesboro, AR (125) |
 | 5 | Salt Lake City, UT to Cleveland, OH | 1,564 | Omaha, NE (98) | Sioux City, IA (143) |
 
-## #232: 2027-08-16
+## #229: 2027-08-12
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2327,7 +2297,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Memphis, TN to Lincoln, NE | 531 | Lee's Summit, MO (117) | Blue Springs, MO (125) |
 | 5 | Seattle, WA to Lexington, KY | 2,008 | Sioux Falls, SD (84) | Sioux City, IA (88) |
 
-## #233: 2027-08-17
+## #230: 2027-08-13
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2337,7 +2307,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Tampa, FL to Columbus, OH | 831 | Athens, GA (126) | Greenville, SC (136) |
 | 5 | Toledo, OH to Colorado Springs, CO | 1,135 | Des Moines, IA (110) | St. Joseph, MO (122) |
 
-## #234: 2027-08-18
+## #231: 2027-08-14
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2347,7 +2317,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Austin, TX to Bakersfield, CA | 1,282 | Las Cruces, NM (119) | Alamogordo, NM (140) |
 | 5 | Boise, ID to Fresno, CA | 510 | Sparks, NV (85) | Carson City, NV (92) |
 
-## #235: 2027-08-19
+## #232: 2027-08-15
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2357,7 +2327,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Lexington, KY to Chicago, IL | 315 | Fishers, IN (143) | Noblesville, IN (148) |
 | 5 | Fayetteville, NC to Corpus Christi, TX | 1,199 | Montgomery, AL (106) | Gulfport, MS (113) |
 
-## #236: 2027-08-20
+## #233: 2027-08-16
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2367,7 +2337,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Winston-Salem, NC to Omaha, NE | 917 | Springfield, IL (115) | Bloomington, IN (126) |
 | 5 | Indianapolis, IN to Lincoln, NE | 558 | Peoria, IL (106) | Quincy, IL (145) |
 
-## #237: 2027-08-21
+## #234: 2027-08-17
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2377,7 +2347,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Cleveland, OH to Port St. Lucie, FL | 985 | Columbia, SC (135) | Gastonia, NC (138) |
 | 5 | Tucson, AZ to Stockton, CA | 707 | Enterprise, NV (92) | Apple Valley, CA (97) |
 
-## #238: 2027-08-22
+## #235: 2027-08-18
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2387,7 +2357,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Miami, FL to Baltimore, MD | 957 | Wilmington, NC (114) | Myrtle Beach, SC (138) |
 | 5 | Greensboro, NC to Louisville, KY | 361 | Lexington, KY (81) | Johnson City, TN (104) |
 
-## #239: 2027-08-23
+## #236: 2027-08-19
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2397,7 +2367,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Augusta, GA to Minneapolis, MN | 997 | Carmel, IN (111) | Champaign, IL (133) |
 | 5 | Memphis, TN to Colorado Springs, CO | 853 | Wichita, KS (110) | Enid, OK (121) |
 
-## #240: 2027-08-24
+## #237: 2027-08-20
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2407,7 +2377,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Cincinnati, OH to Worcester, MA | 700 | Pittsburgh, PA (104) | Harrisburg, PA (112) |
 | 5 | Bakersfield, CA to Cleveland, OH | 2,047 | Centennial, CO (110) | Highlands Ranch, CO (111) |
 
-## #241: 2027-08-25
+## #238: 2027-08-21
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2417,7 +2387,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Miami, FL to Los Angeles, CA | 2,335 | Georgetown, TX (137) | Temple, TX (141) |
 | 5 | Boise, ID to Omaha, NE | 1,043 | Fort Collins, CO (57) | Loveland, CO (58) |
 
-## #242: 2027-08-26
+## #239: 2027-08-22
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2427,7 +2397,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Fort Worth, TX to Oxnard, CA | 1,262 | Rio Rancho, NM (94) | Roswell, NM (103) |
 | 5 | Indianapolis, IN to Baton Rouge, LA | 704 | Clarksville, TN (94) | Jackson, TN (146) |
 
-## #243: 2027-08-27
+## #240: 2027-08-23
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2437,7 +2407,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Orlando, FL to Wichita, KS | 1,117 | Tuscaloosa, AL (125) | Tupelo, MS (138) |
 | 5 | Cincinnati, OH to Winston-Salem, NC | 314 | High Point, NC (59) | Johnson City, TN (73) |
 
-## #244: 2027-08-28
+## #241: 2027-08-24
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2447,7 +2417,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Philadelphia, PA to Spokane, WA | 2,145 | Fargo, ND (120) | Bloomington, MN (132) |
 | 5 | Kansas City, MO to Denver, CO | 557 | Topeka, KS (61) | Manhattan, KS (87) |
 
-## #245: 2027-08-29
+## #242: 2027-08-25
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2457,7 +2427,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Albuquerque, NM to Salt Lake City, UT | 485 | Provo, UT (61) | Grand Junction, CO (89) |
 | 5 | Seattle, WA to Huntsville, AL | 2,037 | Greeley, CO (73) | Rapid City, SD (122) |
 
-## #246: 2027-08-30
+## #243: 2027-08-26
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2467,7 +2437,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Nashville, TN to Wichita, KS | 592 | Springfield, MO (118) | Nixa, MO (149) |
 | 5 | Rochester, NY to Boise, ID | 1,920 | St. Paul, MN (98) | Bloomington, MN (119) |
 
-## #247: 2027-08-31
+## #244: 2027-08-27
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2477,7 +2447,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Indianapolis, IN to Little Rock, AR | 484 | Evansville, IN (95) | Jonesboro, AR (98) |
 | 5 | Louisville, KY to Wichita, KS | 631 | St. Louis, MO (101) | O'Fallon, MO (116) |
 
-## #248: 2027-09-01
+## #245: 2027-08-28
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2487,7 +2457,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Fort Wayne, IN to Tampa, FL | 923 | Athens, GA (134) | Johns Creek, GA (135) |
 | 5 | Cincinnati, OH to Fort Worth, TX | 841 | Little Rock, AR (98) | Jonesboro, AR (139) |
 
-## #249: 2027-09-02
+## #246: 2027-08-29
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2497,7 +2467,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Bakersfield, CA to Huntsville, AL | 1,827 | Amarillo, TX (114) | Liberal, KS (143) |
 | 5 | Little Rock, AR to Miami, FL | 950 | Tallahassee, FL (95) | Dothan, AL (119) |
 
-## #250: 2027-09-03
+## #247: 2027-08-30
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2507,7 +2477,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Seattle, WA to Des Moines, IA | 1,463 | Billings, MT (135) | Sheridan, WY (161) |
 | 5 | Louisville, KY to Richmond, VA | 455 | Roanoke, VA (97) | Huntington, WV (135) |
 
-## #251: 2027-09-04
+## #248: 2027-08-31
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2517,7 +2487,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Fort Worth, TX to Atlanta, GA | 750 | Jackson, MS (89) | Monroe, LA (116) |
 | 5 | Salt Lake City, UT to Sacramento, CA | 532 | Sparks, NV (79) | Carson City, NV (88) |
 
-## #252: 2027-09-05
+## #249: 2027-09-01
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2527,7 +2497,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Riverside, CA to Greensboro, NC | 2,120 | Broken Arrow, OK (113) | Edmond, OK (127) |
 | 5 | Lincoln, NE to Fresno, CA | 1,272 | Boulder, CO (103) | Broomfield, CO (105) |
 
-## #253: 2027-09-06
+## #250: 2027-09-02
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2537,7 +2507,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Modesto, CA to Port St. Lucie, FL | 2,454 | Wichita Falls, TX (140) | Southlake, TX (142) |
 | 5 | New York City, NY to Detroit, MI | 481 | Allentown, PA (72) | Erie, PA (113) |
 
-## #254: 2027-09-07
+## #251: 2027-09-03
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2547,7 +2517,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Boston, MA to Cape Coral, FL | 1,253 | Wilmington, NC (130) | Jacksonville, NC (146) |
 | 5 | Spokane, WA to San Francisco, CA | 728 | Bend, OR (84) | Redmond, OR (94) |
 
-## #255: 2027-09-08
+## #252: 2027-09-04
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2557,7 +2527,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Tallahassee, FL to Richmond, VA | 628 | Columbia, SC (137) | Sumter, SC (143) |
 | 5 | Oxnard, CA to Buffalo, NY | 2,236 | Centennial, CO (100) | Highlands Ranch, CO (101) |
 
-## #256: 2027-09-09
+## #253: 2027-09-05
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2567,7 +2537,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Richmond, VA to Detroit, MI | 443 | Pittsburgh, PA (110) | Canton, OH (120) |
 | 5 | Las Vegas, NV to Houston, TX | 1,226 | Odessa, TX (97) | Roswell, NM (156) |
 
-## #257: 2027-09-10
+## #254: 2027-09-06
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2577,7 +2547,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Columbus, OH to Bakersfield, CA | 1,982 | Pueblo, CO (115) | Parker, CO (116) |
 | 5 | Baton Rouge, LA to Cape Coral, FL | 621 | Metairie, LA (58) | Largo, FL (59) |
 
-## #258: 2027-09-11
+## #255: 2027-09-07
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2587,7 +2557,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Los Angeles, CA to Phoenix, AZ | 357 | Menifee, CA (89) | Hemet, CA (98) |
 | 5 | Boise, ID to San Diego, CA | 755 | Spring Valley, NV (66) | Whitney, NV (74) |
 
-## #259: 2027-09-12
+## #256: 2027-09-08
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2597,7 +2567,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Des Moines, IA to Stockton, CA | 1,485 | Fort Collins, CO (109) | Longmont, CO (112) |
 | 5 | Riverside, CA to Colorado Springs, CO | 776 | St. George, UT (80) | Flagstaff, AZ (99) |
 
-## #260: 2027-09-13
+## #257: 2027-09-09
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2607,7 +2577,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | San Diego, CA to Tucson, AZ | 365 | Buckeye, AZ (71) | Yuma, AZ (135) |
 | 5 | Denver, CO to Sacramento, CA | 887 | Provo, UT (110) | Orem, UT (111) |
 
-## #261: 2027-09-14
+## #258: 2027-09-10
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2617,7 +2587,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | El Paso, TX to Dallas, TX | 570 | Midland, TX (129) | West Odessa, TX (148) |
 | 5 | Cleveland, OH to Seattle, WA | 2,021 | Fargo, ND (97) | Bismarck, ND (145) |
 
-## #262: 2027-09-15
+## #259: 2027-09-11
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2627,7 +2597,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Tulsa, OK to Pittsburgh, PA | 915 | Evansville, IN (120) | Bloomington, IN (126) |
 | 5 | Raleigh, NC to Miami, FL | 697 | Charleston, SC (87) | Mount Pleasant, SC (94) |
 
-## #263: 2027-09-16
+## #260: 2027-09-12
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2637,7 +2607,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Huntsville, AL to Dallas, TX | 602 | Little Rock, AR (91) | North Little Rock, AR (104) |
 | 5 | Lincoln, NE to Atlanta, GA | 831 | Columbia, MO (96) | O'Fallon, MO (105) |
 
-## #264: 2027-09-17
+## #261: 2027-09-13
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2647,7 +2617,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Riverside, CA to Stockton, CA | 352 | Visalia, CA (129) | Tulare, CA (147) |
 | 5 | San Francisco, CA to Oxnard, CA | 307 | Salinas, CA (108) | Gilroy, CA (115) |
 
-## #265: 2027-09-18
+## #262: 2027-09-14
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2657,7 +2627,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Stockton, CA to San Antonio, TX | 1,432 | Las Cruces, NM (94) | Flagstaff, AZ (121) |
 | 5 | Augusta, GA to Pittsburgh, PA | 494 | Roanoke, VA (104) | Huntersville, NC (105) |
 
-## #266: 2027-09-19
+## #263: 2027-09-15
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2667,7 +2637,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Los Angeles, CA to Seattle, WA | 960 | Sparks, NV (125) | Carson City, NV (127) |
 | 5 | Buffalo, NY to San Diego, CA | 2,184 | Lincoln, NE (99) | St. Joseph, MO (103) |
 
-## #267: 2027-09-20
+## #264: 2027-09-16
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2677,7 +2647,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Reno, NV to Spokane, WA | 574 | Nampa, ID (66) | Pasco, WA (70) |
 | 5 | Winston-Salem, NC to Fort Worth, TX | 1,000 | Huntsville, AL (99) | Franklin, TN (101) |
 
-## #268: 2027-09-21
+## #265: 2027-09-17
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2687,7 +2657,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Fresno, CA to San Diego, CA | 316 | Burbank, CA (131) | Alhambra, CA (132) |
 | 5 | Fayetteville, NC to Worcester, MA | 627 | Hampton, VA (95) | Trenton, NJ (107) |
 
-## #269: 2027-09-22
+## #266: 2027-09-18
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2697,7 +2667,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Chicago, IL to Philadelphia, PA | 665 | Akron, OH (130) | Parma, OH (141) |
 | 5 | Bakersfield, CA to Lubbock, TX | 984 | Surprise, AZ (81) | Flagstaff, AZ (133) |
 
-## #270: 2027-09-23
+## #267: 2027-09-19
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2707,7 +2677,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Virginia Beach, VA to Orlando, FL | 654 | Wilmington, NC (108) | Mount Pleasant, SC (111) |
 | 5 | Salt Lake City, UT to Toledo, OH | 1,468 | Omaha, NE (92) | Sioux City, IA (136) |
 
-## #271: 2027-09-24
+## #268: 2027-09-20
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2717,7 +2687,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Baltimore, MD to Spokane, WA | 2,100 | Rochester, MN (112) | Bloomington, MN (134) |
 | 5 | Reno, NV to Wichita, KS | 1,217 | Centennial, CO (92) | Highlands Ranch, CO (95) |
 
-## #272: 2027-09-25
+## #269: 2027-09-21
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2727,7 +2697,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Boston, MA to Milwaukee, WI | 855 | Amherst, NY (137) | Cheektowaga, NY (146) |
 | 5 | Sacramento, CA to Austin, TX | 1,465 | Rio Rancho, NM (107) | Flagstaff, AZ (116) |
 
-## #273: 2027-09-26
+## #270: 2027-09-22
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2737,7 +2707,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Indianapolis, IN to Rochester, NY | 500 | Cleveland, OH (117) | Parma, OH (144) |
 | 5 | Salt Lake City, UT to Santa Clarita, CA | 571 | Sunrise Manor, NV (79) | Whitney, NV (90) |
 
-## #274: 2027-09-27
+## #271: 2027-09-23
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2747,7 +2717,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | St. Louis, MO to Cape Coral, FL | 961 | Montgomery, AL (121) | Hoover, AL (131) |
 | 5 | Richmond, VA to San Jose, CA | 2,414 | Topeka, KS (106) | Manhattan, KS (130) |
 
-## #275: 2027-09-28
+## #272: 2027-09-24
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2757,7 +2727,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Seattle, WA to San Francisco, CA | 679 | Eugene, OR (102) | Medford, OR (138) |
 | 5 | Spokane, WA to Memphis, TN | 1,648 | Greeley, CO (70) | Rapid City, SD (110) |
 
-## #276: 2027-09-29
+## #273: 2027-09-25
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2767,7 +2737,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Sacramento, CA to Des Moines, IA | 1,482 | Fort Collins, CO (105) | Loveland, CO (113) |
 | 5 | Corpus Christi, TX to Columbus, OH | 1,175 | Memphis, TN (98) | Jonesboro, AR (102) |
 
-## #277: 2027-09-30
+## #274: 2027-09-26
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2777,7 +2747,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Seattle, WA to Richmond, VA | 2,350 | Sioux Falls, SD (113) | Mankato, MN (125) |
 | 5 | Reno, NV to Minneapolis, MN | 1,402 | West Jordan, UT (66) | Sandy, UT (68) |
 
-## #278: 2027-10-01
+## #275: 2027-09-27
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2787,7 +2757,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Toledo, OH to Laredo, TX | 1,330 | Little Rock, AR (130) | North Little Rock, AR (151) |
 | 5 | Colorado Springs, CO to Boise, ID | 677 | Salt Lake City, UT (83) | Sandy, UT (86) |
 
-## #279: 2027-10-02
+## #276: 2027-09-28
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2797,7 +2767,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Cleveland, OH to Worcester, MA | 511 | Syracuse, NY (85) | Scranton, PA (113) |
 | 5 | Phoenix, AZ to Santa Clarita, CA | 377 | Rialto, CA (91) | Hesperia, CA (92) |
 
-## #280: 2027-10-03
+## #277: 2027-09-29
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2807,7 +2777,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Indianapolis, IN to Seattle, WA | 1,868 | Billings, MT (89) | Rapid City, SD (128) |
 | 5 | Nashville, TN to Philadelphia, PA | 684 | Roanoke, VA (88) | Harrisonburg, VA (113) |
 
-## #281: 2027-10-04
+## #278: 2027-09-30
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2817,7 +2787,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Rochester, NY to Des Moines, IA | 822 | Lansing, MI (133) | Kalamazoo, MI (142) |
 | 5 | Lubbock, TX to Riverside, CA | 892 | Tempe, AZ (94) | Avondale, AZ (95) |
 
-## #282: 2027-10-05
+## #279: 2027-10-01
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2827,7 +2797,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Buffalo, NY to Minneapolis, MN | 729 | Green Bay, WI (116) | Sheboygan, WI (122) |
 | 5 | Indianapolis, IN to Fort Worth, TX | 789 | Fayetteville, AR (97) | Fort Smith, AR (99) |
 
-## #283: 2027-10-06
+## #280: 2027-10-02
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2837,7 +2807,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | New Orleans, LA to Austin, TX | 459 | Beaumont, TX (140) | Port Arthur, TX (147) |
 | 5 | Los Angeles, CA to Baton Rouge, LA | 1,596 | Odessa, TX (110) | Roswell, NM (153) |
 
-## #284: 2027-10-07
+## #281: 2027-10-03
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2847,7 +2817,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Greensboro, NC to Columbus, GA | 388 | Athens, GA (120) | Greenville, SC (130) |
 | 5 | Tucson, AZ to Chicago, IL | 1,439 | Wichita, KS (88) | Manhattan, KS (104) |
 
-## #285: 2027-10-08
+## #282: 2027-10-04
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2857,7 +2827,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Lincoln, NE to Worcester, MA | 1,286 | Ann Arbor, MI (139) | Livonia, MI (140) |
 | 5 | Chicago, IL to Memphis, TN | 481 | Springfield, IL (86) | Champaign, IL (103) |
 
-## #286: 2027-10-09
+## #283: 2027-10-05
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2867,7 +2837,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Riverside, CA to Madison, WI | 1,630 | Centennial, CO (138) | Highlands Ranch, CO (140) |
 | 5 | Cleveland, OH to Richmond, VA | 354 | Pittsburgh, PA (99) | Harrisonburg, VA (116) |
 
-## #287: 2027-10-10
+## #284: 2027-10-06
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2877,7 +2847,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Baton Rouge, LA to Toledo, OH | 884 | Clarksville, TN (129) | Hendersonville, TN (132) |
 | 5 | Stockton, CA to Greensboro, NC | 2,274 | Pueblo, CO (100) | Castle Rock, CO (104) |
 
-## #288: 2027-10-11
+## #285: 2027-10-07
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2887,7 +2857,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Tampa, FL to Bakersfield, CA | 2,197 | Abilene, TX (135) | Weatherford, TX (145) |
 | 5 | Toledo, OH to Worcester, MA | 605 | Amherst, NY (96) | Erie, PA (105) |
 
-## #289: 2027-10-12
+## #286: 2027-10-08
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2897,7 +2867,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Augusta, GA to Washington, DC | 465 | High Point, NC (137) | Burlington, NC (150) |
 | 5 | Pittsburgh, PA to Colorado Springs, CO | 1,321 | Peoria, IL (110) | St. Joseph, MO (124) |
 
-## #290: 2027-10-13
+## #287: 2027-10-09
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2907,7 +2877,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Jacksonville, FL to El Paso, TX | 1,470 | Tyler, TX (125) | Longview, TX (128) |
 | 5 | Stockton, CA to Lubbock, TX | 1,129 | St. George, UT (110) | Flagstaff, AZ (119) |
 
-## #291: 2027-10-14
+## #288: 2027-10-10
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2917,7 +2887,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Detroit, MI to Cape Coral, FL | 1,091 | Augusta, GA (119) | Asheville, NC (133) |
 | 5 | Indianapolis, IN to Huntsville, AL | 349 | Murfreesboro, TN (96) | Franklin, TN (101) |
 
-## #292: 2027-10-15
+## #289: 2027-10-11
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2927,7 +2897,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Little Rock, AR to Columbus, OH | 624 | Evansville, IN (131) | Owensboro, KY (147) |
 | 5 | Spokane, WA to San Jose, CA | 748 | Bend, OR (74) | Redmond, OR (83) |
 
-## #293: 2027-10-16
+## #290: 2027-10-12
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2937,7 +2907,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Indianapolis, IN to Oklahoma City, OK | 688 | Springfield, MO (117) | Wentzville, MO (121) |
 | 5 | Sacramento, CA to Minneapolis, MN | 1,511 | West Valley City, UT (82) | Sandy, UT (85) |
 
-## #294: 2027-10-17
+## #291: 2027-10-13
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2947,7 +2917,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Tampa, FL to Winston-Salem, NC | 578 | Savannah, GA (132) | Hilton Head Island, SC (141) |
 | 5 | Buffalo, NY to Richmond, VA | 376 | Arlington, VA (81) | Columbia, MD (84) |
 
-## #295: 2027-10-18
+## #292: 2027-10-14
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2957,7 +2927,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Toledo, OH to Fayetteville, NC | 522 | Roanoke, VA (110) | Charleston, WV (146) |
 | 5 | Reno, NV to Sioux Falls, SD | 1,222 | West Jordan, UT (88) | Sandy, UT (91) |
 
-## #296: 2027-10-19
+## #293: 2027-10-15
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2967,7 +2937,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Lexington, KY to Houston, TX | 843 | Memphis, TN (86) | Jackson, TN (110) |
 | 5 | Wichita, KS to Portland, OR | 1,409 | Fort Collins, CO (82) | Ogden, UT (85) |
 
-## #297: 2027-10-20
+## #294: 2027-10-16
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2977,7 +2947,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Tucson, AZ to Richmond, VA | 1,922 | Fayetteville, AR (142) | Springdale, AR (144) |
 | 5 | San Francisco, CA to El Paso, TX | 994 | Spring Valley, NV (109) | Lake Havasu City, AZ (141) |
 
-## #298: 2027-10-21
+## #295: 2027-10-17
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2987,7 +2957,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Wichita, KS to New York City, NY | 1,263 | Fishers, IN (142) | Noblesville, IN (147) |
 | 5 | Lexington, KY to Phoenix, AZ | 1,573 | Broken Arrow, OK (103) | Edmond, OK (119) |
 
-## #299: 2027-10-22
+## #296: 2027-10-18
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -2997,7 +2967,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Laredo, TX to Des Moines, IA | 1,029 | Norman, OK (122) | Flower Mound, TX (124) |
 | 5 | Worcester, MA to Columbus, OH | 604 | Allentown, PA (84) | Scranton, PA (120) |
 
-## #300: 2027-10-23
+## #297: 2027-10-19
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3007,7 +2977,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Boston, MA to Jacksonville, FL | 1,017 | Suffolk, VA (142) | Hopewell, VA (143) |
 | 5 | Milwaukee, WI to Denver, CO | 912 | Omaha, NE (102) | Sioux City, IA (126) |
 
-## #301: 2027-10-24
+## #298: 2027-10-20
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3017,7 +2987,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Charlotte, NC to Dallas, TX | 929 | Huntsville, AL (99) | Madison, AL (120) |
 | 5 | Philadelphia, PA to Louisville, KY | 580 | Pittsburgh, PA (75) | Frederick, MD (84) |
 
-## #302: 2027-10-25
+## #299: 2027-10-21
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3027,7 +2997,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Phoenix, AZ to Riverside, CA | 308 | Buckeye, AZ (80) | Indio, CA (107) |
 | 5 | Greensboro, NC to San Francisco, CA | 2,337 | Pueblo, CO (108) | Castle Rock, CO (112) |
 
-## #303: 2027-10-26
+## #300: 2027-10-22
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3037,7 +3007,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | St. Louis, MO to Toledo, OH | 409 | Carmel, IN (118) | Noblesville, IN (122) |
 | 5 | Lubbock, TX to Laredo, TX | 442 | Midland, TX (77) | San Angelo, TX (116) |
 
-## #304: 2027-10-27
+## #301: 2027-10-23
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3047,7 +3017,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | New Orleans, LA to Winston-Salem, NC | 710 | South Fulton, GA (135) | Auburn, AL (138) |
 | 5 | Cape Coral, FL to Houston, TX | 846 | Metairie, LA (78) | Kenner, LA (85) |
 
-## #305: 2027-10-28
+## #302: 2027-10-24
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3057,7 +3027,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Augusta, GA to Laredo, TX | 1,120 | Lafayette, LA (130) | Hattiesburg, MS (137) |
 | 5 | Albuquerque, NM to Santa Clarita, CA | 677 | Surprise, AZ (80) | Flagstaff, AZ (135) |
 
-## #306: 2027-10-29
+## #303: 2027-10-25
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3067,7 +3037,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Santa Clarita, CA to Port St. Lucie, FL | 2,304 | Abilene, TX (136) | Burleson, TX (145) |
 | 5 | Boise, ID to Portland, OR | 345 | Gresham, OR (68) | Caldwell, ID (77) |
 
-## #307: 2027-10-30
+## #304: 2027-10-26
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3077,7 +3047,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Milwaukee, WI to Buffalo, NY | 456 | Sterling Heights, MI (121) | Clinton Township, MI (125) |
 | 5 | Baton Rouge, LA to Dallas, TX | 368 | Tyler, TX (106) | Longview, TX (109) |
 
-## #308: 2027-10-31
+## #305: 2027-10-27
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3087,7 +3057,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Omaha, NE to Chicago, IL | 431 | Cedar Rapids, IA (127) | Iowa City, IA (148) |
 | 5 | Cincinnati, OH to Oklahoma City, OK | 757 | Springfield, MO (103) | Florissant, MO (105) |
 
-## #309: 2027-11-01
+## #306: 2027-10-28
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3097,7 +3067,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Lexington, KY to Wichita, KS | 701 | St. Louis, MO (106) | O'Fallon, MO (115) |
 | 5 | Tucson, AZ to Modesto, CA | 682 | Victorville, CA (89) | Apple Valley, CA (99) |
 
-## #310: 2027-11-02
+## #307: 2027-10-29
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3107,7 +3077,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Raleigh, NC to Lexington, KY | 357 | Winston-Salem, NC (92) | Johnson City, TN (95) |
 | 5 | Virginia Beach, VA to Fort Wayne, IN | 573 | Roanoke, VA (69) | Lynchburg, VA (84) |
 
-## #311: 2027-11-03
+## #308: 2027-10-30
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3117,7 +3087,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Fayetteville, NC to Milwaukee, WI | 733 | Dayton, OH (124) | Springfield, OH (141) |
 | 5 | Atlanta, GA to Tulsa, OK | 677 | Memphis, TN (108) | Jonesboro, AR (123) |
 
-## #312: 2027-11-04
+## #309: 2027-10-31
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3127,7 +3097,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Tallahassee, FL to Oklahoma City, OK | 841 | Jackson, MS (117) | Pine Bluff, AR (127) |
 | 5 | Washington, DC to Miami, FL | 925 | Wilmington, NC (107) | Mount Pleasant, SC (109) |
 
-## #313: 2027-11-05
+## #310: 2027-11-01
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3137,7 +3107,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Portland, OR to Toledo, OH | 1,956 | Billings, MT (85) | Bismarck, ND (104) |
 | 5 | Indianapolis, IN to Winston-Salem, NC | 410 | Lexington, KY (87) | Hamilton, OH (92) |
 
-## #314: 2027-11-06
+## #311: 2027-11-02
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3147,7 +3117,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Fayetteville, NC to Minneapolis, MN | 1,022 | Fishers, IN (135) | Noblesville, IN (143) |
 | 5 | Augusta, GA to Columbus, OH | 452 | Knoxville, TN (64) | Asheville, NC (119) |
 
-## #315: 2027-11-07
+## #312: 2027-11-03
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3157,7 +3127,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Virginia Beach, VA to Buffalo, NY | 444 | Alexandria, VA (112) | Columbia, MD (130) |
 | 5 | Bakersfield, CA to Minneapolis, MN | 1,504 | Fort Collins, CO (108) | Loveland, CO (116) |
 
-## #316: 2027-11-08
+## #313: 2027-11-04
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3167,7 +3137,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Madison, WI to Detroit, MI | 327 | Grand Rapids, MI (120) | Kalamazoo, MI (126) |
 | 5 | Worcester, MA to Memphis, TN | 1,097 | Pittsburgh, PA (94) | Huntington, WV (146) |
 
-## #317: 2027-11-09
+## #314: 2027-11-05
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3177,7 +3147,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Denver, CO to Oklahoma City, OK | 504 | Pueblo, CO (55) | Castle Rock, CO (57) |
 | 5 | Houston, TX to San Jose, CA | 1,609 | Rio Rancho, NM (108) | Roswell, NM (112) |
 
-## #318: 2027-11-10
+## #315: 2027-11-06
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3187,7 +3157,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Fresno, CA to Omaha, NE | 1,313 | Boulder, CO (110) | Broomfield, CO (112) |
 | 5 | Kansas City, MO to San Francisco, CA | 1,504 | Arvada, CO (102) | Highlands Ranch, CO (105) |
 
-## #319: 2027-11-11
+## #316: 2027-11-07
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3197,7 +3167,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Portland, OR to Las Vegas, NV | 756 | Sparks, NV (78) | Fernley, NV (113) |
 | 5 | Colorado Springs, CO to Kansas City, MO | 550 | Topeka, KS (62) | Manhattan, KS (88) |
 
-## #320: 2027-11-12
+## #317: 2027-11-08
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3207,7 +3177,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Chicago, IL to Modesto, CA | 1,784 | Greeley, CO (136) | Loveland, CO (142) |
 | 5 | Orlando, FL to Detroit, MI | 958 | Columbia, SC (102) | Asheville, NC (140) |
 
-## #321: 2027-11-13
+## #318: 2027-11-09
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3217,7 +3187,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Oxnard, CA to Port St. Lucie, FL | 2,340 | Abilene, TX (138) | Burleson, TX (140) |
 | 5 | Corpus Christi, TX to Tampa, FL | 912 | Metairie, LA (65) | Kenner, LA (71) |
 
-## #322: 2027-11-14
+## #319: 2027-11-10
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3227,7 +3197,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Toledo, OH to Memphis, TN | 571 | Evansville, IN (132) | Bloomington, IN (135) |
 | 5 | Phoenix, AZ to Salt Lake City, UT | 505 | St. George, UT (75) | Flagstaff, AZ (96) |
 
-## #323: 2027-11-15
+## #320: 2027-11-11
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3237,7 +3207,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Lubbock, TX to Raleigh, NC | 1,325 | Little Rock, AR (113) | Jonesboro, AR (135) |
 | 5 | Lincoln, NE to Columbus, GA | 865 | Columbia, MO (83) | Jonesboro, AR (120) |
 
-## #324: 2027-11-16
+## #321: 2027-11-12
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3247,7 +3217,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Fayetteville, NC to Huntsville, AL | 437 | Concord, NC (88) | Asheville, NC (114) |
 | 5 | Toledo, OH to Fort Worth, TX | 975 | St. Louis, MO (102) | O'Fallon, MO (106) |
 
-## #325: 2027-11-17
+## #322: 2027-11-13
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3257,7 +3227,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Lexington, KY to Tallahassee, FL | 522 | Sandy Springs, GA (141) | Roswell, GA (144) |
 | 5 | Las Vegas, NV to Memphis, TN | 1,406 | Amarillo, TX (105) | Liberal, KS (144) |
 
-## #326: 2027-11-18
+## #323: 2027-11-14
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3267,7 +3237,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Oxnard, CA to Reno, NV | 370 | Clovis, CA (136) | Tulare, CA (138) |
 | 5 | Laredo, TX to Fresno, CA | 1,343 | Las Cruces, NM (108) | Queen Creek, AZ (115) |
 
-## #327: 2027-11-19
+## #324: 2027-11-15
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3277,7 +3247,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Lubbock, TX to Lexington, KY | 1,019 | Fayetteville, AR (139) | Springdale, AR (140) |
 | 5 | Boise, ID to Santa Clarita, CA | 649 | Visalia, CA (60) | Tulare, CA (63) |
 
-## #328: 2027-11-20
+## #325: 2027-11-16
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3287,7 +3257,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Baltimore, MD to Port St. Lucie, FL | 856 | Wilmington, NC (126) | Myrtle Beach, SC (154) |
 | 5 | Chicago, IL to Seattle, WA | 1,733 | Billings, MT (95) | Bismarck, ND (103) |
 
-## #329: 2027-11-21
+## #326: 2027-11-17
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3297,7 +3267,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Atlanta, GA to Pittsburgh, PA | 522 | Knoxville, TN (83) | Asheville, NC (102) |
 | 5 | Albuquerque, NM to Louisville, KY | 1,176 | Broken Arrow, OK (106) | Bentonville, AR (108) |
 
-## #330: 2027-11-22
+## #327: 2027-11-18
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3307,7 +3277,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Milwaukee, WI to Worcester, MA | 819 | Amherst, NY (133) | Cheektowaga, NY (142) |
 | 5 | Madison, WI to Reno, NV | 1,589 | Fort Collins, CO (88) | Loveland, CO (91) |
 
-## #331: 2027-11-23
+## #328: 2027-11-19
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3317,7 +3287,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Tucson, AZ to Huntsville, AL | 1,410 | Wichita Falls, TX (141) | Ardmore, OK (153) |
 | 5 | Philadelphia, PA to Detroit, MI | 442 | Pittsburgh, PA (75) | Erie, PA (104) |
 
-## #332: 2027-11-24
+## #329: 2027-11-20
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3327,7 +3297,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | San Francisco, CA to Winston-Salem, NC | 2,312 | Pueblo, CO (110) | Castle Rock, CO (115) |
 | 5 | St. Louis, MO to Huntsville, AL | 335 | Clarksville, TN (100) | Columbia, TN (104) |
 
-## #333: 2027-11-25
+## #330: 2027-11-21
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3337,7 +3307,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Sioux Falls, SD to Bakersfield, CA | 1,311 | Boulder, CO (95) | Longmont, CO (96) |
 | 5 | San Francisco, CA to Tucson, AZ | 754 | Victorville, CA (107) | Hesperia, CA (108) |
 
-## #334: 2027-11-26
+## #331: 2027-11-22
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3347,7 +3317,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Rochester, NY to St. Louis, MO | 727 | Toledo, OH (115) | Muncie, IN (125) |
 | 5 | Los Angeles, CA to San Francisco, CA | 347 | Salinas, CA (95) | Tulare, CA (102) |
 
-## #335: 2027-11-27
+## #332: 2027-11-23
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3357,7 +3327,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Orlando, FL to Worcester, MA | 1,089 | Suffolk, VA (127) | Greenville, NC (142) |
 | 5 | Las Vegas, NV to Seattle, WA | 871 | Bend, OR (73) | Redmond, OR (85) |
 
-## #336: 2027-11-28
+## #333: 2027-11-24
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3367,7 +3337,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Laredo, TX to Seattle, WA | 1,855 | Provo, UT (109) | Orem, UT (111) |
 | 5 | Boise, ID to Denver, CO | 637 | Salt Lake City, UT (68) | Sandy, UT (70) |
 
-## #337: 2027-11-29
+## #334: 2027-11-25
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3377,7 +3347,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | New Orleans, LA to Tampa, FL | 481 | Clearwater, FL (57) | Largo, FL (59) |
 | 5 | Little Rock, AR to Louisville, KY | 436 | Evansville, IN (83) | Jonesboro, AR (108) |
 
-## #338: 2027-11-30
+## #335: 2027-11-26
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3387,7 +3357,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Colorado Springs, CO to Augusta, GA | 1,323 | Springfield, MO (128) | Rogers, AR (134) |
 | 5 | Huntsville, AL to Lubbock, TX | 876 | Little Rock, AR (105) | Fort Smith, AR (111) |
 
-## #339: 2027-12-01
+## #336: 2027-11-27
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3397,7 +3367,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Tallahassee, FL to Indianapolis, IN | 653 | Chattanooga, TN (131) | Cleveland, TN (153) |
 | 5 | Omaha, NE to St. Louis, MO | 354 | Columbia, MO (94) | Quincy, IL (106) |
 
-## #340: 2027-12-02
+## #337: 2027-11-28
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3407,7 +3377,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Columbus, GA to Oxnard, CA | 1,968 | Amarillo, TX (122) | Clovis, NM (154) |
 | 5 | Baton Rouge, LA to Jacksonville, FL | 568 | Mobile, AL (105) | Dothan, AL (109) |
 
-## #341: 2027-12-03
+## #338: 2027-11-29
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3417,7 +3387,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | San Diego, CA to Laredo, TX | 1,113 | Tucson, AZ (64) | Casas Adobes, AZ (83) |
 | 5 | Albuquerque, NM to Madison, WI | 1,074 | Lincoln, NE (94) | Bellevue, NE (101) |
 
-## #342: 2027-12-04
+## #339: 2027-11-30
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3427,7 +3397,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Buffalo, NY to Louisville, KY | 482 | Akron, OH (118) | Parma, OH (128) |
 | 5 | Columbus, GA to Cape Coral, FL | 447 | Tallahassee, FL (103) | Spring Hill, FL (110) |
 
-## #343: 2027-12-05
+## #340: 2027-12-01
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3437,7 +3407,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Tulsa, OK to Huntsville, AL | 538 | Memphis, TN (94) | Jonesboro, AR (134) |
 | 5 | Raleigh, NC to Louisville, KY | 429 | High Point, NC (82) | Johnson City, TN (108) |
 
-## #344: 2027-12-06
+## #341: 2027-12-02
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3447,7 +3417,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Nashville, TN to Fayetteville, NC | 451 | Knoxville, TN (114) | Asheville, NC (143) |
 | 5 | Reno, NV to Augusta, GA | 2,127 | Wichita, KS (101) | Enid, OK (117) |
 
-## #345: 2027-12-07
+## #342: 2027-12-03
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3457,7 +3427,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Richmond, VA to Omaha, NE | 1,017 | Carmel, IN (140) | Noblesville, IN (143) |
 | 5 | Columbus, GA to Houston, TX | 641 | Baton Rouge, LA (105) | Hattiesburg, MS (146) |
 
-## #346: 2027-12-08
+## #343: 2027-12-04
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3467,7 +3437,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Oklahoma City, OK to Worcester, MA | 1,454 | Fishers, IN (134) | Bloomington, IN (139) |
 | 5 | Denver, CO to Wichita, KS | 436 | Centennial, CO (57) | Castle Rock, CO (60) |
 
-## #347: 2027-12-09
+## #344: 2027-12-05
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3477,7 +3447,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Houston, TX to Rochester, NY | 1,347 | Clarksville, TN (131) | Bowling Green, KY (142) |
 | 5 | Albuquerque, NM to Sioux Falls, SD | 788 | Pueblo, CO (86) | Kearney, NE (95) |
 
-## #348: 2027-12-10
+## #345: 2027-12-06
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3487,7 +3457,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Virginia Beach, VA to Augusta, GA | 411 | Fayetteville, NC (127) | Apex, NC (133) |
 | 5 | Denver, CO to Salt Lake City, UT | 371 | Boulder, CO (67) | Grand Junction, CO (70) |
 
-## #349: 2027-12-11
+## #346: 2027-12-07
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3497,7 +3467,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Reno, NV to Las Vegas, NV | 345 | Sparks, NV (64) | Carson City, NV (75) |
 | 5 | Fort Worth, TX to Charlotte, NC | 959 | Huntsville, AL (95) | Jackson, TN (101) |
 
-## #350: 2027-12-12
+## #347: 2027-12-08
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3507,7 +3477,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Corpus Christi, TX to Oklahoma City, OK | 530 | Waco, TX (131) | Temple, TX (138) |
 | 5 | Virginia Beach, VA to Columbus, OH | 436 | Richmond, VA (85) | Lynchburg, VA (99) |
 
-## #351: 2027-12-13
+## #348: 2027-12-09
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3517,7 +3487,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Albuquerque, NM to Austin, TX | 615 | Midland, TX (115) | Hobbs, NM (137) |
 | 5 | Richmond, VA to Miami, FL | 830 | Charleston, SC (93) | Mount Pleasant, SC (102) |
 
-## #352: 2027-12-14
+## #349: 2027-12-10
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3527,7 +3497,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Spokane, WA to Indianapolis, IN | 1,641 | Sioux Falls, SD (91) | Bismarck, ND (92) |
 | 5 | Boise, ID to Seattle, WA | 405 | Kent, WA (61) | Federal Way, WA (62) |
 
-## #353: 2027-12-15
+## #350: 2027-12-11
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3537,7 +3507,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Washington, DC to Austin, TX | 1,316 | Murfreesboro, TN (119) | Franklin, TN (131) |
 | 5 | El Paso, TX to Las Vegas, NV | 582 | Scottsdale, AZ (85) | Queen Creek, AZ (94) |
 
-## #354: 2027-12-16
+## #351: 2027-12-12
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3547,7 +3517,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Kansas City, MO to Detroit, MI | 643 | Peoria, IL (137) | Bloomington, IL (141) |
 | 5 | San Antonio, TX to Miami, FL | 1,147 | Metairie, LA (71) | Kenner, LA (78) |
 
-## #355: 2027-12-17
+## #352: 2027-12-13
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3557,7 +3527,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Sioux Falls, SD to Sacramento, CA | 1,330 | West Jordan, UT (110) | Sandy, UT (114) |
 | 5 | Charlotte, NC to Oxnard, CA | 2,165 | Amarillo, TX (110) | Edmond, OK (121) |
 
-## #356: 2027-12-18
+## #353: 2027-12-14
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3567,7 +3537,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Greensboro, NC to Fort Wayne, IN | 453 | Dayton, OH (88) | Springfield, OH (106) |
 | 5 | Indianapolis, IN to Denver, CO | 998 | Lincoln, NE (105) | St. Joseph, MO (140) |
 
-## #357: 2027-12-19
+## #354: 2027-12-15
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3577,7 +3547,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Port St. Lucie, FL to El Paso, TX | 1,597 | Beaumont, TX (135) | Lake Charles, LA (149) |
 | 5 | Miami, FL to Wichita, KS | 1,297 | Mobile, AL (107) | Pensacola, FL (124) |
 
-## #358: 2027-12-20
+## #355: 2027-12-16
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3587,7 +3557,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Cape Coral, FL to Wichita, KS | 1,181 | Jackson, MS (122) | Hattiesburg, MS (132) |
 | 5 | Seattle, WA to Nashville, TN | 1,970 | Billings, MT (76) | Rapid City, SD (140) |
 
-## #359: 2027-12-21
+## #356: 2027-12-17
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3597,7 +3567,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | El Paso, TX to Sacramento, CA | 968 | Sunrise Manor, NV (115) | Lake Havasu City, AZ (116) |
 | 5 | Dallas, TX to Sioux Falls, SD | 744 | Wichita, KS (107) | Manhattan, KS (140) |
 
-## #360: 2027-12-22
+## #357: 2027-12-18
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3607,7 +3577,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Philadelphia, PA to Madison, WI | 766 | Dearborn, MI (127) | Canton, MI (128) |
 | 5 | Omaha, NE to Bakersfield, CA | 1,311 | Arvada, CO (107) | Highlands Ranch, CO (110) |
 
-## #361: 2027-12-23
+## #358: 2027-12-19
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3617,7 +3587,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Colorado Springs, CO to Rochester, NY | 1,443 | Cedar Rapids, IA (137) | Iowa City, IA (148) |
 | 5 | Augusta, GA to Madison, WI | 775 | Fishers, IN (109) | Bloomington, IN (128) |
 
-## #362: 2027-12-24
+## #359: 2027-12-20
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3627,7 +3597,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | San Francisco, CA to New Orleans, LA | 1,922 | Rio Rancho, NM (136) | Santa Fe, NM (137) |
 | 5 | Columbus, OH to New York City, NY | 476 | Pittsburgh, PA (103) | Harrisburg, PA (124) |
 
-## #363: 2027-12-25
+## #360: 2027-12-21
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3637,7 +3607,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | New Orleans, LA to Wichita, KS | 677 | Shreveport, LA (89) | Fort Smith, AR (110) |
 | 5 | Laredo, TX to Santa Clarita, CA | 1,222 | Tucson, AZ (89) | Casa Grande, AZ (96) |
 
-## #364: 2027-12-26
+## #361: 2027-12-22
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3647,7 +3617,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Minneapolis, MN to Oklahoma City, OK | 694 | Topeka, KS (119) | St. Joseph, MO (126) |
 | 5 | Portland, OR to Phoenix, AZ | 1,006 | Sparks, NV (69) | Whitney, NV (77) |
 
-## #365: 2027-12-27
+## #362: 2027-12-23
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3657,7 +3627,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Stockton, CA to Seattle, WA | 669 | Bend, OR (115) | Redmond, OR (121) |
 | 5 | New Orleans, LA to New York City, NY | 1,168 | Sandy Springs, GA (108) | Asheville, NC (144) |
 
-## #366: 2027-12-28
+## #363: 2027-12-24
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3667,7 +3637,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | San Francisco, CA to Portland, OR | 536 | Chico, CA (89) | Redding, CA (126) |
 | 5 | Toledo, OH to Seattle, WA | 1,929 | Fargo, ND (82) | Bismarck, ND (138) |
 
-## #367: 2027-12-29
+## #364: 2027-12-25
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3677,7 +3647,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Denver, CO to San Diego, CA | 833 | St. George, UT (72) | Flagstaff, AZ (115) |
 | 5 | Spokane, WA to Columbus, OH | 1,781 | Sioux Falls, SD (99) | Bismarck, ND (110) |
 
-## #368: 2027-12-30
+## #365: 2027-12-26
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3687,7 +3657,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Nashville, TN to Fort Worth, TX | 645 | Little Rock, AR (128) | North Little Rock, AR (148) |
 | 5 | Augusta, GA to Cleveland, OH | 555 | Concord, NC (67) | Asheville, NC (91) |
 
-## #369: 2027-12-31
+## #366: 2027-12-27
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3697,7 +3667,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Little Rock, AR to Corpus Christi, TX | 567 | Conroe, TX (122) | Spring, TX (125) |
 | 5 | Modesto, CA to Phoenix, AZ | 579 | Enterprise, NV (93) | Lake Havasu City, AZ (101) |
 
-## #370: 2028-01-01
+## #367: 2027-12-28
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3707,7 +3677,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Boston, MA to Virginia Beach, VA | 462 | Stamford, CT (89) | Toms River, NJ (123) |
 | 5 | Nashville, TN to Oxnard, CA | 1,826 | Amarillo, TX (106) | Santa Fe, NM (120) |
 
-## #371: 2028-01-02
+## #368: 2027-12-29
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3717,7 +3687,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Baton Rouge, LA to Las Vegas, NV | 1,434 | Lubbock, TX (122) | Roswell, NM (128) |
 | 5 | Fayetteville, NC to Portland, OR | 2,386 | Lincoln, NE (99) | Sioux City, IA (128) |
 
-## #372: 2028-01-03
+## #369: 2027-12-30
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3727,7 +3697,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | San Francisco, CA to Riverside, CA | 386 | Visalia, CA (106) | Tulare, CA (126) |
 | 5 | Spokane, WA to Salt Lake City, UT | 550 | Boise, ID (65) | Idaho Falls, ID (75) |
 
-## #373: 2028-01-04
+## #370: 2027-12-31
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3737,7 +3707,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Tucson, AZ to Columbus, GA | 1,511 | Richardson, TX (135) | Mansfield, TX (139) |
 | 5 | Winston-Salem, NC to St. Louis, MO | 574 | Lexington, KY (99) | Bowling Green, KY (108) |
 
-## #374: 2028-01-05
+## #371: 2028-01-01
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3747,7 +3717,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Orlando, FL to Reno, NV | 2,308 | Norman, OK (129) | Lawton, OK (133) |
 | 5 | Denver, CO to Tulsa, OK | 549 | Wichita, KS (59) | Enid, OK (80) |
 
-## #375: 2028-01-06
+## #372: 2028-01-02
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3757,7 +3727,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Colorado Springs, CO to Cleveland, OH | 1,231 | Des Moines, IA (111) | St. Joseph, MO (121) |
 | 5 | Tucson, AZ to Santa Clarita, CA | 465 | Buckeye, AZ (87) | Yuma, AZ (119) |
 
-## #376: 2028-01-07
+## #373: 2028-01-03
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3767,7 +3737,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | St. Louis, MO to Buffalo, NY | 661 | Fort Wayne, IN (119) | Noblesville, IN (123) |
 | 5 | Corpus Christi, TX to Cleveland, OH | 1,297 | Memphis, TN (108) | Jonesboro, AR (123) |
 
-## #377: 2028-01-08
+## #374: 2028-01-04
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3777,7 +3747,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Tulsa, OK to Greensboro, NC | 903 | Clarksville, TN (129) | Franklin, TN (130) |
 | 5 | San Diego, CA to Indianapolis, IN | 1,785 | Pueblo, CO (100) | Hutchinson, KS (106) |
 
-## #378: 2028-01-09
+## #375: 2028-01-05
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3787,7 +3757,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Tampa, FL to Washington, DC | 818 | North Charleston, SC (134) | Mount Pleasant, SC (136) |
 | 5 | Madison, WI to Baton Rouge, LA | 878 | St. Louis, MO (97) | O'Fallon, MO (104) |
 
-## #379: 2028-01-10
+## #376: 2028-01-06
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|
@@ -3797,7 +3767,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-28/3`. 
 | 4 | Oklahoma City, OK to Boise, ID | 1,140 | Boulder, CO (131) | Highlands Ranch, CO (133) |
 | 5 | Reno, NV to Greensboro, NC | 2,180 | Topeka, KS (110) | Manhattan, KS (134) |
 
-## #380: 2028-01-11
+## #377: 2028-01-07
 
 | Round | Route | Miles | Best city over 100,000 | A town that earns an eagle |
 |---|---|---|---|---|

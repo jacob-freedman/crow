@@ -31,12 +31,15 @@ async function getJson<T>(path: string): Promise<T> {
 const dayMs = 86_400_000;
 const firstDay = Date.parse(config.puzzles.firstDate);
 
-/** ?day=3 opens puzzle 3. Otherwise it is today's, by the player's own clock. */
+/** The testing page, /unlimited/. It opens any day and saves nothing, so it can't affect the real game. */
+const unlimited = 'unlimited' in document.documentElement.dataset;
+
+/** Today's, by the player's own clock. Only the testing page can ask for another, such as ?day=3. */
 function puzzleNumber() {
   const now = new Date();
   const today = Math.round((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - firstDay) / dayMs) + 1;
   const asked = Number(new URLSearchParams(location.search).get('day'));
-  const number = Number.isInteger(asked) && asked > 0 ? asked : today;
+  const number = unlimited && Number.isInteger(asked) && asked > 0 ? asked : today;
   return Math.min(Math.max(number, 1), config.puzzles.days);
 }
 
@@ -46,7 +49,7 @@ const date = new Date(firstDay + (number - 1) * dayMs).toISOString().slice(0, 10
 const citiesReady = getJson<CityRow[]>('data/cities.json').then((rows) => createSearch(rows.map(cityFromRow)));
 citiesReady.catch(() => {}); // Reported on the guess screen.
 let puzzle: Puzzle;
-let guesses: SavedGuess[] = loadDay(date);
+let guesses: SavedGuess[] = unlimited ? [] : loadDay(date);
 /** Where the map was left, so the next round starts from what the player was looking at. */
 let left: Left | undefined;
 
@@ -247,7 +250,7 @@ function guessScreen() {
     clock.stop();
     buzz(city ? 'press' : 'timeUp');
     guesses = [...guesses, { city, ...scoreRound(round, city) }];
-    saveDay(date, guesses);
+    if (!unlimited) saveDay(date, guesses);
     reveal(index, globe);
   };
   const place = ({ aliases: _aliases, ...city }: City): PuzzleCity => city;
@@ -575,7 +578,7 @@ function finalScreen(arriving = false) {
         }).join('')}</tbody>
       </table>
       <button type="button" id="share">Share</button>
-      ${number < config.puzzles.days ? `<a class="button" href="?day=${number + 1}">Play five more</a>` : ''}
+      ${unlimited ? `<a class="button" href="?day=${(number % config.puzzles.days) + 1}">Play five more</a>` : ''}
       <p class="status" role="status"></p>
     </main>`, `<span>#${number}</span>`);
 
@@ -660,7 +663,7 @@ function glideToTop() {
   app.animate({ transform: [`translateY(${moved}px)`, 'none'] }, { duration: 550, easing: 'cubic-bezier(0.4, 0, 0.2, 1)' });
 }
 function makeRoom() {
-  const input = document.querySelector<HTMLInputElement>('main input');
+  const input = document.querySelector<HTMLInputElement>('main input[role=combobox]');
   if (!viewport || !keyboard || !input || document.activeElement !== input) return;
   const { style } = document.documentElement;
   const top = (el: HTMLElement) => el.getBoundingClientRect().top + scrollY;
@@ -676,8 +679,49 @@ function makeRoom() {
 viewport?.addEventListener('resize', fit);
 fit();
 
+/** Asked once per tab. It keeps casual players out, but anyone who reads the page's code can find it. */
+function askForCode(): Promise<void> {
+  const KEY = 'crow-unlimited';
+  try {
+    if (sessionStorage.getItem(KEY)) return Promise.resolve();
+  } catch {
+    // Blocked storage: ask every time.
+  }
+  app.innerHTML = `
+    <header><h1>${config.gameName}</h1></header>
+    <main>
+      <form class="code">
+        <label for="code">Enter the code to play any day</label>
+        <input id="code" name="code" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false">
+        <button>Enter</button>
+        <p role="status"></p>
+      </form>
+    </main>`;
+  const input = $<HTMLInputElement>('#code');
+  if (matchMedia('(pointer: fine)').matches) input.focus();
+  return new Promise((resolve) => {
+    $('form').onsubmit = (event) => {
+      event.preventDefault();
+      if (input.value.trim().toLowerCase() !== config.unlimitedCode) {
+        $('[role=status]').textContent = "That's not the code.";
+        input.select();
+        return;
+      }
+      try {
+        sessionStorage.setItem(KEY, 'yes');
+      } catch {
+        // Asked again on the next page.
+      }
+      input.blur();
+      resolve();
+    };
+  });
+}
+
+if (unlimited) await askForCode();
 try {
-  puzzle = await getJson<Puzzle>(`puzzles/${date}.json`);
+  // The version keeps a browser from reusing a copy saved before the days were renumbered.
+  puzzle = await getJson<Puzzle>(`puzzles/${date}.json?v=5`);
   // Scores follow from the city, so rounds saved under older scoring are brought up to date.
   guesses = guesses.map(({ city }, i) => ({ city, ...scoreRound(puzzle.rounds[i]!, city) }));
   if (guesses.length < puzzle.rounds.length) startScreen();

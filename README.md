@@ -13,6 +13,8 @@ npm test           # unit tests
 npm run test:e2e   # browser tests
 ```
 
+Every day can be played at `/unlimited/`, which asks for the code in `src/config.ts` and saves nothing. Add `?day=5` to open a particular one.
+
 Every push to `main` builds the game and publishes it. Scoring, timing and other numbers are in `src/config.ts`.
 
 ## Credits
