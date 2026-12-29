@@ -1,11 +1,13 @@
-/** Every sound in the game, made on the spot: soft wooden notes, wing flutters, and a small voice for each bird. */
+/** Every sound in the game, made on the spot: low, rounded notes and soft wingbeats. Nothing bright or sharp. */
 import type { BirdId } from './birds.ts';
 
 const KEY = 'crow-sound';
-const VOLUME = 0.7;
-/** One bright, open scale, so any sounds that overlap still agree. */
-const C4 = 261.63;
-const note = (steps: number) => C4 * 2 ** (steps / 12);
+const VOLUME = 0.6;
+/** Anything above this many hertz is softened, in every sound. */
+const CEILING = 700;
+/** One open chord, low but still within what a phone's speaker can play, so any sounds that overlap agree. */
+const F3 = 174.61;
+const note = (steps: number) => F3 * 2 ** (steps / 12);
 const SCALE = [0, 4, 7, 12, 16].map(note);
 
 interface Out {
@@ -23,11 +25,9 @@ interface Tone {
   slide?: number;
   /** Seconds to reach full volume. */
   attack?: number;
-  /** Wobble in pitch: how many times a second, and by how many hertz. */
-  wobble?: [rate: number, depth: number];
 }
 
-function tone({ ctx, to }: Out, pitch: number, { at = 0, length, gain, type = 'sine', slide, attack = 0.006, wobble }: Tone) {
+function tone({ ctx, to }: Out, pitch: number, { at = 0, length, gain, type = 'sine', slide, attack = 0.02 }: Tone) {
   const start = ctx.currentTime + at;
   const osc = ctx.createOscillator();
   const level = ctx.createGain();
@@ -38,23 +38,14 @@ function tone({ ctx, to }: Out, pitch: number, { at = 0, length, gain, type = 's
   level.gain.linearRampToValueAtTime(gain, start + attack);
   level.gain.exponentialRampToValueAtTime(0.0001, start + length);
   osc.connect(level).connect(to);
-  if (wobble) {
-    const lfo = ctx.createOscillator();
-    const depth = ctx.createGain();
-    lfo.frequency.value = wobble[0];
-    depth.gain.value = wobble[1];
-    lfo.connect(depth).connect(osc.frequency);
-    lfo.start(start);
-    lfo.stop(start + length);
-  }
   osc.start(start);
   osc.stop(start + length + 0.02);
 }
 
-/** A note on a wooden bar, like a marimba: a round body and a quick bright tap. */
-function wood(out: Out, pitch: number, at = 0, gain = 0.3, length = 0.5) {
+/** A round, muffled note, like a felt mallet. The faint octave above helps small speakers carry it. */
+function soft(out: Out, pitch: number, at = 0, gain = 0.3, length = 0.6) {
   tone(out, pitch, { at, length, gain });
-  tone(out, pitch * 4, { at, length: length * 0.18, gain: gain * 0.28 });
+  tone(out, pitch * 2, { at, length: length * 0.5, gain: gain * 0.18 });
 }
 
 /** A short breath of filtered noise. */
@@ -66,9 +57,8 @@ function puff({ ctx, to }: Out, at: number, length: number, gain: number, pitch:
   const source = ctx.createBufferSource();
   source.buffer = buffer;
   const filter = ctx.createBiquadFilter();
-  filter.type = 'bandpass';
+  filter.type = 'lowpass';
   filter.frequency.value = pitch;
-  filter.Q.value = 0.9;
   const level = ctx.createGain();
   level.gain.setValueAtTime(0, start);
   level.gain.linearRampToValueAtTime(gain, start + length * 0.35);
@@ -77,83 +67,84 @@ function puff({ ctx, to }: Out, at: number, length: number, gain: number, pitch:
   source.start(start);
 }
 
-/** Wingbeats, a little quieter toward the end. */
-function wings(out: Out, seconds: number, gain: number, rate = 9) {
+/** Wingbeats: slow, airy, and fading as they go. */
+function wings(out: Out, seconds: number, gain: number, rate = 7) {
   const beats = Math.floor(seconds * rate);
-  for (let i = 0; i < beats; i++) puff(out, i / rate, 0.75 / rate, gain * (1 - (0.5 * i) / beats), 620 + (i % 2) * 160);
+  for (let i = 0; i < beats; i++) puff(out, i / rate, 0.85 / rate, gain * (1 - (0.6 * i) / beats), 300 + (i % 2) * 60);
 }
 
 /** Better birds get more notes, climbing higher. The pigeon's sink instead. */
 const songs: Record<BirdId, (out: Out) => void> = {
   pigeon(out) {
-    tone(out, 349, { length: 0.34, gain: 0.2, slide: 294, attack: 0.05, wobble: [22, 9] });
-    tone(out, 311, { at: 0.36, length: 0.6, gain: 0.2, slide: 220, attack: 0.05, wobble: [22, 9] });
+    soft(out, note(0), 0, 0.24, 0.5);
+    soft(out, note(-3), 0.26, 0.24, 0.9);
   },
-  turkey(out) {
-    for (let i = 0; i < 7; i++) tone(out, 520 - i * 26, { at: i * 0.062, length: 0.075, gain: 0.13, type: 'triangle', slide: 380 - i * 18 });
-    wood(out, SCALE[0]!, 0.5, 0.26);
-  },
+  turkey: (out) => soft(out, SCALE[0]!, 0, 0.28, 0.9),
   cardinal(out) {
-    for (const at of [0, 0.2]) tone(out, 2500, { at, length: 0.17, gain: 0.07, slide: 1500, attack: 0.02 });
-    wood(out, SCALE[0]!, 0.38);
-    wood(out, SCALE[2]!, 0.5);
+    soft(out, SCALE[0]!, 0, 0.26);
+    soft(out, SCALE[1]!, 0.16, 0.26, 0.9);
   },
   bluejay(out) {
-    for (const at of [0, 0.13, 0.26]) tone(out, 1700, { at, length: 0.11, gain: 0.07, slide: 2300, attack: 0.02 });
-    [0, 1, 2].forEach((n, i) => wood(out, SCALE[n]!, 0.38 + i * 0.1));
-    wood(out, SCALE[3]!, 0.68, 0.32, 0.7);
+    [0, 1, 2].forEach((n, i) => soft(out, SCALE[n]!, i * 0.15, 0.25, i === 2 ? 1.1 : 0.6));
   },
   eagle(out) {
-    SCALE.forEach((pitch, i) => wood(out, pitch, i * 0.09));
-    [2, 3, 4].forEach((n) => wood(out, SCALE[n]!, 0.55, 0.2, 1.3));
-    [24, 28, 31, 36].forEach((n, i) => tone(out, note(n), { at: 0.6 + i * 0.07, length: 0.7, gain: 0.05 }));
+    [0, 1, 2, 3].forEach((n, i) => soft(out, SCALE[n]!, i * 0.14, 0.24, 0.8));
+    [0, 2, 3].forEach((n) => soft(out, SCALE[n]!, 0.62, 0.14, 1.7));
   },
 };
 
 export const sounds = {
   /** Go, Start and the like. */
-  press: (out: Out) => wood(out, SCALE[2]!, 0, 0.2, 0.25),
-  choose: (out: Out) => wood(out, SCALE[3]!, 0, 0.13, 0.16),
+  press: (out: Out) => soft(out, SCALE[0]!, 0, 0.16, 0.22),
+  choose: (out: Out) => soft(out, SCALE[2]!, 0, 0.1, 0.18),
   /** Each crow touching down on its city. */
-  crow0: (out: Out) => wood(out, SCALE[0]!, 0, 0.22, 0.35),
-  crow1: (out: Out) => wood(out, SCALE[2]!, 0, 0.22, 0.35),
+  crow0: (out: Out) => soft(out, SCALE[0]!, 0, 0.15, 0.4),
+  crow1: (out: Out) => soft(out, SCALE[2]!, 0, 0.13, 0.4),
   /** The crows on their way to the middle. */
-  flight: (out: Out) => wings(out, 1.3, 0.5),
+  flight: (out: Out) => wings(out, 1.3, 0.3),
   /** The flag going into the ground. */
-  flag(out: Out) {
-    tone(out, 170, { length: 0.16, gain: 0.34, slide: 85 });
-    puff(out, 0, 0.05, 0.14, 1800);
-  },
-  /** The dashes being laid. It rises evenly whatever the result, so it gives nothing away. */
+  flag: (out: Out) => tone(out, 150, { length: 0.22, gain: 0.3, slide: 90 }),
+  /** The dashes being laid: a slow, quiet pulse. It never changes, so it gives nothing away. */
   trace(out: Out) {
-    for (let i = 0; i < 11; i++) tone(out, 620 + i * 34, { at: i * 0.12, length: 0.07, gain: 0.13 });
+    for (let i = 0; i < 6; i++) soft(out, SCALE[0]!, i * 0.22, 0.07, 0.16);
   },
-  rare(out: Out) {
-    [24, 28, 31, 36, 40].forEach((n, i) => tone(out, note(n), { at: 0.9 + i * 0.08, length: 0.6, gain: 0.07 }));
-  },
+  /** A warm low chord under the bird's own notes. */
+  rare: (out: Out) => [-5, 4, 7].forEach((n, i) => soft(out, note(n), 0.75 + i * 0.12, 0.14, 1.6)),
   /** The bird leaving the map for its square, and settling there. */
-  home: (out: Out) => wings(out, 0.8, 0.42, 11),
-  perch: (out: Out) => wood(out, SCALE[1]!, 0, 0.2, 0.22),
+  home: (out: Out) => wings(out, 0.8, 0.24, 8),
+  perch: (out: Out) => soft(out, SCALE[0]!, 0, 0.14, 0.25),
   /** Each of the last few seconds. */
-  tick: (out: Out) => wood(out, 880, 0, 0.09, 0.09),
+  tick: (out: Out) => soft(out, note(-5), 0, 0.17, 0.13),
   timeUp(out: Out) {
-    wood(out, note(3), 0, 0.28, 0.5);
-    wood(out, note(-4), 0.2, 0.28, 0.8);
+    soft(out, note(0), 0, 0.24, 0.5);
+    soft(out, note(-5), 0.24, 0.26, 1);
   },
   /** The results bar passing each bird. */
-  pass0: (out: Out) => wood(out, SCALE[0]!, 0, 0.24, 0.35),
-  pass1: (out: Out) => wood(out, SCALE[1]!, 0, 0.24, 0.35),
-  pass2: (out: Out) => wood(out, SCALE[2]!, 0, 0.24, 0.35),
-  pass3: (out: Out) => wood(out, SCALE[3]!, 0, 0.24, 0.35),
-  pass4: (out: Out) => wood(out, SCALE[4]!, 0, 0.24, 0.35),
+  pass0: (out: Out) => soft(out, SCALE[0]!, 0, 0.18, 0.4),
+  pass1: (out: Out) => soft(out, SCALE[1]!, 0, 0.18, 0.4),
+  pass2: (out: Out) => soft(out, SCALE[2]!, 0, 0.17, 0.4),
+  pass3: (out: Out) => soft(out, SCALE[3]!, 0, 0.15, 0.4),
+  pass4: (out: Out) => soft(out, SCALE[4]!, 0, 0.13, 0.4),
   copied(out: Out) {
-    wood(out, SCALE[2]!, 0, 0.2, 0.25);
-    wood(out, SCALE[3]!, 0.09, 0.2, 0.35);
+    soft(out, SCALE[0]!, 0, 0.16, 0.3);
+    soft(out, SCALE[2]!, 0.12, 0.15, 0.45);
   },
   ...songs,
 } satisfies Record<string, (out: Out) => void>;
 
 export type Sound = keyof typeof sounds;
+
+/** The volume control that every sound passes through, followed by the softening filter. */
+export function mix(ctx: BaseAudioContext): GainNode {
+  const volume = ctx.createGain();
+  const soften = ctx.createBiquadFilter();
+  volume.gain.value = VOLUME;
+  soften.type = 'lowpass';
+  soften.frequency.value = CEILING;
+  soften.Q.value = 0.5;
+  volume.connect(soften).connect(ctx.destination);
+  return volume;
+}
 
 let on = true;
 try {
@@ -176,9 +167,7 @@ function wake() {
     const session = (navigator as { audioSession?: { type: string } }).audioSession;
     if (session) session.type = 'ambient';
     ctx = new AudioContext();
-    master = ctx.createGain();
-    master.gain.value = VOLUME;
-    master.connect(ctx.createDynamicsCompressor()).connect(ctx.destination);
+    master = mix(ctx);
   }
   wokenAt = performance.now();
   void ctx.resume().catch(() => {});
