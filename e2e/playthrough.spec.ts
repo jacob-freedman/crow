@@ -491,40 +491,44 @@ test('the map can be dragged and zoomed while typing, and a guess still plays fr
   await expect(page.locator('h2').last()).toHaveText('Springfield, MO');
 });
 
-test('only wings make a sound, and the sound button silences them and is remembered', async ({ page }) => {
+test('only wings and footsteps make a sound, and the sound button silences them and is remembered', async ({ page }) => {
   // Count the notes and breaths the game starts.
   await page.addInitScript(() => {
     const seen = window as unknown as { notes: number };
     seen.notes = 0;
-    const start = AudioScheduledSourceNode.prototype.start;
-    AudioScheduledSourceNode.prototype.start = function (...args) {
-      seen.notes++;
-      return start.apply(this, args);
-    };
-    for (const type of [OscillatorNode, AudioBufferSourceNode]) {
-      const own = type.prototype.start as (...args: number[]) => void;
-      if (own !== start) type.prototype.start = function (...args: number[]) { seen.notes++; return own.apply(this, args); };
+    // Each kind may have its own start or share its parent's, so hook only where one is actually defined.
+    for (const type of [AudioScheduledSourceNode, OscillatorNode, AudioBufferSourceNode]) {
+      if (!Object.hasOwn(type.prototype, 'start')) continue;
+      const start = type.prototype.start as (...args: number[]) => void;
+      type.prototype.start = function (...args: number[]) {
+        seen.notes++;
+        return start.apply(this, args);
+      };
     }
   });
   const notes = () => page.evaluate(() => (window as unknown as { notes: number }).notes);
   await page.reload();
   expect(await notes()).toBe(0);
   await begin(page);
-  await page.waitForTimeout(2400);
-  // Only wings make a sound: nothing for buttons or for the crows touching down.
-  expect(await notes()).toBe(0);
-  await guess(page, rounds[0]!.best);
+  // Wings as the crows fly in, then nothing more as they touch down.
   await expect.poll(notes, { timeout: 3000 }).toBeGreaterThan(3);
-  const flown = await notes();
-  await page.waitForTimeout(400);
-  await page.locator('canvas').click();
-  await expect(page.locator('.flying')).toHaveCount(0);
+  const arrived = await notes();
+  await page.waitForTimeout(2200);
+  expect(await notes()).toBe(arrived);
+  // Wings again on the way to the middle, then footsteps along the path.
+  await guess(page, rounds[0]!.best);
+  await expect.poll(notes, { timeout: 3000 }).toBeGreaterThan(arrived);
+  const flew = await notes();
+  await expect.poll(notes, { timeout: 5000 }).toBe(flew + 8);
+  await expect(page.locator('.flying')).toHaveCount(0, { timeout: 5000 });
   await page.waitForTimeout(300);
-  expect(await notes(), 'the landed bird is silent').toBe(flown);
+  const flown = await notes();
+  expect(flown, 'the landed bird is silent').toBe(flew + 8);
   await page.locator('#next').click();
   await expect.poll(notes).toBeGreaterThan(flown);
   const button = page.getByRole('button', { name: 'Sound' });
   await expect(button).toHaveAttribute('aria-pressed', 'true');
+  await page.waitForTimeout(700);
   await button.click();
   await expect(button).toHaveAttribute('aria-pressed', 'false');
   const quiet = await notes();
@@ -568,4 +572,31 @@ test('buzzes a phone for everything else', async ({ page, isMobile }) => {
   await expect(page.locator('.flying')).toHaveCount(0, { timeout: 8000 });
   // The suggestion, Go, the flag, the path, and an eagle.
   expect((await buzzes()).slice(3)).toEqual(['6', '12', '18', '6,214,6,214,6,214,6,214,6,214,6', '14,40,16,40,20,40,45']);
+});
+
+test('taps on older iPhones neither skip the reveal nor close the keyboard', async ({ page, isMobile }) => {
+  test.skip(!isMobile);
+  // Behave like Safari: no vibration, but a switch control.
+  await page.addInitScript(() => {
+    delete (Navigator.prototype as { vibrate?: unknown }).vibrate;
+    Object.defineProperty(HTMLInputElement.prototype, 'switch', { value: false, configurable: true });
+    const seen = window as unknown as { flips: number };
+    seen.flips = 0;
+    addEventListener('click', (e) => { if ((e.target as Element).matches('head label')) seen.flips++; }, true);
+  });
+  const flips = () => page.evaluate(() => (window as unknown as { flips: number }).flips);
+  await page.reload();
+  await begin(page);
+  await expect.poll(flips, { timeout: 4000 }).toBe(2);
+  const input = page.getByRole('combobox');
+  await input.tap();
+  await input.fill('springfield mo');
+  await page.getByRole('option').first().tap();
+  await expect.poll(flips).toBe(3);
+  await expect(input).toBeFocused();
+  await go(page).tap();
+  await page.waitForTimeout(3000);
+  expect(await flips(), 'the flag').toBeGreaterThan(3);
+  await expect(page.locator('.flying')).toHaveCount(1);
+  await expect(page.locator('.flying')).toHaveCount(0, { timeout: 5000 });
 });

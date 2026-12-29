@@ -24,9 +24,40 @@ const patterns = {
 
 export type Buzz = keyof typeof patterns;
 
-/** Android only. iPhones ignore it: Safari has no way for a page to do this by itself. */
+const isTouch = () => matchMedia('(pointer: coarse)').matches;
+const hasSwitch = 'switch' in document.createElement('input');
+let pulses: number[] = [];
+
+/**
+ * Android vibrates. iPhones can't be told to, but up to iOS 26.4 they tap when a switch is flipped, even by the page
+ * itself. Later versions reportedly ignore that, and then nothing happens.
+ */
 export function buzz(name: Buzz) {
-  if (matchMedia('(pointer: coarse)').matches) navigator.vibrate?.(patterns[name]);
+  if (!isTouch()) return;
+  if ('vibrate' in navigator) {
+    navigator.vibrate(patterns[name]);
+    return;
+  }
+  // The buttons have their own switch, under the finger.
+  if (!hasSwitch || name === 'press') return;
+  for (const id of pulses) clearTimeout(id);
+  pulses = [];
+  let at = 0;
+  patterns[name].forEach((ms, i) => {
+    if (i % 2 === 0) pulses.push(window.setTimeout(flipOnce, at));
+    // A tap has a length of its own, so quick ones need more room between them.
+    at += i % 2 ? Math.max(ms, 70) : ms;
+  });
+}
+
+function flipOnce() {
+  const label = document.createElement('label');
+  label.ariaHidden = 'true';
+  label.style.display = 'none';
+  label.innerHTML = '<input type="checkbox" switch>';
+  document.head.append(label);
+  label.click();
+  label.remove();
 }
 
 /**
@@ -36,7 +67,7 @@ export function buzz(name: Buzz) {
 export function addTap(button: HTMLButtonElement) {
   const flip = document.createElement('input');
   flip.type = 'checkbox';
-  if ('vibrate' in navigator || !('switch' in flip) || !matchMedia('(pointer: coarse)').matches) return;
+  if ('vibrate' in navigator || !hasSwitch || !isTouch()) return;
   flip.setAttribute('switch', '');
   flip.className = 'tap';
   flip.tabIndex = -1;

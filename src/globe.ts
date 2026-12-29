@@ -607,6 +607,7 @@ export class Globe {
     if (this.mode === 'scene' && this.ends) {
       const { delay, flight, stagger } = view.arrival;
       const since = still.matches ? Infinity : now - this.startedAt - delay - flight;
+      this.cue('arrival', since >= -flight && !still.matches, () => playSound('arrive', true));
       this.cue('first crow', since >= 0, () => buzz('crow'));
       this.cue('second crow', since >= stagger, () => buzz('crow'));
     }
@@ -629,7 +630,10 @@ export class Globe {
       const zoomAt = crouch + fly + meet;
       this.cue('flight', t >= crouch, () => playSound('flight', true));
       this.cue('flag', t >= crouch + fly, () => buzz('flag'));
-      this.cue('trace', !!this.current!.guess.city && t >= zoomAt + zoom, () => buzz('trace'));
+      this.cue('trace', !!this.current!.guess.city && t >= zoomAt + zoom, () => {
+        playSound('steps', true);
+        buzz('trace');
+      });
       this.camera = t < zoomAt || !this.current!.guess.city
         ? mixCamera(this.startCamera, this.opening!, glide(clamp01((t + this.settle) / (crouch + this.settle))))
         : mixCamera(this.opening!, this.close!, glide(clamp01((t - zoomAt) / zoom)));

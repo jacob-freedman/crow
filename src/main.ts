@@ -334,6 +334,8 @@ function countUp(el: HTMLElement, value: number) {
 function onSkip(skip: () => void, wait: number): () => void {
   const stop = new AbortController();
   const run = (event: Event) => {
+    // Haptics on iPhones click an unseen switch, which isn't the player.
+    if (!event.isTrusted) return;
     if (event instanceof KeyboardEvent && (event.repeat || !['Enter', ' ', 'Escape'].includes(event.key))) return;
     event.preventDefault();
     stop.abort();

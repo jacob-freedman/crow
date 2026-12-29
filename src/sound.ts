@@ -1,4 +1,4 @@
-/** The game's one sound, soft wingbeats, made on the spot. Everything else is felt instead: see haptics.ts. */
+/** The game's few sounds, made on the spot: wingbeats and footsteps, playful rather than lifelike. Other moments are felt: see haptics.ts. */
 
 const KEY = 'crow-sound';
 const VOLUME = 0.6;
@@ -34,9 +34,32 @@ function wings(out: Out, seconds: number, gain: number, rate = 7) {
   for (let i = 0; i < beats; i++) puff(out, i / rate, 0.85 / rate, gain * (1 - (0.6 * i) / beats), 300 + (i % 2) * 60);
 }
 
+/** One padded, cartoonish footstep: a low, round note that dips as the foot lands. Left and right differ in pitch. */
+function step({ ctx, to }: Out, at: number, left: boolean, gain: number) {
+  const start = ctx.currentTime + at;
+  const pitch = left ? 294 : 233;
+  const osc = ctx.createOscillator();
+  const level = ctx.createGain();
+  osc.type = 'triangle';
+  osc.frequency.setValueAtTime(pitch, start);
+  osc.frequency.exponentialRampToValueAtTime(pitch * 0.6, start + 0.09);
+  level.gain.setValueAtTime(0, start);
+  level.gain.linearRampToValueAtTime(gain, start + 0.012);
+  level.gain.exponentialRampToValueAtTime(0.0001, start + 0.13);
+  osc.connect(level).connect(to);
+  osc.start(start);
+  osc.stop(start + 0.15);
+}
+
 export const sounds = {
+  /** The crows coming in to land on their cities. */
+  arrive: (out: Out) => wings(out, 1.6, 0.26),
   /** The crows on their way to the middle. */
   flight: (out: Out) => wings(out, 1.3, 0.3),
+  /** Tiptoeing along the path to the guess, for as long as it takes to draw. */
+  steps(out: Out) {
+    for (let i = 0; i < 8; i++) step(out, 0.05 + i * 0.16, i % 2 === 0, 0.2);
+  },
   /** The bird leaving the map for its square. */
   home: (out: Out) => wings(out, 0.8, 0.24, 8),
 } satisfies Record<string, (out: Out) => void>;
