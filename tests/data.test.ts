@@ -1,7 +1,7 @@
 /** Checks the generated files against the plan's rules, without using the generator's own checks. */
 import { readFileSync, readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { distanceMiles, makeRoute, scoreGuess } from '../src/scoring.ts';
+import { distanceMiles, makeRoute, scoreGuess, tooCloseTo } from '../src/scoring.ts';
 import { cityFromRow, type CityRow, type Puzzle } from '../src/types.ts';
 import { paths } from '../scripts/paths.ts';
 
@@ -58,6 +58,8 @@ describe('puzzles', () => {
       for (const r of rounds) {
         expect(distanceMiles(r.a, r.b), date).toBeGreaterThanOrEqual(300);
         expect(r.topTown.score, date).toBeGreaterThan(r.best.score);
+        expect(tooCloseTo(r, r.best), date).toBeUndefined();
+        expect(tooCloseTo(r, r.topTown), date).toBeUndefined();
       }
     }
   });

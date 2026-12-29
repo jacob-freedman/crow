@@ -28,6 +28,8 @@ export const config = {
     sureEagleMiles: 50,
     /** On an easy pair, raw scores up to this are kept as they are. Higher ones are squeezed in below nearScore. */
     keepBelow: 90,
+    /** A guess this close to either of the two cities keeps only this share of its score, so a suburb on the line is no shortcut. */
+    tooClose: { miles: 40, keeps: 0.25 },
   },
 
   /** Seconds to guess, counted from when the crows land. The bar turns red for the last warnAt seconds. */

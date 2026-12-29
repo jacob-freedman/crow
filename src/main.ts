@@ -2,7 +2,7 @@ import { birdColors, birdSvg, offCenter } from './birds.ts';
 import { config, type Level } from './config.ts';
 import { BIRD_SIZE, Globe, type Left } from './globe.ts';
 import { addTap, buzz } from './haptics.ts';
-import { bestScore, dayLevel, isRareFind, levelFor, scoreRound } from './scoring.ts';
+import { bestScore, dayLevel, isRareFind, levelFor, scoreRound, tooCloseTo } from './scoring.ts';
 import { createSearch } from './search.ts';
 import { play, setSound, soundIsOn } from './sound.ts';
 import { loadDay, saveDay, type SavedGuess } from './storage.ts';
@@ -84,7 +84,7 @@ const header = (where: string) => `
   <dialog id="help-box">
     <h2>Rules</h2>
     <p>Name a place as close to the midpoint between the two cities as possible. Rarer places earn up to 100% extra.</p>
-    <p>Try to stay on the connecting line even if it's not at the midpoint.</p>
+    <p>Try to stay on the connecting line even if it's not at the midpoint. Places within ${config.scoring.tooClose.miles} miles of either city lose ${Math.round((1 - config.scoring.tooClose.keeps) * 100)}% of their points.</p>
     <ul>${config.levels.map((l) => `<li>${bird(l)} <span>${range(l)}</span></li>`).join('')}</ul>
     <form method="dialog"><button>Got it</button></form>
   </dialog>`;
@@ -378,6 +378,8 @@ function reveal(index: number, globe: Globe) {
   const miles = (n: number) => `${Math.round(n)} mi`;
   const { city } = guess;
   const isBest = city?.id === round.best.id;
+  const crowded = city && tooCloseTo(round, city);
+  const { miles: closest, keeps } = config.scoring.tooClose;
   const main = $('main');
   const map = $('canvas');
   // Before the text box goes, while the page is still tall enough to stay where it is.
@@ -398,6 +400,7 @@ function reveal(index: number, globe: Globe) {
           </div>
         </div>
         ${city ? `<p class="facts">${isRareFind(guess) ? '' : `Population ${city.population.toLocaleString('en-US')}<br>`}${miles(guess.perp)} off the line, ${miles(guess.par)} from halfway</p>` : ''}
+        ${crowded ? `<p class="penalty">Within ${closest} miles of ${full(crowded)}, so you lose ${Math.round((1 - keeps) * 100)}% of your points.</p>` : ''}
         <p>${isBest ? 'You found the best city over 100,000 people.' : `Best city over 100,000 people: <strong>${full(round.best)}</strong> (${bestScore(round)})`}</p>
         <button type="button" id="next">${last ? 'See results' : 'Next round'}</button>
       </div>`);

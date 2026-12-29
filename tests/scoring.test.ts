@@ -1,6 +1,6 @@
 import { config } from '../src/config.ts';
 import { describe, expect, it } from 'vitest';
-import { dayLevel, distanceMiles, gradeFor, levelFor, makeRoute, midpoint, rarity, scoreGuess, scoreRound } from '../src/scoring.ts';
+import { dayLevel, distanceMiles, gradeFor, levelFor, makeRoute, midpoint, rarity, scoreGuess, scoreRound, tooCloseTo } from '../src/scoring.ts';
 
 const at = (lat: number, lon: number) => ({ lat, lon });
 const seattle = at(47.60621, -122.33207);
@@ -141,5 +141,25 @@ describe('allowing for hard pairs', () => {
     const { score } = scoreRound(round, { ...at(38.2542, -85.7594), population: 624444 });
     expect(score).toBe(94);
     expect(levelFor(score).name).toBe('Blue jay');
+  });
+});
+
+describe('guessing beside one of the two cities', () => {
+  // Along the equator, one degree is about 69 miles.
+  const round = { a: { lat: 0, lon: 0 }, b: { lat: 0, lon: 10 }, best: { score: 100 } };
+  const town = (miles: number, from = 0) => ({ lat: 0, lon: from + miles / 69.09, population: 5_000 });
+
+  it('costs three quarters of the score within 40 miles of either, even right on the line', () => {
+    for (const city of [town(10), town(40), town(-39, 10)]) {
+      const full = gradeFor(100, scoreGuess(makeRoute(round.a, round.b), city).score);
+      expect(scoreRound(round, city).score).toBe(Math.round(full / 4));
+    }
+    expect(tooCloseTo(round, town(-39, 10))).toBe(round.b);
+  });
+
+  it('costs nothing beyond that', () => {
+    const city = town(41);
+    expect(tooCloseTo(round, city)).toBeUndefined();
+    expect(scoreRound(round, city).score).toBe(gradeFor(100, scoreGuess(makeRoute(round.a, round.b), city).score));
   });
 });

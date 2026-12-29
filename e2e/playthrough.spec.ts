@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { expect, test, type Page } from '@playwright/test';
 import { birdColors, birdSvg } from '../src/birds.ts';
 import { config } from '../src/config.ts';
-import { bestScore, dayLevel, isRareFind, levelFor, scoreRound } from '../src/scoring.ts';
+import { bestScore, dayLevel, isRareFind, levelFor, scoreRound, tooCloseTo } from '../src/scoring.ts';
 import { cityFromRow, type CityRow, type Puzzle, type PuzzleCity } from '../src/types.ts';
 
 const PUZZLE = 'e2e/puzzle.json';
@@ -784,4 +784,19 @@ test('the final bird and its score are centered on each other', async ({ page })
   expect(Math.abs((bird.top + bird.bottom) / 2 - (text.top + text.bottom) / 2)).toBeLessThan(3);
   expect(text.left - bird.right).toBeGreaterThan(25);
   expect(Math.abs(bird.left - (width - text.right))).toBeLessThan(14);
+});
+
+test('says why a guess beside one of the two cities scores so little', async ({ page }, info) => {
+  const { a } = rounds[0]!;
+  const suburb = (JSON.parse(readFileSync('public/data/cities.json', 'utf8')) as CityRow[]).map(cityFromRow)
+    .find((city) => city.id !== a.id && tooCloseTo(rounds[0]!, city) === a)!;
+  await guess(page, suburb);
+  await page.waitForTimeout(250);
+  await page.locator('canvas').click();
+  await expect(page.locator('.score strong')).toHaveText(String(scoreRound(rounds[0]!, suburb).score));
+  await expect(page.locator('.penalty')).toHaveText(`Within 40 miles of ${a.name}, ${a.state}, so you lose 75% of your points.`);
+  await page.waitForTimeout(700);
+  await page.screenshot({ path: info.outputPath('penalty.png') });
+  await page.getByRole('button', { name: 'Rules' }).click();
+  await page.screenshot({ path: info.outputPath('rules.png') });
 });

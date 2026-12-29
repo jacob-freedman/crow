@@ -90,6 +90,11 @@ export function scoreGuess(route: Route, city: LatLon & { population: number }):
 
 type Round = { a: LatLon; b: LatLon; best: { score: number } };
 
+/** Which of the pair's two cities a guess is too close to, if either. Rounded as a player would see it. */
+export function tooCloseTo<T extends LatLon>({ a, b }: { a: T; b: T }, city: LatLon): T | undefined {
+  return [a, b].find((end) => Math.round(distanceMiles(end, city)) <= config.scoring.tooClose.miles);
+}
+
 /**
  * Grades a raw score against what its pair allows. Matching the best big city always earns matchScore, the lowest
  * eagle, and beating it earns more, up to the maximum for a perfect guess. Lesser guesses stay below nearScore: on a
@@ -113,6 +118,7 @@ export function scoreRound(round: Round, city: (LatLon & { population: number })
   if (!city) return { perp: 0, par: 0, score: 0 };
   const guess = scoreGuess(makeRoute(round.a, round.b), city);
   const score = gradeFor(round.best.score, guess.score);
+  if (tooCloseTo(round, city)) return { ...guess, score: Math.round(score * config.scoring.tooClose.keeps) };
   // Rounded as the player sees them, so "50 mi" always counts.
   const near = [guess.perp, guess.par].every((miles) => Math.round(miles) <= config.scoring.sureEagleMiles);
   return { ...guess, score: near ? Math.max(score, config.scoring.matchScore) : score };

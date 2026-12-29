@@ -1,10 +1,10 @@
 # Puzzle summary
 
-377 days, from 2026-12-27 to 2028-01-07, drawn from 3,412 usable pairs.
+377 days, from 2026-12-27 to 2028-01-07, drawn from 3,403 usable pairs.
 
 To replace a round you don't like: `npm run puzzles -- --replace 2026-12-27/3`. Leave off `/3` to redraw the whole day, which often has no valid alternative.
 
-- **Most frequent endpoints:** New Orleans, LA (57), Port St. Lucie, FL (54), Columbus, GA (54), Tampa, FL (53), Sioux Falls, SD (53), Madison, WI (52), Baton Rouge, LA (52), Miami, FL (52), Omaha, NE (51), Wichita, KS (51), El Paso, TX (50), Milwaukee, WI (49), Tallahassee, FL (49), Rochester, NY (49), Worcester, MA (48)
+- **Most frequent endpoints:** New Orleans, LA (56), Columbus, GA (55), Port St. Lucie, FL (54), Sioux Falls, SD (53), Madison, WI (52), Omaha, NE (52), Baton Rouge, LA (52), Tampa, FL (52), Miami, FL (52), Milwaukee, WI (50), El Paso, TX (50), Wichita, KS (50), Tallahassee, FL (49), Rochester, NY (49), Jacksonville, FL (48)
 - **Most frequent best cities:** Greeley, CO (26), Sioux Falls, SD (25), Knoxville, TN (25), Broken Arrow, OK (25), Amarillo, TX (25), Las Cruces, NM (25), Clarksville, TN (25), Tuscaloosa, AL (25), Wichita, KS (25), Centennial, CO (25), Roanoke, VA (25), Lincoln, NE (25), Wichita Falls, TX (25), Pittsburgh, PA (25), Rio Rancho, NM (25)
 
 ## #1: 2026-12-27
@@ -154,7 +154,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-27/3`. 
 | 1 | Phoenix, AZ to Cleveland, OH | 1,746 | Topeka, KS (125) | Manhattan, KS (144) |
 | 2 | Cape Coral, FL to Rochester, NY | 1,172 | High Point, NC (131) | Burlington, NC (138) |
 | 3 | Sioux Falls, SD to Laredo, TX | 1,119 | Norman, OK (123) | Lawton, OK (137) |
-| 4 | Charlotte, NC to Columbus, OH | 348 | Concord, NC (64) | Gastonia, NC (67) |
+| 4 | Columbus, GA to Baltimore, MD | 665 | Concord, NC (122) | Gastonia, NC (134) |
 | 5 | Indianapolis, IN to Buffalo, NY | 435 | Cleveland, OH (108) | Parma, OH (132) |
 
 ## #16: 2027-01-11
@@ -885,7 +885,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-27/3`. 
 | 2 | New Orleans, LA to Tucson, AZ | 1,242 | Midland, TX (120) | San Angelo, TX (143) |
 | 3 | Sacramento, CA to Madison, WI | 1,696 | Fort Collins, CO (98) | Loveland, CO (102) |
 | 4 | Portland, OR to Oxnard, CA | 804 | Sparks, NV (119) | Folsom, CA (120) |
-| 5 | Minneapolis, MN to Lincoln, NE | 336 | Omaha, NE (67) | Bloomington, MN (70) |
+| 5 | Minneapolis, MN to Lincoln, NE | 336 | Omaha, NE (67) | Sioux City, IA (96) |
 
 ## #89: 2027-03-25
 
@@ -934,7 +934,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-27/3`. 
 | 1 | Worcester, MA to Houston, TX | 1,566 | Knoxville, TN (118) | Franklin, TN (120) |
 | 2 | Toledo, OH to Lincoln, NE | 683 | Davenport, IA (141) | Moline, IL (158) |
 | 3 | New York City, NY to Tallahassee, FL | 914 | High Point, NC (131) | Apex, NC (142) |
-| 4 | Reno, NV to Boise, ID | 338 | Nampa, ID (68) | Caldwell, ID (69) |
+| 4 | Colorado Springs, CO to Salt Lake City, UT | 398 | Arvada, CO (58) | Highlands Ranch, CO (61) |
 | 5 | Charlotte, NC to Huntsville, AL | 327 | Chattanooga, TN (96) | Asheville, NC (102) |
 
 ## #94: 2027-03-30
@@ -1135,7 +1135,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-27/3`. 
 | 2 | Lexington, KY to Des Moines, IA | 545 | Springfield, IL (130) | Champaign, IL (131) |
 | 3 | Oklahoma City, OK to Cleveland, OH | 950 | St. Louis, MO (124) | O'Fallon, MO (138) |
 | 4 | Reno, NV to Tampa, FL | 2,271 | Wichita Falls, TX (125) | Lawton, OK (137) |
-| 5 | Cincinnati, OH to Washington, DC | 402 | Alexandria, VA (55) | Frederick, MD (63) |
+| 5 | Charlotte, NC to Columbus, OH | 348 | Winston-Salem, NC (60) | Johnson City, TN (86) |
 
 ## #114: 2027-04-19
 
@@ -2104,7 +2104,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-27/3`. 
 | 1 | Milwaukee, WI to Des Moines, IA | 308 | Cedar Rapids, IA (123) | Dubuque, IA (151) |
 | 2 | Philadelphia, PA to Seattle, WA | 2,373 | Fargo, ND (131) | St. Cloud, MN (132) |
 | 3 | Huntsville, AL to New Orleans, LA | 388 | Tuscaloosa, AL (116) | Hattiesburg, MS (121) |
-| 4 | Salt Lake City, UT to Reno, NV | 427 | West Valley City, UT (56) | Sandy, UT (57) |
+| 4 | Oklahoma City, OK to Austin, TX | 360 | Denton, TX (116) | Mansfield, TX (128) |
 | 5 | Los Angeles, CA to Lubbock, TX | 940 | Tempe, AZ (100) | Avondale, AZ (102) |
 
 ## #211: 2027-07-25
@@ -2405,7 +2405,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-27/3`. 
 | 2 | Baton Rouge, LA to Buffalo, NY | 1,095 | Murfreesboro, TN (123) | Franklin, TN (128) |
 | 3 | Cape Coral, FL to Los Angeles, CA | 2,214 | Abilene, TX (129) | San Angelo, TX (138) |
 | 4 | Orlando, FL to Wichita, KS | 1,117 | Tuscaloosa, AL (125) | Tupelo, MS (138) |
-| 5 | Cincinnati, OH to Winston-Salem, NC | 314 | High Point, NC (59) | Johnson City, TN (73) |
+| 5 | Salt Lake City, UT to Oxnard, CA | 604 | Spring Valley, NV (75) | Whitney, NV (85) |
 
 ## #241: 2027-08-24
 
@@ -2424,7 +2424,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-27/3`. 
 | 1 | Phoenix, AZ to Baton Rouge, LA | 1,240 | Midland, TX (130) | Hobbs, NM (144) |
 | 2 | Columbus, GA to Cincinnati, OH | 461 | Chattanooga, TN (111) | Cleveland, TN (147) |
 | 3 | Worcester, MA to Tallahassee, FL | 1,070 | Cary, NC (125) | Apex, NC (140) |
-| 4 | Albuquerque, NM to Salt Lake City, UT | 485 | Provo, UT (61) | Grand Junction, CO (89) |
+| 4 | Winston-Salem, NC to Toledo, OH | 424 | Columbus, OH (73) | Springfield, OH (77) |
 | 5 | Seattle, WA to Huntsville, AL | 2,037 | Greeley, CO (73) | Rapid City, SD (122) |
 
 ## #243: 2027-08-26
@@ -2994,7 +2994,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-27/3`. 
 | 1 | Boise, ID to Modesto, CA | 483 | Sparks, NV (111) | Fernley, NV (142) |
 | 2 | Oklahoma City, OK to Virginia Beach, VA | 1,203 | Clarksville, TN (130) | Bowling Green, KY (144) |
 | 3 | Tucson, AZ to Wichita, KS | 856 | Rio Rancho, NM (94) | Santa Fe, NM (102) |
-| 4 | Phoenix, AZ to Riverside, CA | 308 | Buckeye, AZ (80) | Indio, CA (107) |
+| 4 | Milwaukee, WI to Lubbock, TX | 997 | Lee's Summit, MO (135) | Lawrence, KS (140) |
 | 5 | Greensboro, NC to San Francisco, CA | 2,337 | Pueblo, CO (108) | Castle Rock, CO (112) |
 
 ## #300: 2027-10-22
@@ -3035,7 +3035,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-27/3`. 
 | 2 | Dallas, TX to Virginia Beach, VA | 1,212 | Murfreesboro, TN (125) | Franklin, TN (132) |
 | 3 | Bakersfield, CA to Colorado Springs, CO | 817 | St. George, UT (126) | Cedar City, UT (140) |
 | 4 | Santa Clarita, CA to Port St. Lucie, FL | 2,304 | Abilene, TX (136) | Burleson, TX (145) |
-| 5 | Boise, ID to Portland, OR | 345 | Gresham, OR (68) | Caldwell, ID (77) |
+| 5 | Toledo, OH to New York City, NY | 501 | Akron, OH (77) | Erie, PA (99) |
 
 ## #304: 2027-10-26
 
@@ -3144,7 +3144,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-27/3`. 
 | 1 | Fayetteville, NC to Wichita, KS | 1,041 | Clarksville, TN (129) | Hendersonville, TN (138) |
 | 2 | Portland, OR to Colorado Springs, CO | 1,021 | Meridian, ID (96) | Ogden, UT (114) |
 | 3 | Toledo, OH to Tulsa, OK | 768 | Springfield, IL (126) | O'Fallon, MO (140) |
-| 4 | Denver, CO to Oklahoma City, OK | 504 | Pueblo, CO (55) | Castle Rock, CO (57) |
+| 4 | Denver, CO to Oklahoma City, OK | 504 | Pueblo, CO (55) | Enid, OK (68) |
 | 5 | Houston, TX to San Jose, CA | 1,609 | Rio Rancho, NM (108) | Roswell, NM (112) |
 
 ## #315: 2027-11-06
@@ -3344,7 +3344,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-27/3`. 
 | 1 | Boise, ID to Pittsburgh, PA | 1,856 | Sioux Falls, SD (127) | Sioux City, IA (128) |
 | 2 | Reno, NV to Lubbock, TX | 1,076 | St. George, UT (95) | Farmington, NM (125) |
 | 3 | Jacksonville, FL to Austin, TX | 959 | Metairie, LA (125) | Gulfport, MS (145) |
-| 4 | New Orleans, LA to Tampa, FL | 481 | Clearwater, FL (57) | Largo, FL (59) |
+| 4 | Tucson, AZ to Las Vegas, NV | 364 | Surprise, AZ (119) | Avondale, AZ (122) |
 | 5 | Little Rock, AR to Louisville, KY | 436 | Evansville, IN (83) | Jonesboro, AR (108) |
 
 ## #335: 2027-11-26
@@ -3435,7 +3435,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-27/3`. 
 | 2 | Colorado Springs, CO to Houston, TX | 826 | Wichita Falls, TX (119) | Altus, OK (162) |
 | 3 | Toledo, OH to Philadelphia, PA | 454 | Pittsburgh, PA (101) | Youngstown, OH (130) |
 | 4 | Oklahoma City, OK to Worcester, MA | 1,454 | Fishers, IN (134) | Bloomington, IN (139) |
-| 5 | Denver, CO to Wichita, KS | 436 | Centennial, CO (57) | Castle Rock, CO (60) |
+| 5 | Los Angeles, CA to Omaha, NE | 1,313 | Centennial, CO (102) | Highlands Ranch, CO (105) |
 
 ## #344: 2027-12-05
 
@@ -3455,7 +3455,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-27/3`. 
 | 2 | Tampa, FL to Worcester, MA | 1,156 | Wilmington, NC (131) | Greenville, NC (144) |
 | 3 | Rochester, NY to Spokane, WA | 1,934 | Fargo, ND (136) | Grand Forks, ND (143) |
 | 4 | Virginia Beach, VA to Augusta, GA | 411 | Fayetteville, NC (127) | Apex, NC (133) |
-| 5 | Denver, CO to Salt Lake City, UT | 371 | Boulder, CO (67) | Grand Junction, CO (70) |
+| 5 | Detroit, MI to Jacksonville, FL | 833 | Concord, NC (85) | Asheville, NC (135) |
 
 ## #346: 2027-12-07
 
@@ -3464,7 +3464,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-27/3`. 
 | 1 | Lincoln, NE to Little Rock, AR | 482 | Olathe, KS (112) | Lawrence, KS (114) |
 | 2 | Riverside, CA to Pittsburgh, PA | 2,090 | Topeka, KS (106) | Manhattan, KS (130) |
 | 3 | Corpus Christi, TX to Baltimore, MD | 1,431 | Tuscaloosa, AL (128) | Madison, AL (143) |
-| 4 | Reno, NV to Las Vegas, NV | 345 | Sparks, NV (64) | Carson City, NV (75) |
+| 4 | Salt Lake City, UT to Stockton, CA | 538 | Sparks, NV (68) | Carson City, NV (81) |
 | 5 | Fort Worth, TX to Charlotte, NC | 959 | Huntsville, AL (95) | Jackson, TN (101) |
 
 ## #347: 2027-12-08
@@ -3495,7 +3495,7 @@ To replace a round you don't like: `npm run puzzles -- --replace 2026-12-27/3`. 
 | 2 | Madison, WI to Nashville, TN | 497 | Evansville, IN (100) | Champaign, IL (141) |
 | 3 | San Francisco, CA to Albuquerque, NM | 895 | St. George, UT (128) | Whitney, NV (140) |
 | 4 | Spokane, WA to Indianapolis, IN | 1,641 | Sioux Falls, SD (91) | Bismarck, ND (92) |
-| 5 | Boise, ID to Seattle, WA | 405 | Kent, WA (61) | Federal Way, WA (62) |
+| 5 | Riverside, CA to Phoenix, AZ | 308 | Vista, CA (59) | Yuma, AZ (76) |
 
 ## #350: 2027-12-11
 
