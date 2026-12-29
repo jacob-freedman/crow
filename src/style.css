@@ -11,7 +11,7 @@
   --lift: 0px;
   color: var(--ink);
   background: var(--paper);
-  font: 17px/1.4 ui-rounded, 'SF Pro Rounded', 'Nunito', system-ui, sans-serif;
+  font: 17px/1.4 Arial, Helvetica, sans-serif;
 }
 * { box-sizing: border-box; }
 body { margin: 0; }
@@ -113,7 +113,7 @@ button:not(:disabled):active, .button:active { transform: scale(0.96); }
 .scene {
   display: block; width: 100%; height: clamp(220px, calc(100svh - 330px), min(72vw, 420px)); cursor: pointer;
 }
-/* Once the bird has landed, the map can be dragged. */
+/* These maps can be dragged and pinched. */
 .scene.open { cursor: grab; touch-action: none; }
 .scene.open:active { cursor: grabbing; }
 .scene.steady { animation: none; }
@@ -134,6 +134,22 @@ input { appearance: none; -webkit-appearance: none; flex: 1; min-width: 0; font:
 .outcome { display: flex; align-items: center; gap: 14px; }
 /* The day's result, as wide as the map below it. */
 .total { justify-content: center; margin-top: 8px; padding: 12px 16px; border: 2px solid var(--bird); border-radius: 16px; background: var(--card); }
+/* It begins as a bar filling past the birds. */
+.total { position: relative; transition: border-color 0.5s; }
+.total.racing { border-color: var(--line); }
+.total.racing > :not(.race) { visibility: hidden; }
+.total.raced > .big-bird { animation: none; }
+.total.raced > .big-bird + div { animation: settle 0.45s 0.22s both; }
+.race { position: absolute; inset: 0; padding: 0 16px; display: grid; align-content: center; gap: 16px; text-align: center; }
+.race strong { font-size: 30px; line-height: 1; font-variant-numeric: tabular-nums; }
+.race-bar { position: relative; height: 40px; display: grid; align-items: center; }
+.race-track { height: 12px; border-radius: 9px; overflow: hidden; background: rgb(34 49 58 / 0.12); }
+.race-fill { height: 100%; border-radius: 9px; transform: translateX(-93%); background: var(--ink); transition: background-color 0.3s; will-change: transform; }
+.race .slot { position: absolute; top: 0; width: 40px; height: 40px; margin-left: -20px; transition: border-color 0.2s; }
+.race .slot svg { filter: grayscale(1); opacity: 0.35; transition: filter 0.2s, opacity 0.2s; }
+.race .slot.passed { border: 2px solid var(--bird); animation: passed 0.4s ease-out; }
+.race .slot.passed svg { filter: none; opacity: 1; }
+@keyframes passed { 40% { transform: translateY(-5px) scale(1.14); } }
 /* Holds its final width while counting up, so nothing beside it shifts. */
 #total { display: inline-block; text-align: right; font-variant-numeric: tabular-nums; }
 .big-bird { cursor: pointer; animation: land 0.6s both cubic-bezier(0.3, 1.5, 0.5, 1); }
@@ -195,7 +211,9 @@ em { display: block; font-weight: 400; font-size: 12px; }
 
 dialog { max-width: 420px; border: 0; border-radius: 16px; background: var(--card); color: inherit; }
 dialog::backdrop { background: rgb(0 0 0 / 0.4); }
-dialog p, dialog ul { margin: 10px 0; }
+/* Different margins, because letters, birds and the button leave different space around themselves. By eye, every gap is the same. */
+dialog p { margin: 10px 0 12px; }
+dialog ul { margin: 11px 0 20px; }
 dialog ul { padding: 0; list-style: none; }
 dialog li { display: flex; align-items: center; gap: 6px; margin: 6px 0; }
 dialog li .bird { width: 124px; }

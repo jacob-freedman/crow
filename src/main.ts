@@ -128,7 +128,8 @@ function guessScreen() {
     <main class="guess">
       <p class="intro">Name a city halfway between <strong>${full(round.a)}</strong> and <strong>${full(round.b)}</strong>, as the crow flies.</p>
       <div class="clock" role="timer" aria-label="Time left to guess"><span class="time"></span>${birdSvg(walker, 30)}<span class="sr" aria-live="assertive"></span></div>
-      <canvas class="scene ${left ? 'steady' : ''}" role="img" aria-label="Map marking ${full(round.a)} and ${full(round.b)}"></canvas>
+      <canvas class="scene open ${left ? 'steady' : ''}" tabindex="0" role="img"
+        aria-label="Map marking ${full(round.a)} and ${full(round.b)}. Arrow keys move it, plus and minus zoom."></canvas>
       <!-- Safari offers the player's own address wherever it reads the word "city", so the field avoids it. -->
       <form autocomplete="off">
         <input type="search" name="guess-search" role="combobox" aria-label="Your guess" aria-expanded="false" aria-controls="options"
@@ -348,15 +349,13 @@ function reveal(index: number, globe: Globe) {
         <p>${isBest ? 'You found the best city over 100,000 people.' : `Best city over 100,000 people: <strong>${full(round.best)}</strong> (${bestScore(round)})`}</p>
         <button type="button" id="next">${last ? 'See results' : 'Next round'}</button>
       </div>`);
-  map.classList.add('open');
-  map.tabIndex = 0;
   map.setAttribute('aria-label', 'Map showing the route, a flag at the halfway point, and your city if you named one. Arrow keys move it, plus and minus zoom.');
 
   const enter = new AbortController();
   $('#next').onclick = () => {
     enter.abort();
     left = globe.left;
-    if (last) return finalScreen();
+    if (last) return finalScreen(true);
     const icon = $('.big-bird').getBoundingClientRect();
     const from = globe.birdSpot ?? ([icon.left + icon.width / 2, icon.top + icon.height / 2] as const);
     guessScreen();
@@ -431,7 +430,81 @@ function flyHome([x, y]: readonly [number, number], index: number, level: Level)
   };
 }
 
-function finalScreen() {
+/** Where each bird stands along the bar, and where the bar ends. */
+const RACE = { first: 0.07, step: 0.205 };
+
+/**
+ * The day's result starts as a bar that fills to the player's score, lighting up each bird it passes. The bird it
+ * stops at then steps out and becomes the result. Nothing waits for it, and tapping the box skips to the end.
+ */
+function raceToBird(box: HTMLElement, total: number, day: Level) {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const rounds = puzzle.rounds.length;
+  const reached = config.levels.findIndex((l) => l.id === day.id);
+  // Birds are evenly spaced, so the bar runs straight from each one's lowest score to the next one's.
+  const stops = [
+    ...config.levels.map((l, i) => ({ score: l.min * rounds, at: RACE.first + i * RACE.step })),
+    { score: maxScore * rounds, at: 1 },
+  ];
+  const between = (x: number, from: 'score' | 'at', to: 'score' | 'at') => {
+    const i = Math.min(Math.max(stops.findLastIndex((stop) => stop[from] <= x), 0), stops.length - 2);
+    const [low, high] = [stops[i]!, stops[i + 1]!];
+    return low[to] + ((high[to] - low[to]) * (x - low[from])) / (high[from] - low[from]);
+  };
+  const goal = between(total, 'score', 'at');
+
+  const race = document.createElement('div');
+  race.className = 'race';
+  race.ariaHidden = 'true';
+  race.innerHTML = `<strong>0</strong>
+    <div class="race-bar"><div class="race-track"><div class="race-fill"></div></div>
+      ${config.levels.map((l, i) => `<span class="slot" style="left:${stops[i]!.at * 100}%;--bird:${birdColors[l.id]}">${birdSvg(l.id, 32)}</span>`).join('')}
+    </div>`;
+  box.append(race);
+  box.classList.add('racing');
+  const count = race.querySelector('strong')!;
+  const fill = race.querySelector<HTMLElement>('.race-fill')!;
+  const birds = [...race.querySelectorAll<HTMLElement>('.slot')];
+
+  const { delay, base, perBird, hold } = config.race;
+  const ms = base + perBird * reached;
+  const start = performance.now() + delay;
+  let skipped = false;
+  race.onclick = () => (skipped = true);
+  const tick = (now: number) => {
+    if (!race.isConnected) return;
+    const t = skipped ? 1 : Math.min(Math.max((now - start) / ms, 0), 1);
+    const eased = t < 0.5 ? 2 * t * t : 1 - 2 * (1 - t) ** 2;
+    const at = RACE.first + (goal - RACE.first) * eased;
+    fill.style.transform = `translateX(${(at - 1) * 100}%)`;
+    count.textContent = String(t === 1 ? total : Math.round(between(at, 'at', 'score')));
+    birds.forEach((bird, i) => {
+      // The day's bird goes by the rounded average, which can come a point or two before the bar gets there.
+      if (now < start || i > reached || (t < 1 && at < stops[i]!.at - 0.001) || bird.classList.contains('passed')) return;
+      bird.classList.add('passed');
+      fill.style.backgroundColor = birdColors[config.levels[i]!.id];
+    });
+    if (t < 1) requestAnimationFrame(tick);
+    else setTimeout(stepOut, skipped ? 0 : hold);
+  };
+  const stepOut = () => {
+    if (!race.isConnected) return;
+    const icon = box.querySelector<HTMLElement>('.big-bird')!;
+    const from = birds[reached]!.querySelector('svg')!.getBoundingClientRect();
+    box.classList.replace('racing', 'raced');
+    const to = icon.getBoundingClientRect();
+    icon.animate({
+      transform: [`translate(${from.left - to.left}px, ${from.top - to.top}px) scale(${from.width / to.width})`, 'none'],
+      transformOrigin: ['0 0', '0 0'],
+    }, { duration: 600, easing: 'cubic-bezier(0.3, 0, 0.2, 1)' });
+    birds[reached]!.querySelector('svg')!.style.visibility = 'hidden';
+    race.animate({ opacity: [1, 0] }, { duration: 260, fill: 'forwards' }).onfinish = () => race.remove();
+  };
+  requestAnimationFrame(tick);
+}
+
+/** arriving is true straight after the last round, and false when the page opens on a finished day. */
+function finalScreen(arriving = false) {
   const scores = guesses.map((g) => g.score);
   const total = scores.reduce((sum, s) => sum + s, 0);
   const max = maxScore * scores.length;
@@ -468,7 +541,8 @@ function finalScreen() {
   const canvas = $<HTMLCanvasElement>('canvas');
   const globe = new Globe(canvas, left);
   globe.showOverview(puzzle.rounds.map((round, i) => ({ round, guess: guesses[i]! })));
-  countUp($('#total'), total);
+  if (arriving) raceToBird($('.total'), total, day);
+  else countUp($('#total'), total);
   $('table').onclick = (event) => {
     const row = (event.target as HTMLElement).closest('tbody tr');
     const index = [...app.querySelectorAll('tbody tr')].findIndex((r) => r === row);

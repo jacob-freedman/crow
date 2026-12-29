@@ -165,6 +165,13 @@ export class Globe {
   /** The two cities marked on the soft map. */
   private ends: [PuzzleCity, PuzzleCity] | undefined;
   private hoppedAt = -Infinity;
+  /** Whether the player has moved the map since it was last placed for them. */
+  private moved = false;
+  /** Extra time to glide back from there before a reveal starts, in milliseconds. */
+  private settle = 0;
+  private pressedAt: XY = [0, 0];
+  /** Whether the current press has turned into a drag or a pinch. */
+  private dragging = false;
   /** The soft map itself, redrawn only when it moves. */
   private backdrop: { canvas: HTMLCanvasElement; key: string } | undefined;
   /** Which side of its place each name was last drawn on. */
@@ -201,6 +208,7 @@ export class Globe {
   showScene(ends: [PuzzleCity, PuzzleCity]) {
     this.mode = 'scene';
     this.ends = ends;
+    this.moved = false;
     // Glide back from wherever the last round left the map.
     this.moveTo(this.home(), 900);
     this.startedAt = performance.now();
@@ -254,7 +262,10 @@ export class Globe {
     this.feathers = [];
     this.tween = undefined;
     this.spin = [0, 0];
-    this.startedAt = performance.now();
+    this.pointers.clear();
+    this.settle = this.moved ? view.settleMs : 0;
+    this.moved = false;
+    this.startedAt = performance.now() + this.settle;
     this.startCamera = this.camera;
     this.frameCurrent();
     birdImage(levelFor(play.guess.score).id);
@@ -410,18 +421,29 @@ export class Globe {
   private listen() {
     const { canvas, pointers } = this;
     canvas.addEventListener('pointerdown', (e) => {
-      if (this.mode === 'scene' || (this.mode === 'play' && !this.landed)) return;
-      this.pullBackAt = 0;
-      this.bestAt ||= performance.now();
+      if (!this.movable) return;
+      if (!pointers.size) {
+        this.pressedAt = [e.clientX, e.clientY];
+        this.dragging = false;
+      }
       canvas.setPointerCapture(e.pointerId);
       pointers.set(e.pointerId, [e.clientX, e.clientY]);
-      this.tween = undefined;
       this.spin = [0, 0];
+      // While guessing, a tap only makes the crows hop, so the map keeps gliding until it is really dragged.
+      if (this.mode !== 'scene') this.takeOver();
+    });
+    // Pressing the map must not take the cursor out of the text box, which would close a phone's keyboard.
+    canvas.addEventListener('mousedown', (e) => {
+      if (this.mode === 'scene') e.preventDefault();
     });
     canvas.addEventListener('pointermove', (e) => {
       const before = pointers.get(e.pointerId);
       if (!before) return;
       const now: XY = [e.clientX, e.clientY];
+      // A finger is never perfectly still, so a few pixels don't count as a drag.
+      if (this.mode === 'scene' && !this.dragging && pointers.size < 2 && this.fromPress(e) < 6) return;
+      this.dragging = true;
+      this.takeOver();
       if (pointers.size === 2) {
         const other = [...pointers].find(([id]) => id !== e.pointerId)![1];
         const gap = (p: XY) => Math.hypot(p[0] - other[0], p[1] - other[1]);
@@ -436,7 +458,7 @@ export class Globe {
     canvas.addEventListener('pointerup', release);
     canvas.addEventListener('pointercancel', release);
     canvas.addEventListener('click', (e) => {
-      if (this.mode !== 'scene') return;
+      if (this.mode !== 'scene' || this.dragging) return;
       const box = canvas.getBoundingClientRect();
       this.puff([e.clientX - box.left, e.clientY - box.top], Object.values(birdColors), 10);
       this.hop();
@@ -445,6 +467,8 @@ export class Globe {
     canvas.addEventListener('wheel', (e) => {
       if (!e.ctrlKey) return;
       e.preventDefault();
+      if (!this.movable) return;
+      this.takeOver();
       this.zoom(Math.exp(-e.deltaY * 0.01));
     }, { passive: false });
     canvas.addEventListener('keydown', (e) => {
@@ -455,13 +479,29 @@ export class Globe {
         '+': () => this.zoom(1.25), '=': () => this.zoom(1.25), '-': () => this.zoom(0.8),
       };
       const move = moves[e.key];
-      if (!move || (this.mode === 'play' && !this.landed)) return;
+      if (!move || !this.movable) return;
       e.preventDefault();
-      this.tween = undefined;
-      this.pullBackAt = 0;
-      this.bestAt ||= performance.now();
+      this.takeOver();
       move();
     });
+  }
+
+  /** The map can be moved while guessing and once the bird has landed, but not on the start screen or mid-flight. */
+  private get movable() {
+    return this.mode === 'scene' ? !!this.ends : this.mode === 'overview' || this.landed;
+  }
+
+  private fromPress(e: MouseEvent) {
+    return Math.hypot(e.clientX - this.pressedAt[0], e.clientY - this.pressedAt[1]);
+  }
+
+  /** The player has the map now, so it stops moving on its own. */
+  private takeOver() {
+    this.moved = true;
+    this.tween = undefined;
+    if (this.mode !== 'play') return;
+    this.pullBackAt = 0;
+    this.bestAt ||= performance.now();
   }
 
   private turn(dx: number, dy: number) {
@@ -472,7 +512,6 @@ export class Globe {
   }
 
   private zoom(by: number) {
-    if (this.mode === 'scene') return;
     const radius = Math.min(60_000, Math.max(this.home().radius * 0.8, this.camera.radius * by));
     this.camera = { ...this.camera, radius };
     this.dirty = true;
@@ -524,7 +563,7 @@ export class Globe {
       const t = now - this.startedAt;
       const zoomAt = crouch + fly + meet;
       this.camera = t < zoomAt || !this.current!.guess.city
-        ? mixCamera(this.startCamera, this.opening!, glide(clamp01(t / crouch)))
+        ? mixCamera(this.startCamera, this.opening!, glide(clamp01((t + this.settle) / (crouch + this.settle))))
         : mixCamera(this.opening!, this.close!, glide(clamp01((t - zoomAt) / zoom)));
       if (t >= this.total()) this.finish();
     }
@@ -992,7 +1031,7 @@ export class Globe {
   /** Names places without covering birds, the flag, or each other. */
   private label(items: Label[], flag?: LatLon) {
     const { ctx } = this;
-    ctx.font = '700 14px ui-rounded, "SF Pro Rounded", system-ui, sans-serif';
+    ctx.font = '700 14px Arial, Helvetica, sans-serif';
     ctx.lineJoin = 'round';
     ctx.textAlign = 'center';
     const taken: [number, number, number, number][] = [];

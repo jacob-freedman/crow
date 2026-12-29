@@ -1,7 +1,7 @@
 /** Every tunable number in the game lives here. */
 export const config = {
   /** Provisional until domain and trademark checks are done. */
-  gameName: 'Avio',
+  gameName: 'Crow',
 
   earthRadiusMiles: 3958.8,
 
@@ -30,6 +30,9 @@ export const config = {
 
   /** Seconds to guess, counted from when the crows land. The bar turns red for the last warnAt seconds. */
   timer: { seconds: 30, warnAt: 8 },
+
+  /** The bar that fills on the results page, in milliseconds. perBird is added for every bird above the pigeon. */
+  race: { delay: 350, base: 700, perBird: 380, hold: 350 },
 
   /** A small town that also scores well gets a celebration. */
   rareFind: { maxPopulation: 10_000, minScore: 85 },
@@ -80,6 +83,8 @@ export const config = {
      * The reveal, step by step, in milliseconds. The crows crouch, fly to the middle and meet. The view zooms in and stops, the path is traced to the guess, and the bird appears. After hold,
      * the view pulls back.
      */
+    /** If the player has moved the map, how much longer it takes to glide back before the reveal. */
+    settleMs: 450,
     /** The landed bird's flight to its square. The next round doesn't wait for it. */
     flyHomeMs: 850,
     reveal: { crouch: 280, fly: 1_300, meet: 300, zoom: 1_300, trace: 1_500, hold: 1_600, pullBack: 1_300 },

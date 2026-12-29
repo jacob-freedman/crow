@@ -74,6 +74,18 @@ test('plays five rounds, keeps progress, and shows results', async ({ page }, in
   }
 
   await expect(page.locator('tbody tr')).toHaveCount(5);
+  // The result starts as a bar that lights up every bird up to the one earned, and no others.
+  const reached = ['pigeon', 'turkey', 'cardinal', 'bluejay', 'eagle'].indexOf(levelFor(Math.round(total / 5)).id);
+  await expect(page.locator('.racing .race')).toBeVisible();
+  await expect(page.locator('.total h2')).toBeHidden();
+  await expect(page.locator('.race .passed')).toHaveCount(1);
+  await page.screenshot({ path: info.outputPath('race-1.png') });
+  await expect(page.locator('.race .passed')).toHaveCount(reached);
+  await page.screenshot({ path: info.outputPath('race-2.png') });
+  await expect(page.locator('.race .passed')).toHaveCount(reached + 1);
+  await expect(page.locator('.race strong')).toHaveText(String(total));
+  await expect(page.locator('.race')).toHaveCount(0);
+  await expect(page.locator('.total h2')).toBeVisible();
   await expect(page.locator('h2').last()).toHaveText(`${total} / 1000`);
   await expect(page.locator('#app')).not.toContainText(/🩶|🤎|❤️|💙|💛/u);
   await expect(page.locator('tr.rare')).toHaveCount(1);
@@ -107,7 +119,7 @@ test('plays five rounds, keeps progress, and shows results', async ({ page }, in
   await expect(share).toHaveText('Share', { timeout: 4000 });
   // The day's score and heart, then one heart per round.
   expect(await page.evaluate(() => document.body.dataset.copied)).toBe(
-    `Avio #1\n\n${total} ${levelFor(Math.round(total / 5)).symbol}\n\n${hearts}`,
+    `Crow #1\n\n${total} ${levelFor(Math.round(total / 5)).symbol}\n\n${hearts}`,
   );
   await page.locator('.replay').nth(1).click();
   await page.reload();
@@ -120,6 +132,8 @@ test('plays the whole flight before showing the score', async ({ page }, info) =
   const shot = (name: string) => page.screenshot({ path: info.outputPath(`${name}.png`), fullPage: true });
   await page.waitForTimeout(900);
   await shot('0-guess');
+  expect(await page.locator('body').evaluate((el) => getComputedStyle(el).fontFamily)).toMatch(/^Arial/);
+  expect(await page.locator('canvas').evaluate((el: HTMLCanvasElement) => el.getContext('2d')!.font)).toMatch(/14px Arial/);
   // The five squares sit in the middle of the page.
   const squares = (await page.locator('.tracker').boundingBox())!;
   expect(Math.abs(squares.x + squares.width / 2 - page.viewportSize()!.width / 2)).toBeLessThan(1);
@@ -410,4 +424,36 @@ test('waits for the start button before showing the cities or starting the clock
   const after = (await page.locator('canvas').boundingBox())!;
   expect(Math.abs(after.y - map.y)).toBeLessThan(1);
   await expect(page.getByRole('combobox')).toBeVisible();
+});
+
+test('the map can be dragged and zoomed while typing, and a guess still plays from there', async ({ page }) => {
+  const input = page.getByRole('combobox');
+  await page.waitForTimeout(2300);
+  await input.click();
+  await input.pressSequentially('spr');
+  const colors = () => page.locator('canvas').evaluate((el: HTMLCanvasElement) => {
+    const at = (x: number, y: number) => [...el.getContext('2d')!.getImageData(el.width * x, el.height * y, 1, 1).data.slice(0, 3)];
+    return [at(0.3, 0.4), at(0.72, 0.75), at(0.5, 0.85)].flat();
+  });
+  const changed = (a: number[], b: number[]) => a.reduce((sum, v, i) => sum + Math.abs(v - b[i]!), 0);
+  const first = await colors();
+  const box = (await page.locator('canvas').boundingBox())!;
+  const middle = [box.x + box.width / 2, box.y + box.height * 0.4] as const;
+  await page.mouse.move(...middle);
+  await page.mouse.down();
+  await page.mouse.move(middle[0] - 90, middle[1] - 40, { steps: 6 });
+  await page.mouse.up();
+  await page.waitForTimeout(900);
+  const dragged = await colors();
+  expect(changed(first, dragged)).toBeGreaterThan(40);
+  // A trackpad pinch.
+  await page.locator('canvas').dispatchEvent('wheel', { deltaY: -90, ctrlKey: true });
+  await page.waitForTimeout(200);
+  expect(changed(dragged, await colors())).toBeGreaterThan(20);
+  await expect(input).toBeFocused();
+  await input.pressSequentially('ingfield mo');
+  await page.getByRole('option').first().click();
+  await go(page).click();
+  await expect(page.locator('.score strong')).toBeVisible({ timeout: 9000 });
+  await expect(page.locator('h2').last()).toHaveText('Springfield, MO');
 });
