@@ -1,8 +1,10 @@
 import { birdColors, birdSvg } from './birds.ts';
 import { config, type Level } from './config.ts';
 import { BIRD_SIZE, Globe, type Left } from './globe.ts';
+import { addTap, buzz } from './haptics.ts';
 import { bestScore, dayLevel, isRareFind, levelFor, scoreRound } from './scoring.ts';
 import { createSearch } from './search.ts';
+import { play, setSound, soundIsOn, type Sound } from './sound.ts';
 import { loadDay, saveDay, type SavedGuess } from './storage.ts';
 import { cityFromRow, type City, type CityRow, type Puzzle, type PuzzleCity } from './types.ts';
 
@@ -71,7 +73,10 @@ const header = (where: string) => `
   <header>
     <h1>${config.gameName}</h1>
     ${where}
-    <button type="button" class="quiet" id="help" aria-label="Rules">?</button>
+    <div class="tools">
+      <button type="button" class="quiet" id="sound" aria-label="Sound"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5H7.5L12 5.5V18.5L7.5 14.5H4Z" fill="currentColor"/><path class="waves" d="M15.5 9C17 10.7 17 13.3 15.5 15M18.3 6.5C21.2 9.6 21.2 14.4 18.3 17.5"/><path class="cross" d="M16 9.5L21 14.5M21 9.5L16 14.5"/></svg></button>
+      <button type="button" class="quiet" id="help" aria-label="Rules">?</button>
+    </div>
   </header>
   <dialog id="help-box">
     <h2>Rules</h2>
@@ -88,6 +93,14 @@ function releaseMouse(event: MouseEvent) {
 
 function show(html: string, where: string) {
   app.innerHTML = header(where) + html;
+  const sound = $('#sound');
+  sound.ariaPressed = String(soundIsOn());
+  sound.onclick = (event) => {
+    releaseMouse(event);
+    setSound(!soundIsOn());
+    sound.ariaPressed = String(soundIsOn());
+    play('press');
+  };
   $('#help').onclick = (event) => {
     releaseMouse(event);
     $<HTMLDialogElement>('#help-box').showModal();
@@ -112,7 +125,10 @@ function startScreen() {
         `<li><span class="slot earned" style="--bird:${birdColors[l.id]}">${birdSvg(l.id, 42)}</span>${l.name}<small>${range(l)}</small></li>`).join('')}</ol>
     </main>`, tracker(done));
   const globe = new Globe($<HTMLCanvasElement>('canvas'));
+  addTap($('#start'));
   $('#start').onclick = () => {
+    play('press');
+    buzz('press');
     left = globe.left;
     guessScreen();
   };
@@ -167,6 +183,8 @@ function guessScreen() {
     renderOptions();
     go.disabled = false;
     globe.hop();
+    play('choose');
+    buzz('choose');
     input.focus();
   };
   const renderOptions = () => {
@@ -220,8 +238,11 @@ function guessScreen() {
     const item = (event.target as HTMLElement).closest<HTMLElement>('[data-index]');
     if (item) choose(options[Number(item.dataset.index)]!);
   };
+  addTap(go);
   const submit = (city: PuzzleCity | null) => {
     clock.stop();
+    play(city ? 'press' : 'timeUp');
+    buzz(city ? 'press' : 'timeUp');
     guesses = [...guesses, { city, ...scoreRound(round, city) }];
     saveDay(date, guesses);
     reveal(index, globe);
@@ -258,6 +279,7 @@ function startClock(bar: HTMLElement, done: () => void) {
   let left = seconds * 1000 + (calm ? 0 : delay + flight + stagger);
   let last = 0;
   let timer = 0;
+  let lastTick = Infinity;
   const stop = () => clearInterval(timer);
   const tick = () => {
     if (!bar.isConnected) return stop();
@@ -265,6 +287,13 @@ function startClock(bar: HTMLElement, done: () => void) {
     if (!$<HTMLDialogElement>('#help-box').open) left -= now - last;
     last = now;
     bar.style.setProperty('--left', String(Math.min(1, Math.max(0, left / (seconds * 1000)))));
+    // One tick for each second that remains.
+    const second = Math.ceil(left / 1000);
+    if (left > 0 && second <= warnAt && second < lastTick) {
+      lastTick = second;
+      play('tick');
+      buzz('tick');
+    }
     if (left <= warnAt * 1000 && !bar.classList.contains('hurry')) {
       bar.classList.add('hurry');
       bar.querySelector('.sr')!.textContent = `${warnAt} seconds left`;
@@ -351,11 +380,16 @@ function reveal(index: number, globe: Globe) {
       </div>`);
   map.setAttribute('aria-label', 'Map showing the route, a flag at the halfway point, and your city if you named one. Arrow keys move it, plus and minus zoom.');
 
+  addTap($('#next'));
   const enter = new AbortController();
   $('#next').onclick = () => {
     enter.abort();
     left = globe.left;
-    if (last) return finalScreen(true);
+    buzz('press');
+    if (last) {
+      play('press');
+      return finalScreen(true);
+    }
     const icon = $('.big-bird').getBoundingClientRect();
     const from = globe.birdSpot ?? ([icon.left + icon.width / 2, icon.top + icon.height / 2] as const);
     guessScreen();
@@ -415,6 +449,7 @@ function flyHome([x, y]: readonly [number, number], index: number, level: Level)
   const rise = flyer.firstElementChild!;
   const body = rise.firstElementChild!;
   const timing = { duration: config.globe.flyHomeMs, fill: 'both' } as const;
+  play('home');
   flyer.animate({ transform: ['translateX(0)', `translateX(${dx}px)`] }, { ...timing, easing: 'cubic-bezier(0.55, 0, 0.45, 1)' });
   rise.animate({ transform: ['translateY(0)', `translateY(${dy}px)`] }, { ...timing, easing: 'cubic-bezier(0.35, 0, 0.25, 1)' });
   body.animate({ scale: ['1', String(end.width / BIRD_SIZE)] }, { ...timing, easing: 'ease-in-out' });
@@ -426,6 +461,8 @@ function flyHome([x, y]: readonly [number, number], index: number, level: Level)
     // The bird in the square is in exactly the same place, so the swap can't be seen.
     icon.style.visibility = '';
     icon.closest('.slot')!.classList.add('perched');
+    play('perch');
+    buzz('perch');
     flyer.remove();
   };
 }
@@ -482,6 +519,10 @@ function raceToBird(box: HTMLElement, total: number, day: Level) {
       // The day's bird goes by the rounded average, which can come a point or two before the bar gets there.
       if (now < start || i > reached || (t < 1 && at < stops[i]!.at - 0.001) || bird.classList.contains('passed')) return;
       bird.classList.add('passed');
+      if (!skipped) {
+        play(`pass${i}` as Sound);
+        buzz('tick');
+      }
       fill.style.backgroundColor = birdColors[config.levels[i]!.id];
     });
     if (t < 1) requestAnimationFrame(tick);
@@ -490,6 +531,8 @@ function raceToBird(box: HTMLElement, total: number, day: Level) {
   const stepOut = () => {
     if (!race.isConnected) return;
     const icon = box.querySelector<HTMLElement>('.big-bird')!;
+    play(day.id);
+    buzz(day.id);
     const from = birds[reached]!.querySelector('svg')!.getBoundingClientRect();
     box.classList.replace('racing', 'raced');
     const to = icon.getBoundingClientRect();
@@ -524,7 +567,7 @@ function finalScreen(arriving = false) {
           const level = levelFor(g.score);
           const rare = isRareFind(g);
           const best = bestScore(r);
-          const note = g.score > best ? 'Beat the best' : g.score === best ? 'Matched the best' : '';
+          const note = g.score > best ? 'Beat the best' : g.city?.id === r.best.id ? 'Matched the best' : '';
           return `<tr class="${rare ? 'rare' : note ? 'won' : ''}" style="--i:${i}">
             <th scope="row"><button type="button" class="replay">${full(r.a)}<span class="sr"> to </span>${upDown}${full(r.b)}<span class="sr"> (replay)</span></button></th>
             <td>${g.city ? full(g.city) : 'No guess'}<strong>${g.score}</strong>${rare ? rareTag : ''}${note ? `<em>${note}</em>` : ''}</td>
@@ -560,6 +603,8 @@ function finalScreen(arriving = false) {
       await navigator.clipboard.writeText(text);
       // The button itself says so, because that is where the player is looking.
       clearTimeout(reset);
+      play('copied');
+      buzz('copied');
       button.textContent = '✓ Copied to clipboard';
       button.classList.remove('copied');
       void button.offsetWidth;

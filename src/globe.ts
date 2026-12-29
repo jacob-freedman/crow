@@ -8,7 +8,9 @@ import { birdColors, birdSvg, crowColors, crowSvg, type BirdId } from './birds.t
 import { mixCamera, type Camera } from './camera.ts';
 import { config } from './config.ts';
 import { groundAt } from './ground.ts';
+import { buzz } from './haptics.ts';
 import { footOnLine, isRareFind, levelFor, makeRoute, midpoint, type LatLon } from './scoring.ts';
+import { hush, play as playSound, type Sound } from './sound.ts';
 import type { SavedGuess } from './storage.ts';
 import type { PuzzleCity, PuzzleRound } from './types.ts';
 
@@ -165,6 +167,8 @@ export class Globe {
   /** The two cities marked on the soft map. */
   private ends: [PuzzleCity, PuzzleCity] | undefined;
   private hoppedAt = -Infinity;
+  /** Moments of this scene that have already been heard. */
+  private readonly heard = new Set<Sound>();
   /** Whether the player has moved the map since it was last placed for them. */
   private moved = false;
   /** Extra time to glide back from there before a reveal starts, in milliseconds. */
@@ -209,6 +213,7 @@ export class Globe {
     this.mode = 'scene';
     this.ends = ends;
     this.moved = false;
+    this.heard.clear();
     // Glide back from wherever the last round left the map.
     this.moveTo(this.home(), 900);
     this.startedAt = performance.now();
@@ -255,6 +260,7 @@ export class Globe {
     this.mode = 'play';
     this.current = play;
     this.landed = false;
+    this.heard.clear();
     this.showing = 'close';
     this.pullBackAt = 0;
     this.bestAt = 0;
@@ -283,6 +289,7 @@ export class Globe {
     if (still.matches) this.showing = 'whole';
     else this.pullBackAt = performance.now() + view.reveal.hold;
     const { guess } = this.current!;
+    hush();
     if (!guess.city) {
       // Time ran out. There is no bird to look at, so go straight on to the best city.
       if (still.matches) this.camera = this.whole!;
@@ -301,7 +308,12 @@ export class Globe {
     this.feathers = [];
     const { id, cheer } = levelFor(guess.score);
     this.puff(spot, [birdColors[id], birdColors[id], '#fff'], 3 + Math.round(cheer * 11), 0.35 + cheer * 0.75);
-    if (isRareFind(guess)) this.puff(spot, ['#ffd84d', '#fff3b8'], 14, 1.6);
+    playSound(id);
+    buzz(id);
+    if (isRareFind(guess)) {
+      this.puff(spot, ['#ffd84d', '#fff3b8'], 14, 1.6);
+      playSound('rare');
+    }
     this.onLanded?.();
   }
 
@@ -544,7 +556,21 @@ export class Globe {
     return this.mode === 'overview' ? 1 : 0;
   }
 
+  /** Plays a sound the first time its moment has come. */
+  private cue(sound: Sound, due: boolean) {
+    if (!due || this.heard.has(sound)) return;
+    this.heard.add(sound);
+    playSound(sound, this.mode === 'play');
+    if (sound === 'flag') buzz('flag');
+  }
+
   private step(now: number, seconds: number) {
+    if (this.mode === 'scene' && this.ends) {
+      const { delay, flight, stagger } = view.arrival;
+      const since = still.matches ? Infinity : now - this.startedAt - delay - flight;
+      this.cue('crow0', since >= 0);
+      this.cue('crow1', since >= stagger);
+    }
     const goal = this.linesGoal(now);
     const most = still.matches ? 1 : (seconds * 1000) / BEST_FADE;
     this.lines += Math.min(Math.max(goal - this.lines, -most), most);
@@ -562,6 +588,9 @@ export class Globe {
       const { crouch, fly, meet, zoom } = view.reveal;
       const t = now - this.startedAt;
       const zoomAt = crouch + fly + meet;
+      this.cue('flight', t >= crouch);
+      this.cue('flag', t >= crouch + fly);
+      this.cue('trace', !!this.current!.guess.city && t >= zoomAt + zoom);
       this.camera = t < zoomAt || !this.current!.guess.city
         ? mixCamera(this.startCamera, this.opening!, glide(clamp01((t + this.settle) / (crouch + this.settle))))
         : mixCamera(this.opening!, this.close!, glide(clamp01((t - zoomAt) / zoom)));

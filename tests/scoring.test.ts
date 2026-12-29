@@ -100,6 +100,28 @@ describe('allowing for hard pairs', () => {
     }
   });
 
+  it('always gives an eagle within 50 miles both along the line and off it', () => {
+    const m = midpoint(at(29.42412, -98.49363), at(41.25626, -95.94043));
+    const mile = 1 / 69.09;
+    let near = 0;
+    let far = 0;
+    for (let dy = -80; dy <= 80; dy += 10) {
+      for (let dx = -80; dx <= 80; dx += 10) {
+        const city = { lat: m.lat + dy * mile, lon: m.lon + (dx * mile) / Math.cos((m.lat * Math.PI) / 180), population: 2_000_000 };
+        const { perp, par, score } = scoreRound({ a: at(29.42412, -98.49363), b: at(41.25626, -95.94043), best: { score: 180 } }, city);
+        if (Math.round(perp) <= 50 && Math.round(par) <= 50) {
+          near++;
+          expect(levelFor(score).name).toBe('Eagle');
+        } else {
+          far++;
+          expect(score).toBeLessThan(110);
+        }
+      }
+    }
+    expect(near).toBeGreaterThan(50);
+    expect(far).toBeGreaterThan(50);
+  });
+
   it('gives Tulsa a blue jay between San Antonio and Omaha, where Norman is worth 138', () => {
     const round = { a: at(29.42412, -98.49363), b: at(41.25626, -95.94043), best: { score: 138 } };
     const { score } = scoreRound(round, { ...at(36.154, -95.9928), population: 413066 });

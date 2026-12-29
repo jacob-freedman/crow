@@ -24,6 +24,8 @@ export const config = {
     matchScore: 120,
     /** Guesses short of the best big city stay below this. */
     nearScore: 110,
+    /** Within this many miles of the midpoint, both along the line and off it, is always an eagle. */
+    sureEagleMiles: 50,
     /** On an easy pair, raw scores up to this are kept as they are. Higher ones are squeezed in below nearScore. */
     keepBelow: 90,
   },

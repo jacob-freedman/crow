@@ -112,7 +112,10 @@ export function gradeFor(best: number, raw: number): number {
 export function scoreRound(round: Round, city: (LatLon & { population: number }) | null): Guess {
   if (!city) return { perp: 0, par: 0, score: 0 };
   const guess = scoreGuess(makeRoute(round.a, round.b), city);
-  return { ...guess, score: gradeFor(round.best.score, guess.score) };
+  const score = gradeFor(round.best.score, guess.score);
+  // Rounded as the player sees them, so "50 mi" always counts.
+  const near = [guess.perp, guess.par].every((miles) => Math.round(miles) <= config.scoring.sureEagleMiles);
+  return { ...guess, score: near ? Math.max(score, config.scoring.matchScore) : score };
 }
 
 export const bestScore = (round: Round) => gradeFor(round.best.score, round.best.score);

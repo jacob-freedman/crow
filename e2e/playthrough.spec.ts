@@ -457,3 +457,52 @@ test('the map can be dragged and zoomed while typing, and a guess still plays fr
   await expect(page.locator('.score strong')).toBeVisible({ timeout: 9000 });
   await expect(page.locator('h2').last()).toHaveText('Springfield, MO');
 });
+
+test('plays sounds, and the sound button silences them and is remembered', async ({ page }) => {
+  // Count the notes and breaths the game starts.
+  await page.addInitScript(() => {
+    const seen = window as unknown as { notes: number };
+    seen.notes = 0;
+    const start = AudioScheduledSourceNode.prototype.start;
+    AudioScheduledSourceNode.prototype.start = function (...args) {
+      seen.notes++;
+      return start.apply(this, args);
+    };
+    for (const type of [OscillatorNode, AudioBufferSourceNode]) {
+      const own = type.prototype.start as (...args: number[]) => void;
+      if (own !== start) type.prototype.start = function (...args: number[]) { seen.notes++; return own.apply(this, args); };
+    }
+  });
+  const notes = () => page.evaluate(() => (window as unknown as { notes: number }).notes);
+  await page.reload();
+  expect(await notes()).toBe(0);
+  await begin(page);
+  await expect.poll(notes, { timeout: 4000 }).toBeGreaterThan(3);
+  const button = page.getByRole('button', { name: 'Sound' });
+  await expect(button).toHaveAttribute('aria-pressed', 'true');
+  await button.click();
+  await expect(button).toHaveAttribute('aria-pressed', 'false');
+  const quiet = await notes();
+  await guess(page, rounds[0]!.best);
+  await page.waitForTimeout(2200);
+  expect(await notes()).toBe(quiet);
+  await page.reload();
+  await expect(button).toHaveAttribute('aria-pressed', 'false');
+  await button.click();
+  await expect(button).toHaveAttribute('aria-pressed', 'true');
+});
+
+test('the header fits on narrow phones, with the squares still centered', async ({ page, isMobile }) => {
+  test.skip(!isMobile);
+  for (const width of [360, 375, 390, 430]) {
+    await page.setViewportSize({ width, height: 760 });
+    const squares = (await page.locator('.tracker').boundingBox())!;
+    const tools = (await page.locator('.tools').boundingBox())!;
+    const title = (await page.locator('header h1').boundingBox())!;
+    expect(Math.abs(squares.x + squares.width / 2 - width / 2), `centered at ${width}`).toBeLessThan(1);
+    expect(tools.x, `no overlap at ${width}`).toBeGreaterThanOrEqual(squares.x + squares.width + 3);
+    expect(tools.x + tools.width).toBeLessThanOrEqual(width - 15);
+    expect(title.x).toBeGreaterThanOrEqual(15);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(width);
+  }
+});
