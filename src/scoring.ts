@@ -127,8 +127,9 @@ export function levelFor(score: number): Level {
 export const isRareFind = ({ score, city }: { score: number; city: { population: number } | null }) =>
   !!city && score >= config.rareFind.minScore && city.population <= config.rareFind.maxPopulation;
 
-/** The day's bird is the level of the average round score, rounded to a whole number. */
+/** The day's bird goes by the average round score, rounded to a whole number. It is a little kinder than a single round. */
 export function dayLevel(scores: readonly number[]): Level {
   const total = scores.reduce((sum, s) => sum + s, 0);
-  return levelFor(Math.round(total / scores.length));
+  const average = Math.round(total / scores.length);
+  return config.levels.findLast((level) => average >= level.dayMin) ?? config.levels[0];
 }

@@ -174,6 +174,8 @@ export class Globe {
   /** The view of just the two cities, once the player has started to guess. */
   private gathered: Camera | undefined;
   private covered = 0;
+  /** The most that may be covered this round. The zoom allows for it, so that suggestions opening only slide the map. */
+  private most = 0;
   /** Extra time to glide back from there before a reveal starts, in milliseconds. */
   private settle = 0;
   private pressedAt: XY = [0, 0];
@@ -325,13 +327,19 @@ export class Globe {
     this.moveTo(this.whole!, view.reveal.pullBack);
   }
 
-  /** Zooms in to the two cities, once a round. covered is how much of the map's lower edge the suggestions will hide. */
-  gather(covered: number) {
-    if (this.mode !== 'scene' || !this.ends || this.gathered) return;
+  /**
+   * Zooms in to the two cities and centers them in the part of the map that can be seen. covered is how much of its
+   * lower edge is hidden now, and most is how much could be. Call it again whenever covered changes.
+   */
+  gather(covered: number, most: number) {
+    if (this.mode !== 'scene' || !this.ends) return;
+    const first = !this.gathered;
+    if (!first && Math.abs(covered - this.covered) < 1) return;
     this.covered = covered;
+    this.most = Math.max(covered, most);
     this.gathered = this.frameEnds(this.ends);
     // If the player has already placed the map themselves, leave it there.
-    if (!this.moved) this.moveTo(this.gathered, view.gather.ms);
+    if (!this.moved) this.moveTo(this.gathered, first ? view.gather.ms : view.gather.slideMs);
   }
 
   /** The perched crows hop, for example when the player types. */
@@ -422,6 +430,7 @@ export class Globe {
     const home = this.home();
     const middle = midpoint(...ends);
     const [left, right, top, bottom] = [66, this.width - 66, 62, this.height - Math.max(this.covered, 20) - 34];
+    const shortest = this.height - Math.max(this.most, 20) - 34 - top;
     const box = (camera: Camera) => {
       this.aim(camera);
       const spots = ends.map((p) => this.projection(at(p))!);
@@ -430,12 +439,12 @@ export class Globe {
     };
     let camera: Camera = { ...home, lat: middle.lat, lon: middle.lon };
     const { width, height } = box(camera);
-    const by = Math.min((right - left) / Math.max(width, 1), Math.max(bottom - top, 40) / Math.max(height, 1), view.gather.maxZoom);
-    // A route across the country already fills the usual map.
-    if (by < 1.08) return home;
+    const fits = Math.min((right - left) / Math.max(width, 1), Math.max(shortest, 40) / Math.max(height, 1));
+    // A route across the country may need a slightly wider view than usual.
+    const by = Math.min(Math.max(fits, view.gather.minZoom), view.gather.maxZoom);
     camera = { ...camera, radius: home.radius * by };
     // Slide until the pair sits in the middle of the clear part. The globe is curved, so it takes a few goes.
-    for (let i = 0; i < 4; i++) {
+    for (let i = 0; i < 10; i++) {
       const now = box(camera);
       const degrees = 1 / (camera.radius * RAD);
       camera = {

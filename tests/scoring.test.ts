@@ -1,3 +1,4 @@
+import { config } from '../src/config.ts';
 import { describe, expect, it } from 'vitest';
 import { dayLevel, distanceMiles, gradeFor, levelFor, makeRoute, midpoint, rarity, scoreGuess, scoreRound } from '../src/scoring.ts';
 
@@ -71,8 +72,14 @@ describe('limits', () => {
   });
 
   it('uses the rounded average for the day', () => {
-    expect(dayLevel([71, 105, 30, 61, 130]).id).toBe('cardinal'); // 79.4
-    expect(dayLevel([71, 105, 30, 61, 131]).id).toBe('bluejay'); // 79.6
+    expect(dayLevel([71, 85, 30, 61, 100]).id).toBe('cardinal'); // 69.4
+    expect(dayLevel([71, 85, 30, 61, 101]).id).toBe('bluejay'); // 69.6
+  });
+
+  it('gives an eagle for the day for any two eagles, two blue jays and a cardinal', () => {
+    const lowest = (id: string) => config.levels.find((l) => l.id === id)!.min;
+    expect(dayLevel(['eagle', 'eagle', 'bluejay', 'bluejay', 'cardinal'].map(lowest)).id).toBe('eagle');
+    expect(dayLevel([120, 120, 80, 80, 47]).id).toBe('bluejay');
   });
 });
 

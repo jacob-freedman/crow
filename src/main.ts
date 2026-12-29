@@ -117,6 +117,7 @@ function startScreen() {
   const total = puzzle.rounds.length;
   show(`
     <main class="guess start">
+      <h2 class="day">Day #${number}</h2>
       <p class="intro">${done
         ? `Welcome back. Round ${done + 1} of ${total} is next, and you'll have ${config.timer.seconds} seconds to guess.`
         : `Name a city halfway between two others. There are ${total} rounds, with ${config.timer.seconds} seconds for each.`}</p>
@@ -132,10 +133,18 @@ function startScreen() {
   $('#start').onclick = () => {
     buzz('press');
     left = globe.left;
+    const from = $('canvas').getBoundingClientRect().top + scrollY;
     guessScreen();
+    // The day's number makes way, so the map slides up instead of jumping.
+    const moved = from - $('canvas').getBoundingClientRect().top - scrollY;
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    $('canvas').animate({ transform: [`translateY(${moved}px)`, 'none'] }, { duration: 550, easing: 'cubic-bezier(0.4, 0, 0.2, 1)' });
   };
   if (matchMedia('(pointer: fine)').matches) $('#start').focus({ preventScroll: true });
 }
+
+/** Keeps the two cities in the middle of whatever part of the map can be seen. Set by each guess screen. */
+let gather = () => {};
 
 function guessScreen() {
   const index = guesses.length;
@@ -183,6 +192,7 @@ function guessScreen() {
     input.value = `${city.name}, ${city.state}`;
     options = [];
     renderOptions();
+    gather();
     go.disabled = false;
     globe.hop();
     buzz('choose');
@@ -209,12 +219,17 @@ function guessScreen() {
     status.textContent = !enough ? '' : !search ? 'Loading cities…' : options.length ? '' : 'No matching city.';
   };
 
-  // On phones the suggestions open over the lower part of the map.
-  const gather = () => globe.gather(matchMedia('(pointer: coarse)').matches ? 100 : 0);
-  input.onclick = gather;
+  // With a phone keyboard open, the suggestions lie over the lower part of the map. On a short phone the text box does too.
+  gather = () => {
+    if (!input.isConnected) return;
+    const lifted = keyboard ? Math.max(0, $('canvas').getBoundingClientRect().bottom - input.getBoundingClientRect().top) : 0;
+    const list = 100;
+    globe.gather(lifted + (keyboard && options.length ? list : 0), lifted + (matchMedia('(pointer: coarse)').matches ? list : 0));
+  };
+  input.onclick = () => gather();
   input.oninput = () => {
-    gather();
     update();
+    gather();
     globe.hop();
   };
   input.onkeydown = (event) => {
@@ -228,6 +243,7 @@ function guessScreen() {
     } else if (event.key === 'Escape') {
       options = [];
       renderOptions();
+      gather();
     } else return;
     event.preventDefault();
   };
@@ -485,7 +501,7 @@ function raceToBird(box: HTMLElement, total: number, day: Level) {
   const reached = config.levels.findIndex((l) => l.id === day.id);
   // Birds are evenly spaced, so the bar runs straight from each one's lowest score to the next one's.
   const stops = [
-    ...config.levels.map((l, i) => ({ score: l.min * rounds, at: RACE.first + i * RACE.step })),
+    ...config.levels.map((l, i) => ({ score: l.dayMin * rounds, at: RACE.first + i * RACE.step })),
     { score: maxScore * rounds, at: 1 },
   ];
   const between = (x: number, from: 'score' | 'at', to: 'score' | 'at') => {
@@ -551,13 +567,12 @@ function raceToBird(box: HTMLElement, total: number, day: Level) {
 function finalScreen(arriving = false) {
   const scores = guesses.map((g) => g.score);
   const total = scores.reduce((sum, s) => sum + s, 0);
-  const max = maxScore * scores.length;
   const day = dayLevel(scores);
   show(`
     <main class="final">
       <div class="outcome total" style="--bird:${birdColors[day.id]}">
         <div class="big-bird">${birdSvg(day.id, 92)}</div>
-        <div><h2 tabindex="-1"><span id="total" style="min-width:${String(total).length}ch">${total}</span> / ${max}</h2><p class="score">${day.name}</p></div>
+        <div><h2 tabindex="-1"><span id="total" style="min-width:${String(total).length}ch">${total}</span></h2><p class="score">${day.name}</p></div>
       </div>
       <canvas class="scene open ${left ? 'steady' : ''}" tabindex="0" role="img"
         aria-label="Map showing today's five routes, each in the color of the bird you got. Arrow keys move it, plus and minus zoom."></canvas>
@@ -573,7 +588,7 @@ function finalScreen(arriving = false) {
             <th scope="row"><button type="button" class="replay">${full(r.a)}<span class="sr"> to </span>${upDown}${full(r.b)}<span class="sr"> (replay)</span></button></th>
             <td>${g.city ? full(g.city) : 'No guess'}<strong>${g.score}</strong>${rare ? rareTag : ''}${note ? `<em>${note}</em>` : ''}</td>
             <td class="got">${birdSvg(level.id, 54)}${level.name}</td>
-            <td>${full(r.best)}<strong>${best}</strong></td>
+            <td>${full(r.best)}</td>
           </tr>`;
         }).join('')}</tbody>
       </table>
@@ -675,6 +690,7 @@ function makeRoom() {
   const target = Math.min(needed, most);
   style.setProperty('--lift', `${target - needed}px`);
   if (Math.abs(viewport.pageTop - target) > 1) scrollTo(0, scrollY + target - viewport.pageTop);
+  gather();
 }
 viewport?.addEventListener('resize', fit);
 fit();

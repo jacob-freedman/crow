@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { expect, test, type Page } from '@playwright/test';
 import { birdColors, birdSvg } from '../src/birds.ts';
 import { config } from '../src/config.ts';
-import { bestScore, isRareFind, levelFor, scoreRound } from '../src/scoring.ts';
+import { bestScore, dayLevel, isRareFind, levelFor, scoreRound } from '../src/scoring.ts';
 import { cityFromRow, type CityRow, type Puzzle, type PuzzleCity } from '../src/types.ts';
 
 const PUZZLE = 'e2e/puzzle.json';
@@ -84,7 +84,7 @@ test('plays five rounds, keeps progress, and shows results', async ({ page }, in
 
   await expect(page.locator('tbody tr')).toHaveCount(5);
   // The result starts as a bar that lights up every bird up to the one earned, and no others.
-  const reached = ['pigeon', 'turkey', 'cardinal', 'bluejay', 'eagle'].indexOf(levelFor(Math.round(total / 5)).id);
+  const reached = ['pigeon', 'turkey', 'cardinal', 'bluejay', 'eagle'].indexOf(dayLevel([total / 5]).id);
   await expect(page.locator('.racing .race')).toBeVisible();
   await expect(page.locator('.total h2')).toBeHidden();
   await expect(page.locator('.race .passed')).toHaveCount(1);
@@ -95,7 +95,9 @@ test('plays five rounds, keeps progress, and shows results', async ({ page }, in
   await expect(page.locator('.race strong')).toHaveText(String(total));
   await expect(page.locator('.race')).toHaveCount(0);
   await expect(page.locator('.total h2')).toBeVisible();
-  await expect(page.locator('h2').last()).toHaveText(`${total} / 1000`);
+  await expect(page.locator('h2').last()).toHaveText(String(total));
+  // The last column names the best city and leaves out its score.
+  await expect(page.locator('tbody tr').first().locator('td').last()).toHaveText(`${rounds[0]!.best.name}, ${rounds[0]!.best.state}`);
   await expect(page.locator('#app')).not.toContainText(/⬜|🟫|🟥|🟦|🟨/u);
   await expect(page.locator('tr.rare')).toHaveCount(1);
   // The day's result sits in a box as wide as the map, with its contents in the middle.
@@ -128,7 +130,7 @@ test('plays five rounds, keeps progress, and shows results', async ({ page }, in
   await expect(share).toHaveText('Share', { timeout: 4000 });
   // The day's score and square, then one square per round.
   expect(await page.evaluate(() => document.body.dataset.copied)).toBe(
-    `Crow #${today()}\n\n${total} ${levelFor(Math.round(total / 5)).symbol}\n\n${hearts}`,
+    `Crow #${today()}\n\n${total} ${dayLevel([total / 5]).symbol}\n\n${hearts}`,
   );
   await page.locator('.replay').nth(1).click();
   await page.reload();
@@ -470,13 +472,16 @@ test('waits for the start button before showing the cities or starting the clock
   await expect(page.locator('#app')).not.toContainText(b.name);
   await expect(page.getByRole('combobox')).toHaveCount(0);
   await expect(page.locator('.time')).toHaveCount(0);
-  const map = (await page.locator('canvas').boundingBox())!;
-  if (isMobile) await start.tap();
-  else await page.keyboard.press('Enter');
+  await expect(page.locator('main > :first-child')).toHaveText(`Day #${today()}`);
+  // The map carries on from where it was, then slides to its place.
+  const moved = await page.evaluate(() => {
+    const top = () => document.querySelector('canvas')!.getBoundingClientRect().top;
+    const before = top();
+    document.querySelector<HTMLElement>('#start')!.click();
+    return top() - before;
+  });
+  expect(Math.abs(moved)).toBeLessThan(1);
   await expect(page.locator('.intro')).toContainText(a.name);
-  // The map carries on from where it was.
-  const after = (await page.locator('canvas').boundingBox())!;
-  expect(Math.abs(after.y - map.y)).toBeLessThan(1);
   await expect(page.getByRole('combobox')).toBeVisible();
 });
 
@@ -504,12 +509,27 @@ test('selecting the text box zooms in on both cities, clear of the suggestions',
   const after = await cities();
   await page.screenshot({ path: info.outputPath('gathered.png') });
   expect(apart(after)).toBeGreaterThan(apart(before) * 1.5);
-  for (const { x, y } of after) {
-    expect(x).toBeGreaterThan(0.1);
-    expect(x).toBeLessThan(0.9);
-    expect(y).toBeGreaterThan(0.1);
-    expect(y).toBeLessThan(isMobile ? 0.65 : 0.92);
-  }
+  const height = (await page.locator('canvas').boundingBox())!.height;
+  // In the middle, allowing for the crows standing above the cities.
+  const middle = async (visible: number) => {
+    const [a, b] = await cities();
+    expect(Math.abs((a!.x + b!.x) / 2 - 0.5)).toBeLessThan(0.05);
+    expect(Math.abs(((a!.y + b!.y) / 2) * height - visible / 2)).toBeLessThan(18);
+  };
+  await middle(height);
+  if (!isMobile) return;
+  // With a phone keyboard open, suggestions cover the lower part, so the cities move up into what is left.
+  await page.evaluate(() => {
+    Object.defineProperty(visualViewport, 'height', { configurable: true, get: () => 460 });
+    visualViewport!.dispatchEvent(new Event('resize'));
+  });
+  await input.fill('spr');
+  await page.waitForTimeout(900);
+  await page.screenshot({ path: info.outputPath('suggesting.png') });
+  await middle(height - 100);
+  await input.fill('');
+  await page.waitForTimeout(700);
+  await middle(height);
 });
 
 test('the map can be dragged and zoomed while typing, and a guess still plays from there', async ({ page }) => {

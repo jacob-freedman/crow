@@ -39,13 +39,16 @@ export const config = {
   /** A small town that also scores well gets a celebration. */
   rareFind: { maxPopulation: 10_000, minScore: 85 },
 
-  /** Lowest score for each bird, in ascending order. cheer sets how lively its landing is; 0 is a slump. */
+  /**
+   * Lowest score for each bird, in ascending order. dayMin is the lowest average for the day's bird: two eagles, two
+   * blue jays and a cardinal always average at least 90, so that has to be enough for an eagle. cheer sets how lively its landing is; 0 is a slump.
+   */
   levels: [
-    { id: 'pigeon', name: 'Pigeon', min: 0, symbol: '⬜', cheer: 0 },
-    { id: 'turkey', name: 'Turkey', min: 20, symbol: '🟫', cheer: 0.15 },
-    { id: 'cardinal', name: 'Cardinal', min: 50, symbol: '🟥', cheer: 0.45 },
-    { id: 'bluejay', name: 'Blue jay', min: 80, symbol: '🟦', cheer: 0.7 },
-    { id: 'eagle', name: 'Eagle', min: 120, symbol: '🟨', cheer: 1 },
+    { id: 'pigeon', name: 'Pigeon', min: 0, dayMin: 0, symbol: '⬜', cheer: 0 },
+    { id: 'turkey', name: 'Turkey', min: 20, dayMin: 20, symbol: '🟫', cheer: 0.15 },
+    { id: 'cardinal', name: 'Cardinal', min: 50, dayMin: 50, symbol: '🟥', cheer: 0.45 },
+    { id: 'bluejay', name: 'Blue jay', min: 80, dayMin: 70, symbol: '🟦', cheer: 0.7 },
+    { id: 'eagle', name: 'Eagle', min: 120, dayMin: 90, symbol: '🟨', cheer: 1 },
   ],
 
   cities: {
@@ -78,7 +81,7 @@ export const config = {
     /** Simplification of the US outline when seen whole. Larger is coarser. */
     farDetail: 0.0033,
     /** Zooming in on the two cities when the player goes to type. */
-    gather: { ms: 750, maxZoom: 3 },
+    gather: { ms: 750, slideMs: 350, minZoom: 0.8, maxZoom: 3 },
     /** How far the soft map may zoom to fit a short route, so the coast stays in sight. 1 shows the country. */
     maxRouteZoom: 1.9,
     /** How long the burst of color lasts when the bird lands, in milliseconds. */
