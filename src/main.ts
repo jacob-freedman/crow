@@ -369,7 +369,7 @@ function reveal(index: number, globe: Globe) {
   $('.clock').style.visibility = 'hidden';
   main.classList.add('flying');
   main.insertAdjacentHTML('beforeend', `
-      <div class="landed ${isRareFind(guess) ? 'rare' : ''}" style="--bird:${birdColors[level.id]};--cheer:${level.cheer}">
+      <div class="landed ${isRareFind(guess) ? 'rare' : ''}" data-bird="${level.id}" style="--bird:${birdColors[level.id]};--cheer:${level.cheer}">
         ${city && isRareFind(guess) ? `<p class="rare-banner">${rareTag} Only ${city.population.toLocaleString('en-US')} people live in ${esc(city.name)}.</p>` : ''}
         <div class="outcome">
           <div class="big-bird ${mood(level)}">${birdSvg(level.id, 92)}</div>
@@ -564,7 +564,7 @@ function finalScreen(arriving = false) {
           const rare = isRareFind(g);
           const best = bestScore(r);
           const note = g.score > best ? 'Beat the best' : g.city?.id === r.best.id ? 'Matched the best' : '';
-          return `<tr class="${rare ? 'rare' : note ? 'won' : ''}" style="--i:${i}">
+          return `<tr class="${rare ? 'rare' : note ? 'won' : ''}" data-bird="${level.id}" style="--i:${i};--bird:${birdColors[level.id]}">
             <th scope="row"><button type="button" class="replay">${full(r.a)}<span class="sr"> to </span>${upDown}${full(r.b)}<span class="sr"> (replay)</span></button></th>
             <td>${g.city ? full(g.city) : 'No guess'}<strong>${g.score}</strong>${rare ? rareTag : ''}${note ? `<em>${note}</em>` : ''}</td>
             <td class="got">${birdSvg(level.id, 54)}${level.name}</td>

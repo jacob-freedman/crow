@@ -312,7 +312,7 @@ export class Globe {
     this.feathers = [];
     const { id, cheer } = levelFor(guess.score);
     this.puff(spot, [birdColors[id], birdColors[id], '#fff'], 3 + Math.round(cheer * 11), 0.35 + cheer * 0.75);
-    if (isRareFind(guess)) this.puff(spot, ['#ffd84d', '#fff3b8'], 14, 1.6);
+    if (isRareFind(guess)) this.puff(spot, id === 'eagle' ? ['#ffd84d', '#fff3b8'] : [birdColors[id], '#fff'], 14, 1.6);
     buzz(isRareFind(guess) ? 'rare' : id);
     this.onLanded?.();
   }

@@ -615,3 +615,20 @@ test('nothing stops the phone from handling a tap on the text box itself', async
   await expect(input).toHaveCSS('opacity', '1');
   expect(await page.evaluate(() => (window as unknown as { stopped: string[] }).stopped)).toEqual([]);
 });
+
+for (const [name, ring] of [['bluejay', birdColors.bluejay], ['eagle', '#e3b02c']] as const) {
+  test(`a rare find that earns a ${name} is in that bird's colors`, async ({ page }, info) => {
+    const town = (JSON.parse(readFileSync('public/data/cities.json', 'utf8')) as CityRow[]).map(cityFromRow).find((city) => {
+      const { score } = scoreRound(rounds[0]!, city);
+      return isRareFind({ city, score }) && levelFor(score).id === name;
+    })!;
+    await guess(page, town);
+    await page.waitForTimeout(250);
+    await page.locator('canvas').click();
+    const banner = page.locator('.rare-banner');
+    await expect(banner).toBeVisible();
+    expect(await banner.evaluate((el) => getComputedStyle(el).boxShadow)).toContain(hexToRgb(ring));
+    await page.waitForTimeout(500);
+    await page.screenshot({ path: info.outputPath(`rare-${name}.png`) });
+  });
+}
