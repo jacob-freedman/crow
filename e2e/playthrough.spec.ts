@@ -848,3 +848,56 @@ test('a finger scrolls the suggestions and never the page', async ({ page, isMob
   await list.locator('li').last().tap();
   await expect(input).toHaveValue(/,/);
 });
+
+test('counts each day once when started and once when finished, and never the testing page', async ({ page, baseURL }) => {
+  test.skip(!config.counter.site, 'No counter is set up');
+  const counted: string[] = [];
+  // Nothing leaves this computer: the counter is a stand-in, and the real address shows the local copy.
+  await page.route('https://*.goatcounter.com/**', (route) => {
+    const { hostname, searchParams } = new URL(route.request().url());
+    expect(hostname).toBe(`${config.counter.site}.goatcounter.com`);
+    expect(searchParams.get('ns')).toBe('true');
+    counted.push(searchParams.get('p')!);
+    return route.fulfill({ status: 200, body: '' });
+  });
+  const live = `https://${config.counter.host}`;
+  await page.route(`${live}/**`, async (route) => {
+    const { pathname, search } = new URL(route.request().url());
+    if (pathname.startsWith('/puzzles/')) return route.fulfill({ path: PUZZLE });
+    return route.fulfill({ response: await page.request.get(`${baseURL}${pathname}${search}`) });
+  });
+  await page.addInitScript(() => {
+    Object.defineProperty(Navigator.prototype, 'webdriver', { get: () => false });
+    sessionStorage.setItem('crow-unlimited', 'yes');
+  });
+  const playAll = async () => {
+    for (const { best } of rounds) {
+      await guess(page, best);
+      await page.waitForTimeout(250);
+      await page.locator('canvas').click();
+      await page.locator('#next').click();
+    }
+  };
+  await page.goto(`${live}/unlimited/`);
+  await begin(page);
+  await playAll();
+  expect(counted).toEqual([]);
+  await page.goto(`${live}/`);
+  await page.waitForTimeout(300);
+  expect(counted, 'opening the page is not a play').toEqual([]);
+  await begin(page);
+  await expect.poll(() => counted).toEqual(['new player', 'started']);
+  await page.reload();
+  await begin(page);
+  await playAll();
+  await expect.poll(() => counted).toEqual(['new player', 'started', 'finished']);
+  await page.reload();
+  await expect(page.locator('tbody tr')).toHaveCount(5);
+  expect(counted).toEqual(['new player', 'started', 'finished']);
+  // The next day is a new play by the same player.
+  await page.clock.setFixedTime(new Date(Date.now() + 86_400_000));
+  await page.reload();
+  await begin(page);
+  await expect.poll(() => counted.slice(3)).toEqual(['started']);
+  await page.unrouteAll({ behavior: 'ignoreErrors' });
+});

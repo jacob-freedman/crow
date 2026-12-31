@@ -99,6 +99,9 @@ export const config = {
     reveal: { crouch: 280, fly: 1_300, meet: 300, zoom: 1_300, trace: 1_500, hold: 1_600, pullBack: 1_300 },
   },
 
+  /** Counts plays at https://SITE.goatcounter.com, only from the real address. Nothing is counted while site is empty. */
+  counter: { site: 'crow' as string, host: 'jacob-freedman.github.io' },
+
   /** Opens the testing page, /unlimited/. */
   unlimitedCode: 'test',
 

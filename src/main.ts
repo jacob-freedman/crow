@@ -1,5 +1,6 @@
 import { birdColors, birdSvg, offCenter } from './birds.ts';
 import { config, type Level } from './config.ts';
+import { countPlay } from './counter.ts';
 import { BIRD_SIZE, Globe, type Left } from './globe.ts';
 import { addTap, buzz } from './haptics.ts';
 import { bestScore, dayLevel, isRareFind, levelFor, scoreRound, tooCloseTo } from './scoring.ts';
@@ -132,6 +133,7 @@ function startScreen() {
   addTap($('#start'));
   $('#start').onclick = () => {
     buzz('press');
+    if (!unlimited && !guesses.length) countPlay('started', date);
     left = globe.left;
     const from = $('canvas').getBoundingClientRect().top + scrollY;
     guessScreen();
@@ -323,7 +325,10 @@ function guessScreen() {
     clock.stop();
     buzz(city ? 'press' : 'timeUp');
     guesses = [...guesses, { city, ...scoreRound(round, city) }];
-    if (!unlimited) saveDay(date, guesses);
+    if (!unlimited) {
+      saveDay(date, guesses);
+      if (guesses.length === puzzle.rounds.length) countPlay('finished', date);
+    }
     reveal(index, globe);
   };
   const place = ({ aliases: _aliases, ...city }: City): PuzzleCity => city;
